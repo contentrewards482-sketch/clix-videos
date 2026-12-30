@@ -6,6 +6,33 @@ reel pages) and from Clix's official clipping briefs (Reach Clipping /
 Content Rewards, Dec 2026). Full research: `Clix-Viral-Clip-Playbook.md`
 in the chat scratchpad.
 
+## ⚠️ NEXT BATCH: the format change must be ON THE VIDEO, not the caption
+
+The 30 Dec batch only got new post captions — the videos themselves were
+left the same. The user wants the **on-video edit** changed next time.
+Do these in `scripts/render.py` (and the workflow where noted) BEFORE
+rendering the next batch — not the captions:
+
+1. **Story line burned on the video.** Put the caption's line 1 ("Clix
+   wanted Lacy's honest opinion. He got it 😭") on screen as a small
+   header strip (white, black outline, ~64 px, top or bottom of the safe
+   area, semi-transparent black pill). The big Anton text stays his quote.
+2. **Emoji on screen.** Add `fonts-noto-color-emoji` to the CI apt install
+   (`.github/workflows/clips.yml`) and allow a `["e", "😭"]` beat line that
+   renders the emoji large next to/under the quote. Test once before batch.
+3. **Quote presentation.** Big line wrapped in quotation marks, white for
+   the setup, yellow (or red `["r", …]`) for the punch word — keep only
+   1–3 words per line, max 3 lines, Anton 108 px, stroke 9.
+4. **Zoom punch + shake per beat.** On every beat: quick 1.0→1.07→1.0 scale
+   punch (decay ~0.25 s) and a tiny shake on the boom; keep the white flash
+   and the whoosh that are already there.
+5. **Sound.** Keep bass boom (frame 0 + segment starts) and whoosh on every
+   beat. Add a second higher "hit" when the yellow line lands if time.
+6. Cam-overlay layout (`fill45cam`), 1080×1920, 7–30 s, original audio only.
+7. Then the caption stays the 3-line formula below (already done).
+
+Everything below already works and stays:
+
 ## Every clip
 
 1. **Hook in frame 0.** First text beat on screen at 0:00 with the bass hit +
