@@ -372,6 +372,83 @@
         {"from": 0.0, "to": 4.2, "lines": [["w", "\"I'M AN ACE\""], ["y", "\"I'M AN ACE — 3\""]]},
         {"from": 4.2, "to": 9.2, "lines": [["w", "\"I'M AN ACE — CHEERS\""], ["y", "WHAT A CLUTCH"]]}
       ]
+    },
+    {
+      "out": "21-1v3-fight",
+      "title": "Clix 1v3 Fight — \"He's Coming, He's Coming\"",
+      "story": "1v3 — \"he's coming, he's coming\"",
+      "caption": "Clix's 1v3 started with pure chaos 😳\nCan he clutch it?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #1v3 #clips #fyp",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-p-1v3ctx", "start": 0.0, "end": 10.3}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.0, "lines": [["w", "\"HE'S COMING,"], ["r", "HE'S COMING\""]]},
+        {"from": 4.0, "to": 10.3, "lines": [["w", "\"CHOP MASK... CRAZY"], ["y", "WITH MINIS AND SHIT\""]]}
+      ]
+    },
+    {
+      "out": "22-better-than-vino",
+      "title": "Clix 1v3s Vino — \"You're Insane Bro\"",
+      "story": "1v3 — \"clix is actually better than…\"",
+      "caption": "Clix took the 1v2 and chat went crazy 😳\nDid he really beat Vino?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #1v3 #clips #fyp",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-p-1v3ctx", "start": 44.4, "end": 63.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.4, "lines": [["w", "\"YOU'RE INSANE BRO\""], ["y", "\"CLIX IS ACTUALLY BETTER THAN\""]]},
+        {"from": 3.4, "to": 9.0, "lines": [["w", "\"1v2, 1v2\""], ["r", "\"LOOK AT YOUR RIGHT CLICKS\""]]},
+        {"from": 9.0, "to": 13.5, "lines": [["w", "\"THAT WAS A BAD CALL\""], ["y", "\"WHICH WALL?\""]]},
+        {"from": 13.5, "to": 18.6, "lines": [["w", "\"YOU SHOULD'VE READ US\""], ["y", "\"SET UP YOUR MINIS\""]]}
+      ]
+    },
+    {
+      "out": "23-got-the-gun",
+      "title": "Clix: \"He Got the Gun Out There\" — 1v2 Reaction",
+      "story": "1v2 — \"he got the gun out there\"",
+      "caption": "Clix couldn't believe he got the gun out 😳\nWas it lucky or insane?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #1v2 #clips #fyp",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-p-1v3ctx", "start": 64.6, "end": 78.2}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.0, "lines": [["w", "\"HE GOT THE GUN OUT THERE\""], ["y", "\"THAT WAS INSANE\""]]},
+        {"from": 4.0, "to": 8.5, "lines": [["w", "\"IT WAS CRAZY...\""], ["r", "\"IT WAS LUCKY\""]]},
+        {"from": 8.5, "to": 13.6, "lines": [["w", "\"THAT'S ONE THING"], ["y", "WE GOT TO LOOK AT\""]]}
+      ]
+    },
+    {
+      "out": "24-aimbotting",
+      "title": "Clix: \"This Gun Is Like Aimbotting\" — Scrims Clip",
+      "story": "scrims — \"that gun is like aimbotting\"",
+      "caption": "This gun in scrims looked like aimbot 😳\nWas it cheating or skill?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #scrims #clips #fyp",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-p-scrimsctx", "start": 54.6, "end": 75.4}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.0, "lines": [["w", "\"THAT GUN IS LIKE"], ["r", "THE AIMBOTTING\""]]},
+        {"from": 5.0, "to": 10.0, "lines": [["w", "\"IT'S A GOOD REEL."], ["y", "THAT'S REALLY GOOD\""]]},
+        {"from": 10.0, "to": 17.4, "lines": [["w", "\"OH, HE'S A F***ING...\""], ["y", "\"NOT RIGHT SPAZZY\""]]},
+        {"from": 17.4, "to": 20.8, "lines": [["w", "\"THIS GUY"], ["r", "IS TRASH\""]]}
+      ]
     }
   ]
 }

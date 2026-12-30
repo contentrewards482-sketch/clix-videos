@@ -48,6 +48,7 @@ FONT_BIG = "Anton"
 FONT_CAP = "DejaVu Sans"
 WHITE = r"{\c&H00FFFFFF&}"
 YELLOW = r"{\c&H003BE1FF&}"
+RED = r"{\c&H003B3BFF&}"
 
 
 def run(cmd, cwd=None, quiet=False):
@@ -175,6 +176,7 @@ YCbCr Matrix: TV.709
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Big,{big},108,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,9,2,5,0,0,0,1
 Style: Flash,{cap},20,&H00FFFFFF,&H00FFFFFF,&H000000FF,&H000000FF,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Story,{cap},52,&H00FFFFFF,&H00FFFFFF,&H64000000,&H00000000,-1,0,0,0,100,100,0,0,3,10,0,2,60,60,60,1
 Style: Cap,{cap},60,&H0000E5FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,9,3,2,60,60,400,1
 
 [Events]
@@ -207,7 +209,8 @@ def build_ass(clip, total, words_by_seg):
             continue
         text = []
         for colour, line in beat.get("lines", []):
-            tag = YELLOW if str(colour).lower().startswith("y") else WHITE
+            c = str(colour).lower()
+            tag = YELLOW if c.startswith("y") else RED if c.startswith("r") else WHITE
             text.append(tag + esc(str(line)).upper())
         anim = (
             r"{\an5\pos(540,1180)\fscx72\fscy72"
@@ -224,6 +227,12 @@ def build_ass(clip, total, words_by_seg):
                 r"{\an7\pos(0,0)\p1\c&HFFFFFF&\alpha&H66&\fad(0,120)}"
                 r"m 0 0 l 1080 0 1080 1920 0 1920{\p0}"
             )
+
+    if clip.get("story"):
+        lines.append(
+            f"Dialogue: 3,{ts(0)},{ts(total)},Story,,0,0,0,,"
+            r"{\an2\pos(540,1505)}" + esc(str(clip.get("story")).upper())
+        )
 
     if clip.get("captions", False):
         for off, _dur, words in words_by_seg:
