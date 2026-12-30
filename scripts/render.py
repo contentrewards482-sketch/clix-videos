@@ -229,9 +229,10 @@ def build_ass(clip, total, words_by_seg):
             )
 
     if clip.get("story"):
+        st = wrap_text(esc(str(clip.get("story")).upper()), 26)[:2]
         lines.append(
             f"Dialogue: 3,{ts(0)},{ts(total)},Story,,0,0,0,,"
-            r"{\an2\pos(540,1505)}" + esc(str(clip.get("story")).upper())
+            r"{\an2\pos(540,1505)}" + r"\N".join(st)
         )
 
     if clip.get("captions", False):
