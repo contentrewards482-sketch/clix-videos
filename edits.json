@@ -169,6 +169,100 @@
         {"from": 13.0, "to": 21.0, "lines": [["w", "\"IS IT JUST WHEN"], ["y", "YOU NEED TO PEE?\""]]},
         {"from": 21.0, "to": 29.2, "lines": [["w", "\"I DON'T KNOW WHAT"], ["y", "THE F*** I'M SAYING\""]]}
       ]
+    },
+    {
+      "out": "10-barber-employed",
+      "title": "\"Is My Barber Still Employed?\" — Chat Roasts Clix's Haircut",
+      "caption": "\"Is my barber still employed?\" 😭 chat is roasting Clix's haircut #clix #fortnite #haircut",
+      "hashtags": "#clix #fortnite #haircut #fyp #viral",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-p-intro", "start": 142.2, "end": 166.4}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.0, "lines": [["w", "\"IS MY BARBER"], ["y", "STILL EMPLOYED?\""]]},
+        {"from": 3.5, "to": 9.0, "lines": [["w", "\"WHAT DOES YOUR BARBER"], ["y", "DO FOR A LIVING?\""]]},
+        {"from": 9.5, "to": 14.5, "lines": [["w", "\"YOU GUYS DON'T THINK THIS"], ["y", "IS MY BEST HAIRCUT?\""]]},
+        {"from": 14.5, "to": 18.5, "lines": [["w", "\"I FEEL CLEAN, MORE ATTRACTIVE,"], ["y", "MORE CONFIDENT\""]]},
+        {"from": 18.5, "to": 24.2, "lines": [["w", "\"I'M ABOUT TO SEE MY GIRLFRIEND"], ["y", "— LIFE IS GREAT\""]]}
+      ]
+    },
+    {
+      "out": "11-never-lied",
+      "title": "Clix: \"I've Never Lied to You. Think About That.\"",
+      "caption": "Clix: \"I've never lied to you. Think about that.\" 😭 #clix #fortnite #drama",
+      "hashtags": "#clix #fortnite #drama #clips #fyp",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-p-susctx", "start": 322.6, "end": 337.9}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.5, "lines": [["w", "\"LET ME TELL YOU ONE THING"], ["y", "ABOUT ME\""]]},
+        {"from": 4.5, "to": 8.0, "lines": [["w", "\"I'VE NEVER LIED TO YOU\""], ["y", "THINK ABOUT THAT\""]]},
+        {"from": 8.0, "to": 15.3, "lines": [["w", "\"IS THAT CLIP REAL\""], ["y", "IS THAT REAL?\""]]}
+      ]
+    },
+    {
+      "out": "12-violent-calm",
+      "title": "Clix: \"This Got Violent and Aggressive Real Quick\"",
+      "caption": "Clix: \"I was just trying to troll... this got violent real quick\" 😭 #clix #fortnite #drama",
+      "hashtags": "#clix #fortnite #drama #clips #fyp",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-p-susctx", "start": 38.6, "end": 53.6}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.5, "lines": [["w", "\"I WAS JUST TRYING TO"], ["y", "TROLL AND HAVE FUN\""]]},
+        {"from": 3.5, "to": 7.5, "lines": [["w", "\"THIS SHIT GOT VIOLENT AND"], ["y", "AGGRESSIVE REAL QUICK\""]]},
+        {"from": 7.5, "to": 15.0, "lines": [["w", "\"HE'S TALKING VERY CALMLY...\""], ["y", "\"A VIOLENT CALM\""]]}
+      ]
+    },
+    {
+      "out": "13-see-you-in-grands",
+      "title": "Clix: \"We'll See in Grands\" — \"You Didn't Have Respect\"",
+      "caption": "\"It's fine bro, we'll see in grands\" 😭 #clix #fortnite #fncs",
+      "hashtags": "#clix #fortnite #fncs #drama #clips",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-p-yoo", "start": 30.0, "end": 59.8}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.0, "lines": [["w", "\"YOU SHOULD'VE BEEN DEAD"], ["y", "BEFORE YOU TOUCHED MY WALL\""]]},
+        {"from": 4.0, "to": 14.7, "lines": [["w", "\"I JUST FEEL LIKE RECENTLY"], ["y", "YOU'RE ALL SPAWNS\""]]},
+        {"from": 14.7, "to": 21.8, "lines": [["w", "\"WHEN WE USED TO TRIO,"], ["y", "I TOLD YOU HOW TO PLAY SPAWNS\""]]},
+        {"from": 21.8, "to": 29.8, "lines": [["w", "\"IT'S FINE, BRO —"], ["y", "WE'LL SEE IN GRANDS\""]]}
+      ]
+    },
+    {
+      "out": "14-five-hours",
+      "title": "Clix: \"I Got Five Hours for You... Maybe Six\"",
+      "caption": "\"I got five hours for you... maybe six\" 😭 #clix #fortnite #stream",
+      "hashtags": "#clix #fortnite #stream #fyp #clips",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-p-intro", "start": 62.4, "end": 78.7}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.2, "lines": [["w", "TODAY IS A"], ["y", "LONG STREAM"]]},
+        {"from": 3.2, "to": 6.8, "lines": [["w", "\"I GOT FIVE HOURS"], ["y", "FOR YOU\""]]},
+        {"from": 6.8, "to": 12.8, "lines": [["w", "\"NO, NO, NO —"], ["y", "MAYBE SIX\""]]},
+        {"from": 12.8, "to": 16.3, "lines": [["w", "\"MAYBE SIX... MAYBE SIX\""], ["y", "I'LL LET YOU KNOW"]]}
+      ]
     }
   ]
 }
