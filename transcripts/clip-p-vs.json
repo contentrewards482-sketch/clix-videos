@@ -1,0 +1,623 @@
+[
+ {
+  "start": 0.0,
+  "end": 28.86,
+  "text": "The last time when we just played was fine. You didn't do anything. Oh, I did everything. You didn't do anything. How's the issue? Oh, shit. Was it? Yeah, bro. You were shitting on you. You said who? The ego child. That's what I'm trying to say. I just feel like it needs to be a little bit more respect out of you. I mean, listen, I can't respect if you want one of those, right? Really? Yeah. See, I got a lot of respect that it is. It is a winner. Thank you, Brad. Appreciate it.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.12,
+    "word": " The",
+    "prob": 0.74
+   },
+   {
+    "start": 0.12,
+    "end": 0.26,
+    "word": " last",
+    "prob": 0.99
+   },
+   {
+    "start": 0.26,
+    "end": 0.48,
+    "word": " time",
+    "prob": 0.99
+   },
+   {
+    "start": 0.48,
+    "end": 0.54,
+    "word": " when",
+    "prob": 0.79
+   },
+   {
+    "start": 0.54,
+    "end": 0.66,
+    "word": " we",
+    "prob": 1.0
+   },
+   {
+    "start": 0.66,
+    "end": 0.82,
+    "word": " just",
+    "prob": 1.0
+   },
+   {
+    "start": 0.82,
+    "end": 1.04,
+    "word": " played",
+    "prob": 0.99
+   },
+   {
+    "start": 1.04,
+    "end": 1.24,
+    "word": " was",
+    "prob": 0.96
+   },
+   {
+    "start": 1.24,
+    "end": 1.46,
+    "word": " fine.",
+    "prob": 0.98
+   },
+   {
+    "start": 1.46,
+    "end": 1.66,
+    "word": " You",
+    "prob": 0.96
+   },
+   {
+    "start": 1.66,
+    "end": 1.74,
+    "word": " didn't",
+    "prob": 0.98
+   },
+   {
+    "start": 1.74,
+    "end": 2.2,
+    "word": " do",
+    "prob": 0.38
+   },
+   {
+    "start": 2.2,
+    "end": 2.44,
+    "word": " anything.",
+    "prob": 1.0
+   },
+   {
+    "start": 3.02,
+    "end": 3.36,
+    "word": " Oh,",
+    "prob": 0.16
+   },
+   {
+    "start": 3.38,
+    "end": 3.42,
+    "word": " I",
+    "prob": 0.81
+   },
+   {
+    "start": 3.42,
+    "end": 3.46,
+    "word": " did",
+    "prob": 0.99
+   },
+   {
+    "start": 3.46,
+    "end": 3.68,
+    "word": " everything.",
+    "prob": 0.98
+   },
+   {
+    "start": 3.96,
+    "end": 3.96,
+    "word": " You",
+    "prob": 1.0
+   },
+   {
+    "start": 3.96,
+    "end": 4.08,
+    "word": " didn't",
+    "prob": 0.9
+   },
+   {
+    "start": 4.08,
+    "end": 4.18,
+    "word": " do",
+    "prob": 1.0
+   },
+   {
+    "start": 4.18,
+    "end": 4.46,
+    "word": " anything.",
+    "prob": 1.0
+   },
+   {
+    "start": 5.8,
+    "end": 6.14,
+    "word": " How's",
+    "prob": 0.8
+   },
+   {
+    "start": 6.14,
+    "end": 6.22,
+    "word": " the",
+    "prob": 0.91
+   },
+   {
+    "start": 6.22,
+    "end": 6.48,
+    "word": " issue?",
+    "prob": 0.99
+   },
+   {
+    "start": 6.58,
+    "end": 6.68,
+    "word": " Oh,",
+    "prob": 0.98
+   },
+   {
+    "start": 7.02,
+    "end": 7.98,
+    "word": " shit.",
+    "prob": 0.46
+   },
+   {
+    "start": 8.34,
+    "end": 8.64,
+    "word": " Was",
+    "prob": 0.72
+   },
+   {
+    "start": 8.64,
+    "end": 8.84,
+    "word": " it?",
+    "prob": 0.72
+   },
+   {
+    "start": 9.72,
+    "end": 10.06,
+    "word": " Yeah,",
+    "prob": 0.6
+   },
+   {
+    "start": 10.2,
+    "end": 10.36,
+    "word": " bro.",
+    "prob": 0.97
+   },
+   {
+    "start": 10.56,
+    "end": 10.58,
+    "word": " You",
+    "prob": 0.94
+   },
+   {
+    "start": 10.58,
+    "end": 10.84,
+    "word": " were",
+    "prob": 0.3
+   },
+   {
+    "start": 10.84,
+    "end": 11.5,
+    "word": " shitting",
+    "prob": 0.59
+   },
+   {
+    "start": 11.5,
+    "end": 11.7,
+    "word": " on",
+    "prob": 0.99
+   },
+   {
+    "start": 11.7,
+    "end": 11.88,
+    "word": " you.",
+    "prob": 0.99
+   },
+   {
+    "start": 12.52,
+    "end": 12.86,
+    "word": " You",
+    "prob": 0.95
+   },
+   {
+    "start": 12.86,
+    "end": 13.0,
+    "word": " said",
+    "prob": 1.0
+   },
+   {
+    "start": 13.0,
+    "end": 13.22,
+    "word": " who?",
+    "prob": 0.84
+   },
+   {
+    "start": 14.02,
+    "end": 14.02,
+    "word": " The",
+    "prob": 0.38
+   },
+   {
+    "start": 14.02,
+    "end": 14.46,
+    "word": " ego",
+    "prob": 0.41
+   },
+   {
+    "start": 14.46,
+    "end": 14.7,
+    "word": " child.",
+    "prob": 0.92
+   },
+   {
+    "start": 15.02,
+    "end": 15.22,
+    "word": " That's",
+    "prob": 0.73
+   },
+   {
+    "start": 15.22,
+    "end": 15.36,
+    "word": " what",
+    "prob": 0.94
+   },
+   {
+    "start": 15.36,
+    "end": 15.44,
+    "word": " I'm",
+    "prob": 0.97
+   },
+   {
+    "start": 15.44,
+    "end": 15.54,
+    "word": " trying",
+    "prob": 1.0
+   },
+   {
+    "start": 15.54,
+    "end": 15.64,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 15.64,
+    "end": 15.86,
+    "word": " say.",
+    "prob": 1.0
+   },
+   {
+    "start": 16.96,
+    "end": 17.3,
+    "word": " I",
+    "prob": 0.46
+   },
+   {
+    "start": 17.3,
+    "end": 17.66,
+    "word": " just",
+    "prob": 0.46
+   },
+   {
+    "start": 17.66,
+    "end": 17.8,
+    "word": " feel",
+    "prob": 0.84
+   },
+   {
+    "start": 17.8,
+    "end": 17.9,
+    "word": " like",
+    "prob": 0.92
+   },
+   {
+    "start": 17.9,
+    "end": 17.98,
+    "word": " it",
+    "prob": 0.51
+   },
+   {
+    "start": 17.98,
+    "end": 18.12,
+    "word": " needs",
+    "prob": 0.92
+   },
+   {
+    "start": 18.12,
+    "end": 18.22,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 18.22,
+    "end": 18.28,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 18.28,
+    "end": 18.36,
+    "word": " a",
+    "prob": 0.98
+   },
+   {
+    "start": 18.36,
+    "end": 18.44,
+    "word": " little",
+    "prob": 0.98
+   },
+   {
+    "start": 18.44,
+    "end": 18.56,
+    "word": " bit",
+    "prob": 0.92
+   },
+   {
+    "start": 18.56,
+    "end": 18.72,
+    "word": " more",
+    "prob": 1.0
+   },
+   {
+    "start": 18.72,
+    "end": 19.02,
+    "word": " respect",
+    "prob": 0.91
+   },
+   {
+    "start": 19.02,
+    "end": 19.28,
+    "word": " out",
+    "prob": 0.43
+   },
+   {
+    "start": 19.28,
+    "end": 19.4,
+    "word": " of",
+    "prob": 0.93
+   },
+   {
+    "start": 19.4,
+    "end": 19.42,
+    "word": " you.",
+    "prob": 0.98
+   },
+   {
+    "start": 20.22,
+    "end": 20.56,
+    "word": " I",
+    "prob": 0.93
+   },
+   {
+    "start": 20.56,
+    "end": 20.68,
+    "word": " mean,",
+    "prob": 1.0
+   },
+   {
+    "start": 20.7,
+    "end": 20.9,
+    "word": " listen,",
+    "prob": 0.98
+   },
+   {
+    "start": 20.9,
+    "end": 21.08,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 21.08,
+    "end": 21.26,
+    "word": " can't",
+    "prob": 0.99
+   },
+   {
+    "start": 21.26,
+    "end": 21.5,
+    "word": " respect",
+    "prob": 0.98
+   },
+   {
+    "start": 21.5,
+    "end": 21.68,
+    "word": " if",
+    "prob": 0.64
+   },
+   {
+    "start": 21.68,
+    "end": 21.68,
+    "word": " you",
+    "prob": 0.8
+   },
+   {
+    "start": 21.68,
+    "end": 21.84,
+    "word": " want",
+    "prob": 0.93
+   },
+   {
+    "start": 21.84,
+    "end": 21.98,
+    "word": " one",
+    "prob": 0.95
+   },
+   {
+    "start": 21.98,
+    "end": 22.1,
+    "word": " of",
+    "prob": 0.89
+   },
+   {
+    "start": 22.1,
+    "end": 22.2,
+    "word": " those,",
+    "prob": 0.56
+   },
+   {
+    "start": 22.2,
+    "end": 22.3,
+    "word": " right?",
+    "prob": 0.69
+   },
+   {
+    "start": 23.02,
+    "end": 23.22,
+    "word": " Really?",
+    "prob": 0.68
+   },
+   {
+    "start": 24.48,
+    "end": 24.48,
+    "word": " Yeah.",
+    "prob": 0.93
+   },
+   {
+    "start": 24.8,
+    "end": 24.94,
+    "word": " See,",
+    "prob": 0.87
+   },
+   {
+    "start": 25.0,
+    "end": 25.06,
+    "word": " I",
+    "prob": 0.94
+   },
+   {
+    "start": 25.06,
+    "end": 25.14,
+    "word": " got",
+    "prob": 0.54
+   },
+   {
+    "start": 25.14,
+    "end": 25.18,
+    "word": " a",
+    "prob": 0.97
+   },
+   {
+    "start": 25.18,
+    "end": 25.32,
+    "word": " lot",
+    "prob": 0.99
+   },
+   {
+    "start": 25.32,
+    "end": 25.36,
+    "word": " of",
+    "prob": 0.93
+   },
+   {
+    "start": 25.36,
+    "end": 25.52,
+    "word": " respect",
+    "prob": 1.0
+   },
+   {
+    "start": 25.52,
+    "end": 25.7,
+    "word": " that",
+    "prob": 0.76
+   },
+   {
+    "start": 25.7,
+    "end": 25.84,
+    "word": " it",
+    "prob": 0.62
+   },
+   {
+    "start": 25.84,
+    "end": 26.0,
+    "word": " is.",
+    "prob": 0.97
+   },
+   {
+    "start": 26.18,
+    "end": 26.24,
+    "word": " It",
+    "prob": 0.96
+   },
+   {
+    "start": 26.24,
+    "end": 26.34,
+    "word": " is",
+    "prob": 0.99
+   },
+   {
+    "start": 26.34,
+    "end": 26.44,
+    "word": " a",
+    "prob": 0.93
+   },
+   {
+    "start": 26.44,
+    "end": 26.58,
+    "word": " winner.",
+    "prob": 0.99
+   },
+   {
+    "start": 27.78,
+    "end": 27.92,
+    "word": " Thank",
+    "prob": 0.18
+   },
+   {
+    "start": 27.92,
+    "end": 28.2,
+    "word": " you,",
+    "prob": 0.99
+   },
+   {
+    "start": 28.26,
+    "end": 28.36,
+    "word": " Brad.",
+    "prob": 0.52
+   },
+   {
+    "start": 28.56,
+    "end": 28.8,
+    "word": " Appreciate",
+    "prob": 0.91
+   },
+   {
+    "start": 28.8,
+    "end": 28.86,
+    "word": " it.",
+    "prob": 0.36
+   }
+  ]
+ },
+ {
+  "start": 28.86,
+  "end": 29.0,
+  "text": "Three.",
+  "words": [
+   {
+    "start": 28.86,
+    "end": 29.0,
+    "word": " Three.",
+    "prob": 0.04
+   }
+  ]
+ },
+ {
+  "start": 29.0,
+  "end": 29.06,
+  "text": "Thank you.",
+  "words": [
+   {
+    "start": 29.0,
+    "end": 29.0,
+    "word": " Thank",
+    "prob": 0.11
+   },
+   {
+    "start": 29.0,
+    "end": 29.06,
+    "word": " you.",
+    "prob": 0.97
+   }
+  ]
+ }
+]

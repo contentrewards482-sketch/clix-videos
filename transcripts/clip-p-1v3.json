@@ -1,0 +1,45 @@
+[
+ {
+  "start": 0.05,
+  "end": 29.98,
+  "text": "I think minis are more valuable.",
+  "words": [
+   {
+    "start": 0.05,
+    "end": 0.79,
+    "word": " I",
+    "prob": 0.04
+   },
+   {
+    "start": 0.79,
+    "end": 1.35,
+    "word": " think",
+    "prob": 0.9
+   },
+   {
+    "start": 1.35,
+    "end": 1.73,
+    "word": " minis",
+    "prob": 0.57
+   },
+   {
+    "start": 17.02,
+    "end": 29.98,
+    "word": " are",
+    "prob": 0.96
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " more",
+    "prob": 0.99
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " valuable.",
+    "prob": 0.98
+   }
+  ]
+ }
+]

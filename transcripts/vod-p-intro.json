@@ -1,0 +1,2970 @@
+[
+ {
+  "start": 29.88,
+  "end": 31.74,
+  "text": "Ooh, Tyshik!",
+  "words": [
+   {
+    "start": 29.88,
+    "end": 31.12,
+    "word": " Ooh,",
+    "prob": 0.15
+   },
+   {
+    "start": 31.12,
+    "end": 31.74,
+    "word": " Tyshik!",
+    "prob": 0.22
+   }
+  ]
+ },
+ {
+  "start": 31.78,
+  "end": 33.1,
+  "text": "What is this AI photo?",
+  "words": [
+   {
+    "start": 31.78,
+    "end": 32.14,
+    "word": " What",
+    "prob": 0.04
+   },
+   {
+    "start": 32.14,
+    "end": 32.34,
+    "word": " is",
+    "prob": 0.65
+   },
+   {
+    "start": 32.34,
+    "end": 32.48,
+    "word": " this",
+    "prob": 0.93
+   },
+   {
+    "start": 32.48,
+    "end": 32.74,
+    "word": " AI",
+    "prob": 0.41
+   },
+   {
+    "start": 32.74,
+    "end": 33.1,
+    "word": " photo?",
+    "prob": 0.94
+   }
+  ]
+ },
+ {
+  "start": 34.58,
+  "end": 43.24,
+  "text": "I can say it 4 to 5",
+  "words": [
+   {
+    "start": 34.58,
+    "end": 34.78,
+    "word": " I",
+    "prob": 0.12
+   },
+   {
+    "start": 34.78,
+    "end": 35.14,
+    "word": " can",
+    "prob": 0.28
+   },
+   {
+    "start": 35.14,
+    "end": 42.02,
+    "word": " say",
+    "prob": 0.27
+   },
+   {
+    "start": 42.02,
+    "end": 42.12,
+    "word": " it",
+    "prob": 0.45
+   },
+   {
+    "start": 42.12,
+    "end": 42.84,
+    "word": " 4",
+    "prob": 0.03
+   },
+   {
+    "start": 42.84,
+    "end": 43.04,
+    "word": " to",
+    "prob": 0.44
+   },
+   {
+    "start": 43.04,
+    "end": 43.24,
+    "word": " 5",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 49.84,
+  "end": 55.76,
+  "text": "Your hair color's so good. I'm so attracted to you right now. Yo Jonathan. Thank you Brad. Thank you Brad",
+  "words": [
+   {
+    "start": 49.84,
+    "end": 49.92,
+    "word": " Your",
+    "prob": 0.0
+   },
+   {
+    "start": 49.92,
+    "end": 50.1,
+    "word": " hair",
+    "prob": 0.0
+   },
+   {
+    "start": 50.1,
+    "end": 51.5,
+    "word": " color's",
+    "prob": 0.07
+   },
+   {
+    "start": 51.5,
+    "end": 51.7,
+    "word": " so",
+    "prob": 0.92
+   },
+   {
+    "start": 51.7,
+    "end": 51.94,
+    "word": " good.",
+    "prob": 0.98
+   },
+   {
+    "start": 52.06,
+    "end": 52.08,
+    "word": " I'm",
+    "prob": 0.99
+   },
+   {
+    "start": 52.08,
+    "end": 52.28,
+    "word": " so",
+    "prob": 0.98
+   },
+   {
+    "start": 52.28,
+    "end": 52.52,
+    "word": " attracted",
+    "prob": 0.77
+   },
+   {
+    "start": 52.52,
+    "end": 52.96,
+    "word": " to",
+    "prob": 0.98
+   },
+   {
+    "start": 52.96,
+    "end": 53.04,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 53.04,
+    "end": 53.18,
+    "word": " right",
+    "prob": 0.92
+   },
+   {
+    "start": 53.18,
+    "end": 53.34,
+    "word": " now.",
+    "prob": 1.0
+   },
+   {
+    "start": 53.5,
+    "end": 53.52,
+    "word": " Yo",
+    "prob": 0.4
+   },
+   {
+    "start": 53.52,
+    "end": 53.84,
+    "word": " Jonathan.",
+    "prob": 0.34
+   },
+   {
+    "start": 54.2,
+    "end": 54.24,
+    "word": " Thank",
+    "prob": 0.99
+   },
+   {
+    "start": 54.24,
+    "end": 54.48,
+    "word": " you",
+    "prob": 0.98
+   },
+   {
+    "start": 54.48,
+    "end": 54.64,
+    "word": " Brad.",
+    "prob": 0.4
+   },
+   {
+    "start": 55.02,
+    "end": 55.42,
+    "word": " Thank",
+    "prob": 0.97
+   },
+   {
+    "start": 55.42,
+    "end": 55.62,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 55.62,
+    "end": 55.76,
+    "word": " Brad",
+    "prob": 0.58
+   }
+  ]
+ },
+ {
+  "start": 55.76,
+  "end": 56.98,
+  "text": "Oh my gosh, yo",
+  "words": [
+   {
+    "start": 55.76,
+    "end": 56.12,
+    "word": " Oh",
+    "prob": 0.2
+   },
+   {
+    "start": 56.12,
+    "end": 56.36,
+    "word": " my",
+    "prob": 0.94
+   },
+   {
+    "start": 56.36,
+    "end": 56.76,
+    "word": " gosh,",
+    "prob": 0.86
+   },
+   {
+    "start": 56.94,
+    "end": 56.98,
+    "word": " yo",
+    "prob": 0.93
+   }
+  ]
+ },
+ {
+  "start": 56.98,
+  "end": 58.52,
+  "text": "Long as you think about teakim,",
+  "words": [
+   {
+    "start": 56.98,
+    "end": 57.66,
+    "word": " Long",
+    "prob": 0.01
+   },
+   {
+    "start": 57.66,
+    "end": 57.78,
+    "word": " as",
+    "prob": 0.02
+   },
+   {
+    "start": 57.78,
+    "end": 57.82,
+    "word": " you",
+    "prob": 0.73
+   },
+   {
+    "start": 57.82,
+    "end": 57.96,
+    "word": " think",
+    "prob": 0.47
+   },
+   {
+    "start": 57.96,
+    "end": 58.18,
+    "word": " about",
+    "prob": 0.85
+   },
+   {
+    "start": 58.18,
+    "end": 58.52,
+    "word": " teakim,",
+    "prob": 0.2
+   }
+  ]
+ },
+ {
+  "start": 58.62,
+  "end": 59.6,
+  "text": "the most moment of the video,",
+  "words": [
+   {
+    "start": 58.62,
+    "end": 58.62,
+    "word": " the",
+    "prob": 0.08
+   },
+   {
+    "start": 58.62,
+    "end": 58.84,
+    "word": " most",
+    "prob": 0.19
+   },
+   {
+    "start": 58.84,
+    "end": 59.28,
+    "word": " moment",
+    "prob": 0.1
+   },
+   {
+    "start": 59.28,
+    "end": 59.38,
+    "word": " of",
+    "prob": 0.26
+   },
+   {
+    "start": 59.38,
+    "end": 59.44,
+    "word": " the",
+    "prob": 0.62
+   },
+   {
+    "start": 59.44,
+    "end": 59.6,
+    "word": " video,",
+    "prob": 0.42
+   }
+  ]
+ },
+ {
+  "start": 59.78,
+  "end": 60.96,
+  "text": "two hour shoot today.",
+  "words": [
+   {
+    "start": 59.78,
+    "end": 60.06,
+    "word": " two",
+    "prob": 0.2
+   },
+   {
+    "start": 60.06,
+    "end": 60.52,
+    "word": " hour",
+    "prob": 0.42
+   },
+   {
+    "start": 60.52,
+    "end": 60.66,
+    "word": " shoot",
+    "prob": 0.09
+   },
+   {
+    "start": 60.66,
+    "end": 60.96,
+    "word": " today.",
+    "prob": 0.62
+   }
+  ]
+ },
+ {
+  "start": 61.1,
+  "end": 61.26,
+  "text": "No.",
+  "words": [
+   {
+    "start": 61.1,
+    "end": 61.26,
+    "word": " No.",
+    "prob": 0.88
+   }
+  ]
+ },
+ {
+  "start": 62.52,
+  "end": 64.6,
+  "text": "Today, guys, today is a long stream.",
+  "words": [
+   {
+    "start": 62.52,
+    "end": 62.88,
+    "word": " Today,",
+    "prob": 0.95
+   },
+   {
+    "start": 62.88,
+    "end": 63.24,
+    "word": " guys,",
+    "prob": 0.92
+   },
+   {
+    "start": 63.38,
+    "end": 63.5,
+    "word": " today",
+    "prob": 0.99
+   },
+   {
+    "start": 63.5,
+    "end": 63.9,
+    "word": " is",
+    "prob": 0.93
+   },
+   {
+    "start": 63.9,
+    "end": 63.98,
+    "word": " a",
+    "prob": 1.0
+   },
+   {
+    "start": 63.98,
+    "end": 64.24,
+    "word": " long",
+    "prob": 0.99
+   },
+   {
+    "start": 64.24,
+    "end": 64.6,
+    "word": " stream.",
+    "prob": 0.38
+   }
+  ]
+ },
+ {
+  "start": 65.44,
+  "end": 66.86,
+  "text": "I got five hours for you.",
+  "words": [
+   {
+    "start": 65.44,
+    "end": 65.8,
+    "word": " I",
+    "prob": 0.96
+   },
+   {
+    "start": 65.8,
+    "end": 65.9,
+    "word": " got",
+    "prob": 0.87
+   },
+   {
+    "start": 65.9,
+    "end": 66.24,
+    "word": " five",
+    "prob": 0.96
+   },
+   {
+    "start": 66.24,
+    "end": 66.52,
+    "word": " hours",
+    "prob": 1.0
+   },
+   {
+    "start": 66.52,
+    "end": 66.72,
+    "word": " for",
+    "prob": 1.0
+   },
+   {
+    "start": 66.72,
+    "end": 66.86,
+    "word": " you.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 68.18,
+  "end": 69.46,
+  "text": "I got five hours for you.",
+  "words": [
+   {
+    "start": 68.18,
+    "end": 68.54,
+    "word": " I",
+    "prob": 0.95
+   },
+   {
+    "start": 68.54,
+    "end": 68.64,
+    "word": " got",
+    "prob": 0.98
+   },
+   {
+    "start": 68.64,
+    "end": 68.86,
+    "word": " five",
+    "prob": 0.99
+   },
+   {
+    "start": 68.86,
+    "end": 69.1,
+    "word": " hours",
+    "prob": 0.99
+   },
+   {
+    "start": 69.1,
+    "end": 69.3,
+    "word": " for",
+    "prob": 1.0
+   },
+   {
+    "start": 69.3,
+    "end": 69.46,
+    "word": " you.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 69.6,
+  "end": 70.0,
+  "text": "No, no, no.",
+  "words": [
+   {
+    "start": 69.6,
+    "end": 69.66,
+    "word": " No,",
+    "prob": 0.99
+   },
+   {
+    "start": 69.78,
+    "end": 69.78,
+    "word": " no,",
+    "prob": 0.92
+   },
+   {
+    "start": 70.0,
+    "end": 70.0,
+    "word": " no.",
+    "prob": 0.9
+   }
+  ]
+ },
+ {
+  "start": 70.16,
+  "end": 70.94,
+  "text": "Maybe I have six.",
+  "words": [
+   {
+    "start": 70.16,
+    "end": 70.38,
+    "word": " Maybe",
+    "prob": 0.99
+   },
+   {
+    "start": 70.38,
+    "end": 70.62,
+    "word": " I",
+    "prob": 0.96
+   },
+   {
+    "start": 70.62,
+    "end": 70.7,
+    "word": " have",
+    "prob": 0.49
+   },
+   {
+    "start": 70.7,
+    "end": 70.94,
+    "word": " six.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 71.32,
+  "end": 72.38,
+  "text": "Maybe I have six hours.",
+  "words": [
+   {
+    "start": 71.32,
+    "end": 71.56,
+    "word": " Maybe",
+    "prob": 0.98
+   },
+   {
+    "start": 71.56,
+    "end": 71.86,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 71.86,
+    "end": 71.88,
+    "word": " have",
+    "prob": 0.99
+   },
+   {
+    "start": 71.88,
+    "end": 72.08,
+    "word": " six",
+    "prob": 1.0
+   },
+   {
+    "start": 72.08,
+    "end": 72.38,
+    "word": " hours.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 72.66,
+  "end": 73.12,
+  "text": "I'll let you know.",
+  "words": [
+   {
+    "start": 72.66,
+    "end": 72.76,
+    "word": " I'll",
+    "prob": 0.99
+   },
+   {
+    "start": 72.76,
+    "end": 72.84,
+    "word": " let",
+    "prob": 1.0
+   },
+   {
+    "start": 72.84,
+    "end": 72.96,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 72.96,
+    "end": 73.12,
+    "word": " know.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 73.54,
+  "end": 74.4,
+  "text": "Guys, listen, listen.",
+  "words": [
+   {
+    "start": 73.54,
+    "end": 73.6,
+    "word": " Guys,",
+    "prob": 1.0
+   },
+   {
+    "start": 73.84,
+    "end": 73.9,
+    "word": " listen,",
+    "prob": 1.0
+   },
+   {
+    "start": 74.28,
+    "end": 74.4,
+    "word": " listen.",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 74.8,
+  "end": 75.0,
+  "text": "No, no, no.",
+  "words": [
+   {
+    "start": 74.8,
+    "end": 74.8,
+    "word": " No,",
+    "prob": 0.99
+   },
+   {
+    "start": 74.9,
+    "end": 74.9,
+    "word": " no,",
+    "prob": 0.98
+   },
+   {
+    "start": 75.0,
+    "end": 75.0,
+    "word": " no.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 75.26,
+  "end": 76.12,
+  "text": "No, maybe six.",
+  "words": [
+   {
+    "start": 75.26,
+    "end": 75.44,
+    "word": " No,",
+    "prob": 0.93
+   },
+   {
+    "start": 75.56,
+    "end": 75.84,
+    "word": " maybe",
+    "prob": 0.99
+   },
+   {
+    "start": 75.84,
+    "end": 76.12,
+    "word": " six.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 76.3,
+  "end": 77.12,
+  "text": "Maybe six.",
+  "words": [
+   {
+    "start": 76.3,
+    "end": 76.36,
+    "word": " Maybe",
+    "prob": 0.99
+   },
+   {
+    "start": 76.36,
+    "end": 77.12,
+    "word": " six.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 77.34,
+  "end": 78.6,
+  "text": "Guys, guys, wait.",
+  "words": [
+   {
+    "start": 77.34,
+    "end": 77.34,
+    "word": " Guys,",
+    "prob": 0.99
+   },
+   {
+    "start": 77.94,
+    "end": 78.04,
+    "word": " guys,",
+    "prob": 0.91
+   },
+   {
+    "start": 78.6,
+    "end": 78.6,
+    "word": " wait.",
+    "prob": 0.9
+   }
+  ]
+ },
+ {
+  "start": 79.26,
+  "end": 79.66,
+  "text": "Rose hit five.",
+  "words": [
+   {
+    "start": 79.26,
+    "end": 79.3,
+    "word": " Rose",
+    "prob": 0.39
+   },
+   {
+    "start": 79.3,
+    "end": 79.44,
+    "word": " hit",
+    "prob": 0.71
+   },
+   {
+    "start": 79.44,
+    "end": 79.66,
+    "word": " five.",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 79.9,
+  "end": 80.26,
+  "text": "No, no, no, no.",
+  "words": [
+   {
+    "start": 79.9,
+    "end": 80.0,
+    "word": " No,",
+    "prob": 0.98
+   },
+   {
+    "start": 80.1,
+    "end": 80.12,
+    "word": " no,",
+    "prob": 0.99
+   },
+   {
+    "start": 80.22,
+    "end": 80.22,
+    "word": " no,",
+    "prob": 0.96
+   },
+   {
+    "start": 80.26,
+    "end": 80.26,
+    "word": " no.",
+    "prob": 0.56
+   }
+  ]
+ },
+ {
+  "start": 80.32,
+  "end": 80.68,
+  "text": "I'm gonna tell you why.",
+  "words": [
+   {
+    "start": 80.32,
+    "end": 80.34,
+    "word": " I'm",
+    "prob": 0.97
+   },
+   {
+    "start": 80.34,
+    "end": 80.38,
+    "word": " gonna",
+    "prob": 0.62
+   },
+   {
+    "start": 80.38,
+    "end": 80.48,
+    "word": " tell",
+    "prob": 0.99
+   },
+   {
+    "start": 80.48,
+    "end": 80.56,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 80.56,
+    "end": 80.68,
+    "word": " why.",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "start": 81.2,
+  "end": 82.04,
+  "text": "I'm gonna tell you why real quick, okay?",
+  "words": [
+   {
+    "start": 81.2,
+    "end": 81.22,
+    "word": " I'm",
+    "prob": 0.98
+   },
+   {
+    "start": 81.22,
+    "end": 81.3,
+    "word": " gonna",
+    "prob": 0.94
+   },
+   {
+    "start": 81.3,
+    "end": 81.38,
+    "word": " tell",
+    "prob": 0.98
+   },
+   {
+    "start": 81.38,
+    "end": 81.44,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 81.44,
+    "end": 81.54,
+    "word": " why",
+    "prob": 1.0
+   },
+   {
+    "start": 81.54,
+    "end": 81.68,
+    "word": " real",
+    "prob": 0.97
+   },
+   {
+    "start": 81.68,
+    "end": 81.82,
+    "word": " quick,",
+    "prob": 1.0
+   },
+   {
+    "start": 82.02,
+    "end": 82.04,
+    "word": " okay?",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "start": 82.54,
+  "end": 85.96,
+  "text": "So, I have a clicks error flying out later.",
+  "words": [
+   {
+    "start": 82.54,
+    "end": 82.7,
+    "word": " So,",
+    "prob": 0.99
+   },
+   {
+    "start": 83.36,
+    "end": 83.94,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 83.94,
+    "end": 84.2,
+    "word": " have",
+    "prob": 1.0
+   },
+   {
+    "start": 84.2,
+    "end": 84.4,
+    "word": " a",
+    "prob": 0.49
+   },
+   {
+    "start": 84.4,
+    "end": 84.88,
+    "word": " clicks",
+    "prob": 0.33
+   },
+   {
+    "start": 84.88,
+    "end": 85.28,
+    "word": " error",
+    "prob": 0.44
+   },
+   {
+    "start": 85.28,
+    "end": 85.56,
+    "word": " flying",
+    "prob": 0.35
+   },
+   {
+    "start": 85.56,
+    "end": 85.78,
+    "word": " out",
+    "prob": 0.92
+   },
+   {
+    "start": 85.78,
+    "end": 85.96,
+    "word": " later.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 86.46,
+  "end": 88.26,
+  "text": "Guys, I've clicked error flying out later.",
+  "words": [
+   {
+    "start": 86.46,
+    "end": 86.9,
+    "word": " Guys,",
+    "prob": 0.25
+   },
+   {
+    "start": 86.98,
+    "end": 87.24,
+    "word": " I've",
+    "prob": 0.79
+   },
+   {
+    "start": 87.24,
+    "end": 87.44,
+    "word": " clicked",
+    "prob": 0.96
+   },
+   {
+    "start": 87.44,
+    "end": 87.7,
+    "word": " error",
+    "prob": 0.01
+   },
+   {
+    "start": 87.7,
+    "end": 87.92,
+    "word": " flying",
+    "prob": 0.0
+   },
+   {
+    "start": 87.92,
+    "end": 88.1,
+    "word": " out",
+    "prob": 0.61
+   },
+   {
+    "start": 88.1,
+    "end": 88.26,
+    "word": " later.",
+    "prob": 0.95
+   }
+  ]
+ },
+ {
+  "start": 88.62,
+  "end": 89.86,
+  "text": "Two hours, BTW.",
+  "words": [
+   {
+    "start": 88.62,
+    "end": 88.7,
+    "word": " Two",
+    "prob": 0.06
+   },
+   {
+    "start": 88.7,
+    "end": 89.0,
+    "word": " hours,",
+    "prob": 0.98
+   },
+   {
+    "start": 89.0,
+    "end": 89.86,
+    "word": " BTW.",
+    "prob": 0.88
+   }
+  ]
+ },
+ {
+  "start": 90.28,
+  "end": 91.14,
+  "text": "Okay, wait, wait, guys.",
+  "words": [
+   {
+    "start": 90.28,
+    "end": 90.38,
+    "word": " Okay,",
+    "prob": 0.8
+   },
+   {
+    "start": 90.52,
+    "end": 90.66,
+    "word": " wait,",
+    "prob": 0.98
+   },
+   {
+    "start": 90.84,
+    "end": 90.94,
+    "word": " wait,",
+    "prob": 0.92
+   },
+   {
+    "start": 91.14,
+    "end": 91.14,
+    "word": " guys.",
+    "prob": 0.8
+   }
+  ]
+ },
+ {
+  "start": 91.58,
+  "end": 91.98,
+  "text": "Wait, wait.",
+  "words": [
+   {
+    "start": 91.58,
+    "end": 91.7,
+    "word": " Wait,",
+    "prob": 0.94
+   },
+   {
+    "start": 91.92,
+    "end": 91.98,
+    "word": " wait.",
+    "prob": 0.94
+   }
+  ]
+ },
+ {
+  "start": 92.24,
+  "end": 93.04,
+  "text": "Nobody's just coming out.",
+  "words": [
+   {
+    "start": 92.24,
+    "end": 92.44,
+    "word": " Nobody's",
+    "prob": 0.77
+   },
+   {
+    "start": 92.44,
+    "end": 92.58,
+    "word": " just",
+    "prob": 0.54
+   },
+   {
+    "start": 92.58,
+    "end": 92.82,
+    "word": " coming",
+    "prob": 0.96
+   },
+   {
+    "start": 92.82,
+    "end": 93.04,
+    "word": " out.",
+    "prob": 0.88
+   }
+  ]
+ },
+ {
+  "start": 93.34,
+  "end": 94.72,
+  "text": "We have to talk about something very serious.",
+  "words": [
+   {
+    "start": 93.34,
+    "end": 93.5,
+    "word": " We",
+    "prob": 0.99
+   },
+   {
+    "start": 93.5,
+    "end": 93.6,
+    "word": " have",
+    "prob": 0.98
+   },
+   {
+    "start": 93.6,
+    "end": 93.72,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 93.72,
+    "end": 93.82,
+    "word": " talk",
+    "prob": 0.99
+   },
+   {
+    "start": 93.82,
+    "end": 94.04,
+    "word": " about",
+    "prob": 0.99
+   },
+   {
+    "start": 94.04,
+    "end": 94.14,
+    "word": " something",
+    "prob": 0.98
+   },
+   {
+    "start": 94.14,
+    "end": 94.44,
+    "word": " very",
+    "prob": 0.97
+   },
+   {
+    "start": 94.44,
+    "end": 94.72,
+    "word": " serious.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 95.62,
+  "end": 96.04,
+  "text": "Okay.",
+  "words": [
+   {
+    "start": 95.62,
+    "end": 96.04,
+    "word": " Okay.",
+    "prob": 0.88
+   }
+  ]
+ },
+ {
+  "start": 96.38,
+  "end": 97.32,
+  "text": "Yo, dude, dude, dude.",
+  "words": [
+   {
+    "start": 96.38,
+    "end": 96.38,
+    "word": " Yo,",
+    "prob": 0.84
+   },
+   {
+    "start": 96.68,
+    "end": 96.68,
+    "word": " dude,",
+    "prob": 0.19
+   },
+   {
+    "start": 97.02,
+    "end": 97.02,
+    "word": " dude,",
+    "prob": 0.56
+   },
+   {
+    "start": 97.32,
+    "end": 97.32,
+    "word": " dude.",
+    "prob": 0.87
+   }
+  ]
+ },
+ {
+  "start": 98.18,
+  "end": 98.48,
+  "text": "No, you.",
+  "words": [
+   {
+    "start": 98.18,
+    "end": 98.18,
+    "word": " No,",
+    "prob": 0.13
+   },
+   {
+    "start": 98.42,
+    "end": 98.48,
+    "word": " you.",
+    "prob": 0.31
+   }
+  ]
+ },
+ {
+  "start": 98.62,
+  "end": 98.92,
+  "text": "Um.",
+  "words": [
+   {
+    "start": 98.62,
+    "end": 98.92,
+    "word": " Um.",
+    "prob": 0.21
+   }
+  ]
+ },
+ {
+  "start": 100.56,
+  "end": 102.04,
+  "text": "We need to talk about something very serious, okay?",
+  "words": [
+   {
+    "start": 100.56,
+    "end": 100.56,
+    "word": " We",
+    "prob": 0.71
+   },
+   {
+    "start": 100.56,
+    "end": 100.66,
+    "word": " need",
+    "prob": 0.99
+   },
+   {
+    "start": 100.66,
+    "end": 100.7,
+    "word": " to",
+    "prob": 0.91
+   },
+   {
+    "start": 100.7,
+    "end": 100.78,
+    "word": " talk",
+    "prob": 0.61
+   },
+   {
+    "start": 100.78,
+    "end": 100.88,
+    "word": " about",
+    "prob": 0.99
+   },
+   {
+    "start": 100.88,
+    "end": 101.0,
+    "word": " something",
+    "prob": 0.9
+   },
+   {
+    "start": 101.0,
+    "end": 101.22,
+    "word": " very",
+    "prob": 0.98
+   },
+   {
+    "start": 101.22,
+    "end": 101.5,
+    "word": " serious,",
+    "prob": 1.0
+   },
+   {
+    "start": 101.82,
+    "end": 102.04,
+    "word": " okay?",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "start": 103.18,
+  "end": 106.04,
+  "text": "So, what are you guys' thoughts on my haircut?",
+  "words": [
+   {
+    "start": 103.18,
+    "end": 103.4,
+    "word": " So,",
+    "prob": 0.99
+   },
+   {
+    "start": 103.64,
+    "end": 104.06,
+    "word": " what",
+    "prob": 0.99
+   },
+   {
+    "start": 104.06,
+    "end": 104.14,
+    "word": " are",
+    "prob": 0.51
+   },
+   {
+    "start": 104.14,
+    "end": 104.22,
+    "word": " you",
+    "prob": 0.97
+   },
+   {
+    "start": 104.22,
+    "end": 104.36,
+    "word": " guys'",
+    "prob": 0.99
+   },
+   {
+    "start": 104.5,
+    "end": 104.68,
+    "word": " thoughts",
+    "prob": 1.0
+   },
+   {
+    "start": 104.68,
+    "end": 105.54,
+    "word": " on",
+    "prob": 0.97
+   },
+   {
+    "start": 105.54,
+    "end": 105.76,
+    "word": " my",
+    "prob": 0.99
+   },
+   {
+    "start": 105.76,
+    "end": 106.04,
+    "word": " haircut?",
+    "prob": 0.96
+   }
+  ]
+ },
+ {
+  "start": 106.52,
+  "end": 107.62,
+  "text": "I found a brand new barber.",
+  "words": [
+   {
+    "start": 106.52,
+    "end": 106.56,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 106.56,
+    "end": 106.72,
+    "word": " found",
+    "prob": 0.98
+   },
+   {
+    "start": 106.72,
+    "end": 106.86,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 106.86,
+    "end": 107.04,
+    "word": " brand",
+    "prob": 1.0
+   },
+   {
+    "start": 107.04,
+    "end": 107.26,
+    "word": " new",
+    "prob": 0.89
+   },
+   {
+    "start": 107.26,
+    "end": 107.62,
+    "word": " barber.",
+    "prob": 0.91
+   }
+  ]
+ },
+ {
+  "start": 108.28,
+  "end": 109.32,
+  "text": "I think he's pretty good.",
+  "words": [
+   {
+    "start": 108.28,
+    "end": 108.32,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 108.32,
+    "end": 108.68,
+    "word": " think",
+    "prob": 0.85
+   },
+   {
+    "start": 108.68,
+    "end": 108.88,
+    "word": " he's",
+    "prob": 0.99
+   },
+   {
+    "start": 108.88,
+    "end": 109.04,
+    "word": " pretty",
+    "prob": 1.0
+   },
+   {
+    "start": 109.04,
+    "end": 109.32,
+    "word": " good.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 109.62,
+  "end": 111.1,
+  "text": "I really think he's pretty good,",
+  "words": [
+   {
+    "start": 109.62,
+    "end": 109.7,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 109.7,
+    "end": 110.22,
+    "word": " really",
+    "prob": 0.89
+   },
+   {
+    "start": 110.22,
+    "end": 110.54,
+    "word": " think",
+    "prob": 0.99
+   },
+   {
+    "start": 110.54,
+    "end": 110.68,
+    "word": " he's",
+    "prob": 1.0
+   },
+   {
+    "start": 110.68,
+    "end": 110.84,
+    "word": " pretty",
+    "prob": 1.0
+   },
+   {
+    "start": 110.84,
+    "end": 111.1,
+    "word": " good,",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 111.12,
+  "end": 111.8,
+  "text": "so I'm gonna show it.",
+  "words": [
+   {
+    "start": 111.12,
+    "end": 111.28,
+    "word": " so",
+    "prob": 0.99
+   },
+   {
+    "start": 111.28,
+    "end": 111.36,
+    "word": " I'm",
+    "prob": 0.98
+   },
+   {
+    "start": 111.36,
+    "end": 111.44,
+    "word": " gonna",
+    "prob": 0.59
+   },
+   {
+    "start": 111.44,
+    "end": 111.62,
+    "word": " show",
+    "prob": 1.0
+   },
+   {
+    "start": 111.62,
+    "end": 111.8,
+    "word": " it.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 112.22,
+  "end": 113.24,
+  "text": "I need you guys' honest thoughts.",
+  "words": [
+   {
+    "start": 112.22,
+    "end": 112.26,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 112.26,
+    "end": 112.34,
+    "word": " need",
+    "prob": 0.96
+   },
+   {
+    "start": 112.34,
+    "end": 112.44,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 112.44,
+    "end": 112.54,
+    "word": " guys'",
+    "prob": 0.99
+   },
+   {
+    "start": 112.68,
+    "end": 112.92,
+    "word": " honest",
+    "prob": 0.99
+   },
+   {
+    "start": 112.92,
+    "end": 113.24,
+    "word": " thoughts.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 113.76,
+  "end": 115.08,
+  "text": "Do I keep on going on?",
+  "words": [
+   {
+    "start": 113.76,
+    "end": 113.82,
+    "word": " Do",
+    "prob": 1.0
+   },
+   {
+    "start": 113.82,
+    "end": 113.96,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 113.96,
+    "end": 114.16,
+    "word": " keep",
+    "prob": 0.99
+   },
+   {
+    "start": 114.16,
+    "end": 114.4,
+    "word": " on",
+    "prob": 0.96
+   },
+   {
+    "start": 114.4,
+    "end": 114.82,
+    "word": " going",
+    "prob": 0.95
+   },
+   {
+    "start": 114.82,
+    "end": 115.08,
+    "word": " on?",
+    "prob": 0.37
+   }
+  ]
+ },
+ {
+  "start": 115.08,
+  "end": 116.54,
+  "text": "Or do I drop his ass?",
+  "words": [
+   {
+    "start": 115.08,
+    "end": 115.46,
+    "word": " Or",
+    "prob": 0.49
+   },
+   {
+    "start": 115.46,
+    "end": 115.58,
+    "word": " do",
+    "prob": 0.97
+   },
+   {
+    "start": 115.58,
+    "end": 115.74,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 115.74,
+    "end": 116.12,
+    "word": " drop",
+    "prob": 0.98
+   },
+   {
+    "start": 116.12,
+    "end": 116.36,
+    "word": " his",
+    "prob": 0.99
+   },
+   {
+    "start": 116.36,
+    "end": 116.54,
+    "word": " ass?",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 116.86,
+  "end": 117.06,
+  "text": "Let me know.",
+  "words": [
+   {
+    "start": 116.86,
+    "end": 116.94,
+    "word": " Let",
+    "prob": 0.7
+   },
+   {
+    "start": 116.94,
+    "end": 117.0,
+    "word": " me",
+    "prob": 1.0
+   },
+   {
+    "start": 117.0,
+    "end": 117.06,
+    "word": " know.",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 117.18,
+  "end": 117.2,
+  "text": "Ready?",
+  "words": [
+   {
+    "start": 117.18,
+    "end": 117.2,
+    "word": " Ready?",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 126.06,
+  "end": 127.42,
+  "text": "What's your barber blind?",
+  "words": [
+   {
+    "start": 126.06,
+    "end": 126.38,
+    "word": " What's",
+    "prob": 0.48
+   },
+   {
+    "start": 126.38,
+    "end": 126.46,
+    "word": " your",
+    "prob": 0.97
+   },
+   {
+    "start": 126.46,
+    "end": 127.08,
+    "word": " barber",
+    "prob": 0.4
+   },
+   {
+    "start": 127.08,
+    "end": 127.42,
+    "word": " blind?",
+    "prob": 0.8
+   }
+  ]
+ },
+ {
+  "start": 131.5,
+  "end": 132.14,
+  "text": "Okay, be honest.",
+  "words": [
+   {
+    "start": 131.5,
+    "end": 131.82,
+    "word": " Okay,",
+    "prob": 0.7
+   },
+   {
+    "start": 131.92,
+    "end": 131.92,
+    "word": " be",
+    "prob": 0.93
+   },
+   {
+    "start": 131.92,
+    "end": 132.14,
+    "word": " honest.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 133.0,
+  "end": 133.56,
+  "text": "Be honest.",
+  "words": [
+   {
+    "start": 133.0,
+    "end": 133.32,
+    "word": " Be",
+    "prob": 0.99
+   },
+   {
+    "start": 133.32,
+    "end": 133.56,
+    "word": " honest.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 134.08,
+  "end": 135.26,
+  "text": "It's actually pretty good, right?",
+  "words": [
+   {
+    "start": 134.08,
+    "end": 134.32,
+    "word": " It's",
+    "prob": 0.97
+   },
+   {
+    "start": 134.32,
+    "end": 134.52,
+    "word": " actually",
+    "prob": 1.0
+   },
+   {
+    "start": 134.52,
+    "end": 134.76,
+    "word": " pretty",
+    "prob": 1.0
+   },
+   {
+    "start": 134.76,
+    "end": 135.02,
+    "word": " good,",
+    "prob": 1.0
+   },
+   {
+    "start": 135.02,
+    "end": 135.26,
+    "word": " right?",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 135.98,
+  "end": 138.2,
+  "text": "No, no, no, no, no, no, actually, no, no.",
+  "words": [
+   {
+    "start": 135.98,
+    "end": 136.02,
+    "word": " No,",
+    "prob": 0.72
+   },
+   {
+    "start": 136.12,
+    "end": 136.14,
+    "word": " no,",
+    "prob": 0.73
+   },
+   {
+    "start": 136.32,
+    "end": 136.36,
+    "word": " no,",
+    "prob": 0.66
+   },
+   {
+    "start": 136.44,
+    "end": 136.44,
+    "word": " no,",
+    "prob": 0.5
+   },
+   {
+    "start": 136.58,
+    "end": 136.68,
+    "word": " no,",
+    "prob": 0.25
+   },
+   {
+    "start": 136.68,
+    "end": 137.1,
+    "word": " no,",
+    "prob": 0.25
+   },
+   {
+    "start": 137.38,
+    "end": 137.38,
+    "word": " actually,",
+    "prob": 0.09
+   },
+   {
+    "start": 137.6,
+    "end": 137.62,
+    "word": " no,",
+    "prob": 0.9
+   },
+   {
+    "start": 138.2,
+    "end": 138.2,
+    "word": " no.",
+    "prob": 0.88
+   }
+  ]
+ },
+ {
+  "start": 138.32,
+  "end": 140.3,
+  "text": "I think, after taking a shower,",
+  "words": [
+   {
+    "start": 138.32,
+    "end": 138.4,
+    "word": " I",
+    "prob": 0.87
+   },
+   {
+    "start": 138.4,
+    "end": 138.72,
+    "word": " think,",
+    "prob": 1.0
+   },
+   {
+    "start": 139.0,
+    "end": 139.6,
+    "word": " after",
+    "prob": 0.98
+   },
+   {
+    "start": 139.6,
+    "end": 139.96,
+    "word": " taking",
+    "prob": 1.0
+   },
+   {
+    "start": 139.96,
+    "end": 140.08,
+    "word": " a",
+    "prob": 0.82
+   },
+   {
+    "start": 140.08,
+    "end": 140.3,
+    "word": " shower,",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 140.56,
+  "end": 141.16,
+  "text": "I think it's my best haircut.",
+  "words": [
+   {
+    "start": 140.56,
+    "end": 140.56,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 140.56,
+    "end": 140.66,
+    "word": " think",
+    "prob": 1.0
+   },
+   {
+    "start": 140.66,
+    "end": 140.74,
+    "word": " it's",
+    "prob": 0.91
+   },
+   {
+    "start": 140.74,
+    "end": 140.84,
+    "word": " my",
+    "prob": 0.99
+   },
+   {
+    "start": 140.84,
+    "end": 141.02,
+    "word": " best",
+    "prob": 0.99
+   },
+   {
+    "start": 141.02,
+    "end": 141.16,
+    "word": " haircut.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 142.52,
+  "end": 144.32,
+  "text": "Is my barber still employed, y'all, but not?",
+  "words": [
+   {
+    "start": 142.52,
+    "end": 142.84,
+    "word": " Is",
+    "prob": 0.84
+   },
+   {
+    "start": 142.84,
+    "end": 143.04,
+    "word": " my",
+    "prob": 1.0
+   },
+   {
+    "start": 143.04,
+    "end": 143.44,
+    "word": " barber",
+    "prob": 0.97
+   },
+   {
+    "start": 143.44,
+    "end": 143.68,
+    "word": " still",
+    "prob": 0.97
+   },
+   {
+    "start": 143.68,
+    "end": 143.86,
+    "word": " employed,",
+    "prob": 0.22
+   },
+   {
+    "start": 144.04,
+    "end": 144.08,
+    "word": " y",
+    "prob": 0.37
+   },
+   {
+    "start": 144.08,
+    "end": 144.12,
+    "word": "'all,",
+    "prob": 1.0
+   },
+   {
+    "start": 144.2,
+    "end": 144.22,
+    "word": " but",
+    "prob": 0.64
+   },
+   {
+    "start": 144.22,
+    "end": 144.32,
+    "word": " not?",
+    "prob": 0.45
+   }
+  ]
+ },
+ {
+  "start": 144.48,
+  "end": 145.14,
+  "text": "Yo, y'all, y'all, y'all, y'all.",
+  "words": [
+   {
+    "start": 144.48,
+    "end": 144.5,
+    "word": " Yo,",
+    "prob": 0.68
+   },
+   {
+    "start": 144.68,
+    "end": 144.68,
+    "word": " y",
+    "prob": 0.16
+   },
+   {
+    "start": 144.68,
+    "end": 144.74,
+    "word": "'all,",
+    "prob": 0.55
+   },
+   {
+    "start": 144.74,
+    "end": 144.74,
+    "word": " y",
+    "prob": 0.32
+   },
+   {
+    "start": 144.74,
+    "end": 144.76,
+    "word": "'all,",
+    "prob": 0.87
+   },
+   {
+    "start": 144.84,
+    "end": 144.84,
+    "word": " y",
+    "prob": 0.64
+   },
+   {
+    "start": 144.84,
+    "end": 144.84,
+    "word": "'all,",
+    "prob": 0.94
+   },
+   {
+    "start": 144.9,
+    "end": 144.98,
+    "word": " y",
+    "prob": 0.64
+   },
+   {
+    "start": 144.98,
+    "end": 145.14,
+    "word": "'all.",
+    "prob": 0.96
+   }
+  ]
+ },
+ {
+  "start": 145.14,
+  "end": 146.32,
+  "text": "The day, y'all, y'all, y'all,",
+  "words": [
+   {
+    "start": 145.14,
+    "end": 145.14,
+    "word": " The",
+    "prob": 0.05
+   },
+   {
+    "start": 145.14,
+    "end": 145.56,
+    "word": " day,",
+    "prob": 0.98
+   },
+   {
+    "start": 145.8,
+    "end": 145.84,
+    "word": " y",
+    "prob": 0.67
+   },
+   {
+    "start": 145.84,
+    "end": 145.92,
+    "word": "'all,",
+    "prob": 0.98
+   },
+   {
+    "start": 146.32,
+    "end": 146.32,
+    "word": " y",
+    "prob": 0.95
+   },
+   {
+    "start": 146.32,
+    "end": 146.32,
+    "word": "'all,",
+    "prob": 0.98
+   },
+   {
+    "start": 146.32,
+    "end": 146.32,
+    "word": " y",
+    "prob": 0.73
+   },
+   {
+    "start": 146.32,
+    "end": 146.32,
+    "word": "'all,",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "start": 146.32,
+  "end": 147.34,
+  "text": "we're still waiting for you to show",
+  "words": [
+   {
+    "start": 146.32,
+    "end": 146.5,
+    "word": " we're",
+    "prob": 0.71
+   },
+   {
+    "start": 146.5,
+    "end": 146.66,
+    "word": " still",
+    "prob": 1.0
+   },
+   {
+    "start": 146.66,
+    "end": 146.84,
+    "word": " waiting",
+    "prob": 1.0
+   },
+   {
+    "start": 146.84,
+    "end": 147.04,
+    "word": " for",
+    "prob": 1.0
+   },
+   {
+    "start": 147.04,
+    "end": 147.08,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 147.08,
+    "end": 147.24,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 147.24,
+    "end": 147.34,
+    "word": " show",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 147.34,
+  "end": 148.28,
+  "text": "what you fucking look like.",
+  "words": [
+   {
+    "start": 147.34,
+    "end": 147.54,
+    "word": " what",
+    "prob": 0.85
+   },
+   {
+    "start": 147.54,
+    "end": 147.66,
+    "word": " you",
+    "prob": 0.97
+   },
+   {
+    "start": 147.66,
+    "end": 147.94,
+    "word": " fucking",
+    "prob": 0.86
+   },
+   {
+    "start": 147.94,
+    "end": 148.08,
+    "word": " look",
+    "prob": 0.8
+   },
+   {
+    "start": 148.08,
+    "end": 148.28,
+    "word": " like.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 148.42,
+  "end": 149.2,
+  "text": "You fat ogre.",
+  "words": [
+   {
+    "start": 148.42,
+    "end": 148.42,
+    "word": " You",
+    "prob": 0.99
+   },
+   {
+    "start": 148.42,
+    "end": 148.82,
+    "word": " fat",
+    "prob": 0.98
+   },
+   {
+    "start": 148.82,
+    "end": 149.2,
+    "word": " ogre.",
+    "prob": 0.28
+   }
+  ]
+ },
+ {
+  "start": 149.2,
+  "end": 150.02,
+  "text": "Oh, great shit, man.",
+  "words": [
+   {
+    "start": 149.2,
+    "end": 149.24,
+    "word": " Oh,",
+    "prob": 0.04
+   },
+   {
+    "start": 149.42,
+    "end": 149.52,
+    "word": " great",
+    "prob": 0.07
+   },
+   {
+    "start": 149.52,
+    "end": 149.8,
+    "word": " shit,",
+    "prob": 0.64
+   },
+   {
+    "start": 150.0,
+    "end": 150.02,
+    "word": " man.",
+    "prob": 0.88
+   }
+  ]
+ },
+ {
+  "start": 150.28,
+  "end": 150.98,
+  "text": "What does your barber do for a living?",
+  "words": [
+   {
+    "start": 150.28,
+    "end": 150.36,
+    "word": " What",
+    "prob": 0.98
+   },
+   {
+    "start": 150.36,
+    "end": 150.42,
+    "word": " does",
+    "prob": 0.69
+   },
+   {
+    "start": 150.42,
+    "end": 150.46,
+    "word": " your",
+    "prob": 0.1
+   },
+   {
+    "start": 150.46,
+    "end": 150.64,
+    "word": " barber",
+    "prob": 0.81
+   },
+   {
+    "start": 150.64,
+    "end": 150.7,
+    "word": " do",
+    "prob": 0.97
+   },
+   {
+    "start": 150.7,
+    "end": 150.82,
+    "word": " for",
+    "prob": 0.98
+   },
+   {
+    "start": 150.82,
+    "end": 150.82,
+    "word": " a",
+    "prob": 0.42
+   },
+   {
+    "start": 150.82,
+    "end": 150.98,
+    "word": " living?",
+    "prob": 0.93
+   }
+  ]
+ },
+ {
+  "start": 150.98,
+  "end": 151.78,
+  "text": "Nice, you can't, okay.",
+  "words": [
+   {
+    "start": 150.98,
+    "end": 151.12,
+    "word": " Nice,",
+    "prob": 0.89
+   },
+   {
+    "start": 151.28,
+    "end": 151.32,
+    "word": " you",
+    "prob": 0.95
+   },
+   {
+    "start": 151.32,
+    "end": 151.68,
+    "word": " can't,",
+    "prob": 0.99
+   },
+   {
+    "start": 151.76,
+    "end": 151.78,
+    "word": " okay.",
+    "prob": 0.9
+   }
+  ]
+ },
+ {
+  "start": 152.34,
+  "end": 153.36,
+  "text": "Wait, guys, wait, what?",
+  "words": [
+   {
+    "start": 152.34,
+    "end": 152.5,
+    "word": " Wait,",
+    "prob": 0.91
+   },
+   {
+    "start": 152.6,
+    "end": 152.66,
+    "word": " guys,",
+    "prob": 0.94
+   },
+   {
+    "start": 153.0,
+    "end": 153.08,
+    "word": " wait,",
+    "prob": 0.92
+   },
+   {
+    "start": 153.34,
+    "end": 153.36,
+    "word": " what?",
+    "prob": 0.9
+   }
+  ]
+ },
+ {
+  "start": 153.58,
+  "end": 154.5,
+  "text": "You guys don't think this is my best haircut?",
+  "words": [
+   {
+    "start": 153.58,
+    "end": 153.64,
+    "word": " You",
+    "prob": 0.77
+   },
+   {
+    "start": 153.64,
+    "end": 153.72,
+    "word": " guys",
+    "prob": 0.96
+   },
+   {
+    "start": 153.72,
+    "end": 153.84,
+    "word": " don't",
+    "prob": 0.77
+   },
+   {
+    "start": 153.84,
+    "end": 153.9,
+    "word": " think",
+    "prob": 0.93
+   },
+   {
+    "start": 153.9,
+    "end": 153.98,
+    "word": " this",
+    "prob": 0.94
+   },
+   {
+    "start": 153.98,
+    "end": 154.04,
+    "word": " is",
+    "prob": 0.97
+   },
+   {
+    "start": 154.04,
+    "end": 154.14,
+    "word": " my",
+    "prob": 1.0
+   },
+   {
+    "start": 154.14,
+    "end": 154.3,
+    "word": " best",
+    "prob": 1.0
+   },
+   {
+    "start": 154.3,
+    "end": 154.5,
+    "word": " haircut?",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 154.5,
+  "end": 156.34,
+  "text": "I feel clean, I feel more attractive,",
+  "words": [
+   {
+    "start": 154.5,
+    "end": 154.84,
+    "word": " I",
+    "prob": 0.63
+   },
+   {
+    "start": 154.84,
+    "end": 155.06,
+    "word": " feel",
+    "prob": 0.99
+   },
+   {
+    "start": 155.06,
+    "end": 155.32,
+    "word": " clean,",
+    "prob": 0.98
+   },
+   {
+    "start": 155.54,
+    "end": 155.6,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 155.6,
+    "end": 155.78,
+    "word": " feel",
+    "prob": 1.0
+   },
+   {
+    "start": 155.78,
+    "end": 156.04,
+    "word": " more",
+    "prob": 1.0
+   },
+   {
+    "start": 156.04,
+    "end": 156.34,
+    "word": " attractive,",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 156.64,
+  "end": 157.84,
+  "text": "I feel more confident, I shave.",
+  "words": [
+   {
+    "start": 156.64,
+    "end": 156.66,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 156.66,
+    "end": 156.78,
+    "word": " feel",
+    "prob": 1.0
+   },
+   {
+    "start": 156.78,
+    "end": 156.96,
+    "word": " more",
+    "prob": 1.0
+   },
+   {
+    "start": 156.96,
+    "end": 157.26,
+    "word": " confident,",
+    "prob": 0.99
+   },
+   {
+    "start": 157.52,
+    "end": 157.52,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 157.52,
+    "end": 157.84,
+    "word": " shave.",
+    "prob": 0.42
+   }
+  ]
+ },
+ {
+  "start": 158.42,
+  "end": 159.06,
+  "text": "I'm about to see my girlfriend.",
+  "words": [
+   {
+    "start": 158.42,
+    "end": 158.48,
+    "word": " I'm",
+    "prob": 0.96
+   },
+   {
+    "start": 158.48,
+    "end": 158.5,
+    "word": " about",
+    "prob": 0.5
+   },
+   {
+    "start": 158.5,
+    "end": 158.58,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 158.58,
+    "end": 158.68,
+    "word": " see",
+    "prob": 0.93
+   },
+   {
+    "start": 158.68,
+    "end": 158.8,
+    "word": " my",
+    "prob": 0.94
+   },
+   {
+    "start": 158.8,
+    "end": 159.06,
+    "word": " girlfriend.",
+    "prob": 0.96
+   }
+  ]
+ },
+ {
+  "start": 159.86,
+  "end": 161.0,
+  "text": "Life is great, why does it stay short?",
+  "words": [
+   {
+    "start": 159.86,
+    "end": 159.9,
+    "word": " Life",
+    "prob": 0.8
+   },
+   {
+    "start": 159.9,
+    "end": 160.08,
+    "word": " is",
+    "prob": 0.99
+   },
+   {
+    "start": 160.08,
+    "end": 160.32,
+    "word": " great,",
+    "prob": 0.92
+   },
+   {
+    "start": 160.44,
+    "end": 160.52,
+    "word": " why",
+    "prob": 0.82
+   },
+   {
+    "start": 160.52,
+    "end": 160.62,
+    "word": " does",
+    "prob": 0.46
+   },
+   {
+    "start": 160.62,
+    "end": 160.76,
+    "word": " it",
+    "prob": 0.34
+   },
+   {
+    "start": 160.76,
+    "end": 160.86,
+    "word": " stay",
+    "prob": 0.17
+   },
+   {
+    "start": 160.86,
+    "end": 161.0,
+    "word": " short?",
+    "prob": 0.95
+   }
+  ]
+ },
+ {
+  "start": 161.98,
+  "end": 164.08,
+  "text": "Bro, I honestly like you being this short.",
+  "words": [
+   {
+    "start": 161.98,
+    "end": 162.34,
+    "word": " Bro,",
+    "prob": 0.21
+   },
+   {
+    "start": 162.34,
+    "end": 162.7,
+    "word": " I",
+    "prob": 0.81
+   },
+   {
+    "start": 162.7,
+    "end": 163.2,
+    "word": " honestly",
+    "prob": 0.96
+   },
+   {
+    "start": 163.2,
+    "end": 163.44,
+    "word": " like",
+    "prob": 0.97
+   },
+   {
+    "start": 163.44,
+    "end": 163.58,
+    "word": " you",
+    "prob": 0.61
+   },
+   {
+    "start": 163.58,
+    "end": 163.7,
+    "word": " being",
+    "prob": 0.96
+   },
+   {
+    "start": 163.7,
+    "end": 163.88,
+    "word": " this",
+    "prob": 0.9
+   },
+   {
+    "start": 163.88,
+    "end": 164.08,
+    "word": " short.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 164.42,
+  "end": 166.34,
+  "text": "I think when it's long, it's super bad, bro.",
+  "words": [
+   {
+    "start": 164.42,
+    "end": 164.46,
+    "word": " I",
+    "prob": 0.96
+   },
+   {
+    "start": 164.46,
+    "end": 164.58,
+    "word": " think",
+    "prob": 1.0
+   },
+   {
+    "start": 164.58,
+    "end": 164.74,
+    "word": " when",
+    "prob": 0.96
+   },
+   {
+    "start": 164.74,
+    "end": 164.9,
+    "word": " it's",
+    "prob": 0.99
+   },
+   {
+    "start": 164.9,
+    "end": 165.12,
+    "word": " long,",
+    "prob": 1.0
+   },
+   {
+    "start": 165.34,
+    "end": 165.46,
+    "word": " it's",
+    "prob": 0.99
+   },
+   {
+    "start": 165.46,
+    "end": 165.7,
+    "word": " super",
+    "prob": 1.0
+   },
+   {
+    "start": 165.7,
+    "end": 166.16,
+    "word": " bad,",
+    "prob": 1.0
+   },
+   {
+    "start": 166.16,
+    "end": 166.34,
+    "word": " bro.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 166.48,
+  "end": 166.76,
+  "text": "I don't know.",
+  "words": [
+   {
+    "start": 166.48,
+    "end": 166.48,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 166.48,
+    "end": 166.56,
+    "word": " don't",
+    "prob": 1.0
+   },
+   {
+    "start": 166.56,
+    "end": 166.76,
+    "word": " know.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 169.12,
+  "end": 171.0,
+  "text": "Now, haircut is fine, but nothing can face.",
+  "words": [
+   {
+    "start": 169.12,
+    "end": 169.48,
+    "word": " Now,",
+    "prob": 0.75
+   },
+   {
+    "start": 169.54,
+    "end": 169.66,
+    "word": " haircut",
+    "prob": 0.2
+   },
+   {
+    "start": 169.66,
+    "end": 169.96,
+    "word": " is",
+    "prob": 0.59
+   },
+   {
+    "start": 169.96,
+    "end": 170.12,
+    "word": " fine,",
+    "prob": 0.99
+   },
+   {
+    "start": 170.3,
+    "end": 170.32,
+    "word": " but",
+    "prob": 1.0
+   },
+   {
+    "start": 170.32,
+    "end": 170.62,
+    "word": " nothing",
+    "prob": 0.99
+   },
+   {
+    "start": 170.62,
+    "end": 170.82,
+    "word": " can",
+    "prob": 0.82
+   },
+   {
+    "start": 170.82,
+    "end": 171.0,
+    "word": " face.",
+    "prob": 0.5
+   }
+  ]
+ },
+ {
+  "start": 171.02,
+  "end": 172.06,
+  "text": "Go ahead, cut his trash.",
+  "words": [
+   {
+    "start": 171.02,
+    "end": 171.12,
+    "word": " Go",
+    "prob": 0.41
+   },
+   {
+    "start": 171.12,
+    "end": 171.3,
+    "word": " ahead,",
+    "prob": 0.81
+   },
+   {
+    "start": 171.3,
+    "end": 171.64,
+    "word": " cut",
+    "prob": 0.7
+   },
+   {
+    "start": 171.64,
+    "end": 171.84,
+    "word": " his",
+    "prob": 0.44
+   },
+   {
+    "start": 171.84,
+    "end": 172.06,
+    "word": " trash.",
+    "prob": 0.93
+   }
+  ]
+ },
+ {
+  "start": 175.57,
+  "end": 176.13,
+  "text": "Why'd I go live?",
+  "words": [
+   {
+    "start": 175.57,
+    "end": 175.67,
+    "word": " Why'd",
+    "prob": 0.62
+   },
+   {
+    "start": 175.67,
+    "end": 175.81,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 175.81,
+    "end": 175.95,
+    "word": " go",
+    "prob": 1.0
+   },
+   {
+    "start": 175.95,
+    "end": 176.13,
+    "word": " live?",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 176.99,
+  "end": 178.37,
+  "text": "Yo, every day I go live.",
+  "words": [
+   {
+    "start": 176.99,
+    "end": 177.07,
+    "word": " Yo,",
+    "prob": 0.54
+   },
+   {
+    "start": 177.33,
+    "end": 177.55,
+    "word": " every",
+    "prob": 0.92
+   },
+   {
+    "start": 177.55,
+    "end": 177.85,
+    "word": " day",
+    "prob": 1.0
+   },
+   {
+    "start": 177.85,
+    "end": 177.99,
+    "word": " I",
+    "prob": 0.92
+   },
+   {
+    "start": 177.99,
+    "end": 178.17,
+    "word": " go",
+    "prob": 1.0
+   },
+   {
+    "start": 178.17,
+    "end": 178.37,
+    "word": " live.",
+    "prob": 1.0
+   }
+  ]
+ }
+]

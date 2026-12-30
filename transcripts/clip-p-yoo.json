@@ -1,0 +1,1565 @@
+[
+ {
+  "start": 0.56,
+  "end": 0.84,
+  "text": "game.",
+  "words": [
+   {
+    "start": 0.56,
+    "end": 0.84,
+    "word": " game.",
+    "prob": 0.0
+   }
+  ]
+ },
+ {
+  "start": 0.84,
+  "end": 5.96,
+  "text": "What do you mean? You got shit on? Yeah, you can have your little scrim win. I'll have my grands",
+  "words": [
+   {
+    "start": 0.84,
+    "end": 0.84,
+    "word": " What",
+    "prob": 0.05
+   },
+   {
+    "start": 0.84,
+    "end": 0.92,
+    "word": " do",
+    "prob": 0.8
+   },
+   {
+    "start": 0.92,
+    "end": 0.94,
+    "word": " you",
+    "prob": 0.95
+   },
+   {
+    "start": 0.94,
+    "end": 1.04,
+    "word": " mean?",
+    "prob": 0.97
+   },
+   {
+    "start": 1.44,
+    "end": 1.72,
+    "word": " You",
+    "prob": 0.89
+   },
+   {
+    "start": 1.72,
+    "end": 1.86,
+    "word": " got",
+    "prob": 0.77
+   },
+   {
+    "start": 1.86,
+    "end": 2.78,
+    "word": " shit",
+    "prob": 0.11
+   },
+   {
+    "start": 2.78,
+    "end": 2.98,
+    "word": " on?",
+    "prob": 0.97
+   },
+   {
+    "start": 3.84,
+    "end": 4.12,
+    "word": " Yeah,",
+    "prob": 0.93
+   },
+   {
+    "start": 4.18,
+    "end": 4.44,
+    "word": " you",
+    "prob": 0.98
+   },
+   {
+    "start": 4.44,
+    "end": 4.54,
+    "word": " can",
+    "prob": 0.99
+   },
+   {
+    "start": 4.54,
+    "end": 4.66,
+    "word": " have",
+    "prob": 0.99
+   },
+   {
+    "start": 4.66,
+    "end": 4.74,
+    "word": " your",
+    "prob": 0.98
+   },
+   {
+    "start": 4.74,
+    "end": 4.86,
+    "word": " little",
+    "prob": 0.95
+   },
+   {
+    "start": 4.86,
+    "end": 5.08,
+    "word": " scrim",
+    "prob": 0.56
+   },
+   {
+    "start": 5.08,
+    "end": 5.28,
+    "word": " win.",
+    "prob": 0.5
+   },
+   {
+    "start": 5.46,
+    "end": 5.5,
+    "word": " I'll",
+    "prob": 0.98
+   },
+   {
+    "start": 5.5,
+    "end": 5.6,
+    "word": " have",
+    "prob": 0.98
+   },
+   {
+    "start": 5.6,
+    "end": 5.7,
+    "word": " my",
+    "prob": 0.99
+   },
+   {
+    "start": 5.7,
+    "end": 5.96,
+    "word": " grands",
+    "prob": 0.55
+   }
+  ]
+ },
+ {
+  "start": 5.96,
+  "end": 10.6,
+  "text": "win. I'm not getting the grands win. I always get. I've won a grand Snilly every year. Really?",
+  "words": [
+   {
+    "start": 5.96,
+    "end": 6.08,
+    "word": " win.",
+    "prob": 0.27
+   },
+   {
+    "start": 6.74,
+    "end": 7.02,
+    "word": " I'm",
+    "prob": 0.29
+   },
+   {
+    "start": 7.02,
+    "end": 7.1,
+    "word": " not",
+    "prob": 0.98
+   },
+   {
+    "start": 7.1,
+    "end": 7.24,
+    "word": " getting",
+    "prob": 0.97
+   },
+   {
+    "start": 7.24,
+    "end": 7.4,
+    "word": " the",
+    "prob": 0.79
+   },
+   {
+    "start": 7.4,
+    "end": 7.66,
+    "word": " grands",
+    "prob": 0.73
+   },
+   {
+    "start": 7.66,
+    "end": 7.68,
+    "word": " win.",
+    "prob": 0.04
+   },
+   {
+    "start": 7.68,
+    "end": 7.82,
+    "word": " I",
+    "prob": 0.97
+   },
+   {
+    "start": 7.82,
+    "end": 8.0,
+    "word": " always",
+    "prob": 0.99
+   },
+   {
+    "start": 8.0,
+    "end": 8.18,
+    "word": " get.",
+    "prob": 0.99
+   },
+   {
+    "start": 8.46,
+    "end": 8.74,
+    "word": " I've",
+    "prob": 0.93
+   },
+   {
+    "start": 8.74,
+    "end": 8.84,
+    "word": " won",
+    "prob": 0.99
+   },
+   {
+    "start": 8.84,
+    "end": 8.92,
+    "word": " a",
+    "prob": 0.83
+   },
+   {
+    "start": 8.92,
+    "end": 9.08,
+    "word": " grand",
+    "prob": 0.83
+   },
+   {
+    "start": 9.08,
+    "end": 9.52,
+    "word": " Snilly",
+    "prob": 0.55
+   },
+   {
+    "start": 9.52,
+    "end": 9.72,
+    "word": " every",
+    "prob": 0.92
+   },
+   {
+    "start": 9.72,
+    "end": 10.06,
+    "word": " year.",
+    "prob": 0.99
+   },
+   {
+    "start": 10.32,
+    "end": 10.6,
+    "word": " Really?",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 11.7,
+  "end": 18.66,
+  "text": "I got 2023. I got 2024. I mean, I got 2022. I got 2025. I got 2026. What's yours? I'm so",
+  "words": [
+   {
+    "start": 11.7,
+    "end": 11.92,
+    "word": " I",
+    "prob": 0.13
+   },
+   {
+    "start": 11.92,
+    "end": 12.18,
+    "word": " got",
+    "prob": 0.87
+   },
+   {
+    "start": 12.18,
+    "end": 13.04,
+    "word": " 2023.",
+    "prob": 0.72
+   },
+   {
+    "start": 13.44,
+    "end": 13.52,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 13.52,
+    "end": 13.58,
+    "word": " got",
+    "prob": 0.94
+   },
+   {
+    "start": 13.58,
+    "end": 13.98,
+    "word": " 2024.",
+    "prob": 0.35
+   },
+   {
+    "start": 14.52,
+    "end": 14.6,
+    "word": " I",
+    "prob": 0.96
+   },
+   {
+    "start": 14.6,
+    "end": 14.66,
+    "word": " mean,",
+    "prob": 0.94
+   },
+   {
+    "start": 14.66,
+    "end": 14.76,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 14.76,
+    "end": 14.82,
+    "word": " got",
+    "prob": 0.98
+   },
+   {
+    "start": 14.82,
+    "end": 15.02,
+    "word": " 2022.",
+    "prob": 0.48
+   },
+   {
+    "start": 15.52,
+    "end": 15.56,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 15.56,
+    "end": 15.62,
+    "word": " got",
+    "prob": 0.98
+   },
+   {
+    "start": 15.62,
+    "end": 16.0,
+    "word": " 2025.",
+    "prob": 0.62
+   },
+   {
+    "start": 16.28,
+    "end": 16.3,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 16.3,
+    "end": 16.34,
+    "word": " got",
+    "prob": 0.97
+   },
+   {
+    "start": 16.34,
+    "end": 16.78,
+    "word": " 2026.",
+    "prob": 0.91
+   },
+   {
+    "start": 17.28,
+    "end": 17.5,
+    "word": " What's",
+    "prob": 0.36
+   },
+   {
+    "start": 17.5,
+    "end": 17.58,
+    "word": " yours?",
+    "prob": 0.97
+   },
+   {
+    "start": 18.28,
+    "end": 18.56,
+    "word": " I'm",
+    "prob": 0.99
+   },
+   {
+    "start": 18.56,
+    "end": 18.66,
+    "word": " so",
+    "prob": 0.24
+   }
+  ]
+ },
+ {
+  "start": 18.66,
+  "end": 22.48,
+  "text": "working on it, dude. That's OK. But if you have all those wins, shouldn't you be shitting",
+  "words": [
+   {
+    "start": 18.66,
+    "end": 18.88,
+    "word": " working",
+    "prob": 0.99
+   },
+   {
+    "start": 18.88,
+    "end": 19.0,
+    "word": " on",
+    "prob": 1.0
+   },
+   {
+    "start": 19.0,
+    "end": 19.16,
+    "word": " it,",
+    "prob": 0.79
+   },
+   {
+    "start": 19.18,
+    "end": 19.28,
+    "word": " dude.",
+    "prob": 0.98
+   },
+   {
+    "start": 19.8,
+    "end": 20.08,
+    "word": " That's",
+    "prob": 1.0
+   },
+   {
+    "start": 20.08,
+    "end": 20.24,
+    "word": " OK.",
+    "prob": 0.63
+   },
+   {
+    "start": 20.84,
+    "end": 21.12,
+    "word": " But",
+    "prob": 0.94
+   },
+   {
+    "start": 21.12,
+    "end": 21.22,
+    "word": " if",
+    "prob": 0.99
+   },
+   {
+    "start": 21.22,
+    "end": 21.3,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 21.3,
+    "end": 21.38,
+    "word": " have",
+    "prob": 0.97
+   },
+   {
+    "start": 21.38,
+    "end": 21.5,
+    "word": " all",
+    "prob": 0.93
+   },
+   {
+    "start": 21.5,
+    "end": 21.7,
+    "word": " those",
+    "prob": 0.98
+   },
+   {
+    "start": 21.7,
+    "end": 21.78,
+    "word": " wins,",
+    "prob": 0.69
+   },
+   {
+    "start": 21.84,
+    "end": 22.06,
+    "word": " shouldn't",
+    "prob": 0.95
+   },
+   {
+    "start": 22.06,
+    "end": 22.16,
+    "word": " you",
+    "prob": 0.8
+   },
+   {
+    "start": 22.16,
+    "end": 22.28,
+    "word": " be",
+    "prob": 0.98
+   },
+   {
+    "start": 22.28,
+    "end": 22.48,
+    "word": " shitting",
+    "prob": 0.79
+   }
+  ]
+ },
+ {
+  "start": 22.48,
+  "end": 26.38,
+  "text": "on me with ease? That's not how that works. And you know that. I don't know how it works.",
+  "words": [
+   {
+    "start": 22.48,
+    "end": 22.62,
+    "word": " on",
+    "prob": 0.97
+   },
+   {
+    "start": 22.62,
+    "end": 22.7,
+    "word": " me",
+    "prob": 0.99
+   },
+   {
+    "start": 22.7,
+    "end": 22.8,
+    "word": " with",
+    "prob": 0.88
+   },
+   {
+    "start": 22.8,
+    "end": 23.02,
+    "word": " ease?",
+    "prob": 0.99
+   },
+   {
+    "start": 24.08,
+    "end": 24.32,
+    "word": " That's",
+    "prob": 0.99
+   },
+   {
+    "start": 24.32,
+    "end": 24.42,
+    "word": " not",
+    "prob": 1.0
+   },
+   {
+    "start": 24.42,
+    "end": 24.54,
+    "word": " how",
+    "prob": 1.0
+   },
+   {
+    "start": 24.54,
+    "end": 24.64,
+    "word": " that",
+    "prob": 0.99
+   },
+   {
+    "start": 24.64,
+    "end": 24.88,
+    "word": " works.",
+    "prob": 1.0
+   },
+   {
+    "start": 24.94,
+    "end": 25.02,
+    "word": " And",
+    "prob": 0.96
+   },
+   {
+    "start": 25.02,
+    "end": 25.08,
+    "word": " you",
+    "prob": 0.98
+   },
+   {
+    "start": 25.08,
+    "end": 25.2,
+    "word": " know",
+    "prob": 0.98
+   },
+   {
+    "start": 25.2,
+    "end": 25.42,
+    "word": " that.",
+    "prob": 0.92
+   },
+   {
+    "start": 25.56,
+    "end": 25.66,
+    "word": " I",
+    "prob": 0.66
+   },
+   {
+    "start": 25.66,
+    "end": 25.8,
+    "word": " don't",
+    "prob": 0.7
+   },
+   {
+    "start": 25.8,
+    "end": 25.94,
+    "word": " know",
+    "prob": 0.99
+   },
+   {
+    "start": 25.94,
+    "end": 26.06,
+    "word": " how",
+    "prob": 0.99
+   },
+   {
+    "start": 26.06,
+    "end": 26.16,
+    "word": " it",
+    "prob": 0.98
+   },
+   {
+    "start": 26.16,
+    "end": 26.38,
+    "word": " works.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 26.42,
+  "end": 29.86,
+  "text": "You have all these wins that you're flexing on, but you can't kill me in a one-by-one. Probably",
+  "words": [
+   {
+    "start": 26.42,
+    "end": 26.48,
+    "word": " You",
+    "prob": 0.99
+   },
+   {
+    "start": 26.48,
+    "end": 26.56,
+    "word": " have",
+    "prob": 1.0
+   },
+   {
+    "start": 26.56,
+    "end": 26.64,
+    "word": " all",
+    "prob": 1.0
+   },
+   {
+    "start": 26.64,
+    "end": 26.8,
+    "word": " these",
+    "prob": 0.99
+   },
+   {
+    "start": 26.8,
+    "end": 26.96,
+    "word": " wins",
+    "prob": 0.93
+   },
+   {
+    "start": 26.96,
+    "end": 27.12,
+    "word": " that",
+    "prob": 0.98
+   },
+   {
+    "start": 27.12,
+    "end": 27.26,
+    "word": " you're",
+    "prob": 0.85
+   },
+   {
+    "start": 27.26,
+    "end": 27.54,
+    "word": " flexing",
+    "prob": 0.93
+   },
+   {
+    "start": 27.54,
+    "end": 27.56,
+    "word": " on,",
+    "prob": 0.73
+   },
+   {
+    "start": 27.66,
+    "end": 27.7,
+    "word": " but",
+    "prob": 0.75
+   },
+   {
+    "start": 27.7,
+    "end": 27.82,
+    "word": " you",
+    "prob": 0.98
+   },
+   {
+    "start": 27.82,
+    "end": 28.02,
+    "word": " can't",
+    "prob": 1.0
+   },
+   {
+    "start": 28.02,
+    "end": 28.12,
+    "word": " kill",
+    "prob": 1.0
+   },
+   {
+    "start": 28.12,
+    "end": 28.26,
+    "word": " me",
+    "prob": 1.0
+   },
+   {
+    "start": 28.26,
+    "end": 28.3,
+    "word": " in",
+    "prob": 0.79
+   },
+   {
+    "start": 28.3,
+    "end": 28.38,
+    "word": " a",
+    "prob": 0.86
+   },
+   {
+    "start": 28.38,
+    "end": 28.44,
+    "word": " one",
+    "prob": 0.76
+   },
+   {
+    "start": 28.44,
+    "end": 28.54,
+    "word": "-by",
+    "prob": 0.5
+   },
+   {
+    "start": 28.54,
+    "end": 28.7,
+    "word": "-one.",
+    "prob": 0.98
+   },
+   {
+    "start": 29.58,
+    "end": 29.86,
+    "word": " Probably",
+    "prob": 0.55
+   }
+  ]
+ },
+ {
+  "start": 29.86,
+  "end": 33.96,
+  "text": "sometimes that's like the cookie crumbles. You played it well. I can get your wall. Unfortunately,",
+  "words": [
+   {
+    "start": 29.86,
+    "end": 30.16,
+    "word": " sometimes",
+    "prob": 0.07
+   },
+   {
+    "start": 30.16,
+    "end": 30.34,
+    "word": " that's",
+    "prob": 0.75
+   },
+   {
+    "start": 30.34,
+    "end": 30.48,
+    "word": " like",
+    "prob": 0.42
+   },
+   {
+    "start": 30.48,
+    "end": 30.58,
+    "word": " the",
+    "prob": 0.94
+   },
+   {
+    "start": 30.58,
+    "end": 30.72,
+    "word": " cookie",
+    "prob": 0.18
+   },
+   {
+    "start": 30.72,
+    "end": 31.08,
+    "word": " crumbles.",
+    "prob": 0.96
+   },
+   {
+    "start": 31.2,
+    "end": 31.2,
+    "word": " You",
+    "prob": 0.87
+   },
+   {
+    "start": 31.2,
+    "end": 31.32,
+    "word": " played",
+    "prob": 0.95
+   },
+   {
+    "start": 31.32,
+    "end": 31.42,
+    "word": " it",
+    "prob": 0.94
+   },
+   {
+    "start": 31.42,
+    "end": 31.56,
+    "word": " well.",
+    "prob": 0.77
+   },
+   {
+    "start": 31.84,
+    "end": 31.86,
+    "word": " I",
+    "prob": 0.97
+   },
+   {
+    "start": 31.86,
+    "end": 31.96,
+    "word": " can",
+    "prob": 0.73
+   },
+   {
+    "start": 31.96,
+    "end": 32.1,
+    "word": " get",
+    "prob": 0.89
+   },
+   {
+    "start": 32.1,
+    "end": 32.2,
+    "word": " your",
+    "prob": 0.87
+   },
+   {
+    "start": 32.2,
+    "end": 32.38,
+    "word": " wall.",
+    "prob": 0.56
+   },
+   {
+    "start": 33.68,
+    "end": 33.96,
+    "word": " Unfortunately,",
+    "prob": 0.72
+   }
+  ]
+ },
+ {
+  "start": 34.32,
+  "end": 38.88,
+  "text": "you should have been dead before you even had the chance to get my wallet. He won 99. That",
+  "words": [
+   {
+    "start": 34.32,
+    "end": 34.42,
+    "word": " you",
+    "prob": 0.91
+   },
+   {
+    "start": 34.42,
+    "end": 34.64,
+    "word": " should",
+    "prob": 0.88
+   },
+   {
+    "start": 34.64,
+    "end": 34.72,
+    "word": " have",
+    "prob": 0.88
+   },
+   {
+    "start": 34.72,
+    "end": 34.82,
+    "word": " been",
+    "prob": 1.0
+   },
+   {
+    "start": 34.82,
+    "end": 35.0,
+    "word": " dead",
+    "prob": 1.0
+   },
+   {
+    "start": 35.0,
+    "end": 35.3,
+    "word": " before",
+    "prob": 0.99
+   },
+   {
+    "start": 35.3,
+    "end": 35.46,
+    "word": " you",
+    "prob": 0.59
+   },
+   {
+    "start": 35.46,
+    "end": 35.56,
+    "word": " even",
+    "prob": 0.65
+   },
+   {
+    "start": 35.56,
+    "end": 35.64,
+    "word": " had",
+    "prob": 0.62
+   },
+   {
+    "start": 35.64,
+    "end": 35.74,
+    "word": " the",
+    "prob": 0.85
+   },
+   {
+    "start": 35.74,
+    "end": 35.88,
+    "word": " chance",
+    "prob": 0.99
+   },
+   {
+    "start": 35.88,
+    "end": 36.0,
+    "word": " to",
+    "prob": 0.69
+   },
+   {
+    "start": 36.0,
+    "end": 36.04,
+    "word": " get",
+    "prob": 0.82
+   },
+   {
+    "start": 36.04,
+    "end": 36.14,
+    "word": " my",
+    "prob": 0.98
+   },
+   {
+    "start": 36.14,
+    "end": 36.32,
+    "word": " wallet.",
+    "prob": 0.22
+   },
+   {
+    "start": 36.32,
+    "end": 36.46,
+    "word": " He",
+    "prob": 0.33
+   },
+   {
+    "start": 36.46,
+    "end": 36.58,
+    "word": " won",
+    "prob": 0.8
+   },
+   {
+    "start": 36.58,
+    "end": 36.92,
+    "word": " 99.",
+    "prob": 0.74
+   },
+   {
+    "start": 38.6,
+    "end": 38.88,
+    "word": " That",
+    "prob": 0.79
+   }
+  ]
+ },
+ {
+  "start": 39.2,
+  "end": 44.58,
+  "text": "was a good pump, but you were low too. I should get. I was still at HV. I don't know, dude.",
+  "words": [
+   {
+    "start": 39.2,
+    "end": 39.48,
+    "word": " was",
+    "prob": 0.52
+   },
+   {
+    "start": 39.48,
+    "end": 39.58,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 39.58,
+    "end": 39.66,
+    "word": " good",
+    "prob": 1.0
+   },
+   {
+    "start": 39.66,
+    "end": 39.82,
+    "word": " pump,",
+    "prob": 0.97
+   },
+   {
+    "start": 39.9,
+    "end": 40.12,
+    "word": " but",
+    "prob": 1.0
+   },
+   {
+    "start": 40.12,
+    "end": 40.26,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 40.26,
+    "end": 40.36,
+    "word": " were",
+    "prob": 0.5
+   },
+   {
+    "start": 40.36,
+    "end": 40.5,
+    "word": " low",
+    "prob": 0.79
+   },
+   {
+    "start": 40.5,
+    "end": 40.7,
+    "word": " too.",
+    "prob": 0.53
+   },
+   {
+    "start": 41.02,
+    "end": 41.14,
+    "word": " I",
+    "prob": 0.72
+   },
+   {
+    "start": 41.14,
+    "end": 41.3,
+    "word": " should",
+    "prob": 0.64
+   },
+   {
+    "start": 41.3,
+    "end": 41.48,
+    "word": " get.",
+    "prob": 0.76
+   },
+   {
+    "start": 41.9,
+    "end": 42.18,
+    "word": " I",
+    "prob": 0.91
+   },
+   {
+    "start": 42.18,
+    "end": 42.3,
+    "word": " was",
+    "prob": 0.96
+   },
+   {
+    "start": 42.3,
+    "end": 42.46,
+    "word": " still",
+    "prob": 0.98
+   },
+   {
+    "start": 42.46,
+    "end": 42.86,
+    "word": " at",
+    "prob": 0.6
+   },
+   {
+    "start": 42.86,
+    "end": 43.14,
+    "word": " HV.",
+    "prob": 0.54
+   },
+   {
+    "start": 43.88,
+    "end": 44.16,
+    "word": " I",
+    "prob": 0.97
+   },
+   {
+    "start": 44.16,
+    "end": 44.26,
+    "word": " don't",
+    "prob": 0.99
+   },
+   {
+    "start": 44.26,
+    "end": 44.42,
+    "word": " know,",
+    "prob": 0.99
+   },
+   {
+    "start": 44.48,
+    "end": 44.58,
+    "word": " dude.",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 44.72,
+  "end": 48.74,
+  "text": "I just feel like recently, like you're all spawns. Like, you know, when we even used",
+  "words": [
+   {
+    "start": 44.72,
+    "end": 44.72,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 44.72,
+    "end": 44.84,
+    "word": " just",
+    "prob": 0.99
+   },
+   {
+    "start": 44.84,
+    "end": 44.94,
+    "word": " feel",
+    "prob": 0.99
+   },
+   {
+    "start": 44.94,
+    "end": 45.06,
+    "word": " like",
+    "prob": 0.99
+   },
+   {
+    "start": 45.06,
+    "end": 45.26,
+    "word": " recently,",
+    "prob": 0.94
+   },
+   {
+    "start": 45.26,
+    "end": 45.64,
+    "word": " like",
+    "prob": 0.98
+   },
+   {
+    "start": 45.64,
+    "end": 46.26,
+    "word": " you're",
+    "prob": 0.84
+   },
+   {
+    "start": 46.26,
+    "end": 46.36,
+    "word": " all",
+    "prob": 0.95
+   },
+   {
+    "start": 46.36,
+    "end": 46.5,
+    "word": " spawns.",
+    "prob": 0.34
+   },
+   {
+    "start": 46.7,
+    "end": 46.98,
+    "word": " Like,",
+    "prob": 0.86
+   },
+   {
+    "start": 47.36,
+    "end": 47.92,
+    "word": " you",
+    "prob": 0.97
+   },
+   {
+    "start": 47.92,
+    "end": 48.06,
+    "word": " know,",
+    "prob": 1.0
+   },
+   {
+    "start": 48.1,
+    "end": 48.2,
+    "word": " when",
+    "prob": 0.99
+   },
+   {
+    "start": 48.2,
+    "end": 48.3,
+    "word": " we",
+    "prob": 1.0
+   },
+   {
+    "start": 48.3,
+    "end": 48.58,
+    "word": " even",
+    "prob": 1.0
+   },
+   {
+    "start": 48.58,
+    "end": 48.74,
+    "word": " used",
+    "prob": 0.78
+   }
+  ]
+ },
+ {
+  "start": 48.74,
+  "end": 51.86,
+  "text": "to trio with each other, right? We'll tell you how to play all spawns. You like really",
+  "words": [
+   {
+    "start": 48.74,
+    "end": 48.9,
+    "word": " to",
+    "prob": 0.98
+   },
+   {
+    "start": 48.9,
+    "end": 49.1,
+    "word": " trio",
+    "prob": 0.63
+   },
+   {
+    "start": 49.1,
+    "end": 49.58,
+    "word": " with",
+    "prob": 0.97
+   },
+   {
+    "start": 49.58,
+    "end": 49.72,
+    "word": " each",
+    "prob": 1.0
+   },
+   {
+    "start": 49.72,
+    "end": 49.84,
+    "word": " other,",
+    "prob": 1.0
+   },
+   {
+    "start": 49.84,
+    "end": 50.04,
+    "word": " right?",
+    "prob": 0.38
+   },
+   {
+    "start": 50.26,
+    "end": 50.32,
+    "word": " We'll",
+    "prob": 0.84
+   },
+   {
+    "start": 50.32,
+    "end": 50.38,
+    "word": " tell",
+    "prob": 1.0
+   },
+   {
+    "start": 50.38,
+    "end": 50.5,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 50.5,
+    "end": 50.58,
+    "word": " how",
+    "prob": 1.0
+   },
+   {
+    "start": 50.58,
+    "end": 50.64,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 50.64,
+    "end": 50.74,
+    "word": " play",
+    "prob": 0.99
+   },
+   {
+    "start": 50.74,
+    "end": 50.82,
+    "word": " all",
+    "prob": 0.33
+   },
+   {
+    "start": 50.82,
+    "end": 50.98,
+    "word": " spawns.",
+    "prob": 0.68
+   },
+   {
+    "start": 50.98,
+    "end": 51.22,
+    "word": " You",
+    "prob": 0.96
+   },
+   {
+    "start": 51.22,
+    "end": 51.34,
+    "word": " like",
+    "prob": 0.8
+   },
+   {
+    "start": 51.34,
+    "end": 51.86,
+    "word": " really",
+    "prob": 0.92
+   }
+  ]
+ },
+ {
+  "start": 51.86,
+  "end": 54.44,
+  "text": "just didn't have respect. And you really think like I knew what I was talking about.",
+  "words": [
+   {
+    "start": 51.86,
+    "end": 52.1,
+    "word": " just",
+    "prob": 0.96
+   },
+   {
+    "start": 52.1,
+    "end": 52.24,
+    "word": " didn't",
+    "prob": 0.97
+   },
+   {
+    "start": 52.24,
+    "end": 52.38,
+    "word": " have",
+    "prob": 1.0
+   },
+   {
+    "start": 52.38,
+    "end": 52.54,
+    "word": " respect.",
+    "prob": 0.98
+   },
+   {
+    "start": 52.72,
+    "end": 52.9,
+    "word": " And",
+    "prob": 0.72
+   },
+   {
+    "start": 52.9,
+    "end": 52.96,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 52.96,
+    "end": 53.08,
+    "word": " really",
+    "prob": 0.97
+   },
+   {
+    "start": 53.08,
+    "end": 53.38,
+    "word": " think",
+    "prob": 0.99
+   },
+   {
+    "start": 53.38,
+    "end": 53.64,
+    "word": " like",
+    "prob": 0.79
+   },
+   {
+    "start": 53.64,
+    "end": 53.82,
+    "word": " I",
+    "prob": 0.84
+   },
+   {
+    "start": 53.82,
+    "end": 53.9,
+    "word": " knew",
+    "prob": 0.98
+   },
+   {
+    "start": 53.9,
+    "end": 53.98,
+    "word": " what",
+    "prob": 0.73
+   },
+   {
+    "start": 53.98,
+    "end": 54.04,
+    "word": " I",
+    "prob": 0.91
+   },
+   {
+    "start": 54.04,
+    "end": 54.12,
+    "word": " was",
+    "prob": 1.0
+   },
+   {
+    "start": 54.12,
+    "end": 54.28,
+    "word": " talking",
+    "prob": 0.99
+   },
+   {
+    "start": 54.28,
+    "end": 54.44,
+    "word": " about.",
+    "prob": 0.94
+   }
+  ]
+ },
+ {
+  "start": 54.72,
+  "end": 59.78,
+  "text": "I was get there. It's fine, bro. We'll see in grands. No, we'll see in grands. We'll",
+  "words": [
+   {
+    "start": 54.72,
+    "end": 54.72,
+    "word": " I",
+    "prob": 0.19
+   },
+   {
+    "start": 54.72,
+    "end": 54.98,
+    "word": " was",
+    "prob": 0.7
+   },
+   {
+    "start": 54.98,
+    "end": 55.1,
+    "word": " get",
+    "prob": 0.3
+   },
+   {
+    "start": 55.1,
+    "end": 55.34,
+    "word": " there.",
+    "prob": 0.89
+   },
+   {
+    "start": 55.54,
+    "end": 55.6,
+    "word": " It's",
+    "prob": 0.97
+   },
+   {
+    "start": 55.6,
+    "end": 55.74,
+    "word": " fine,",
+    "prob": 0.84
+   },
+   {
+    "start": 55.78,
+    "end": 55.88,
+    "word": " bro.",
+    "prob": 0.51
+   },
+   {
+    "start": 56.0,
+    "end": 56.04,
+    "word": " We'll",
+    "prob": 0.92
+   },
+   {
+    "start": 56.04,
+    "end": 56.12,
+    "word": " see",
+    "prob": 0.99
+   },
+   {
+    "start": 56.12,
+    "end": 56.26,
+    "word": " in",
+    "prob": 0.57
+   },
+   {
+    "start": 56.26,
+    "end": 56.5,
+    "word": " grands.",
+    "prob": 0.61
+   },
+   {
+    "start": 56.88,
+    "end": 57.16,
+    "word": " No,",
+    "prob": 0.35
+   },
+   {
+    "start": 57.18,
+    "end": 58.3,
+    "word": " we'll",
+    "prob": 0.9
+   },
+   {
+    "start": 58.3,
+    "end": 58.42,
+    "word": " see",
+    "prob": 0.9
+   },
+   {
+    "start": 58.42,
+    "end": 58.54,
+    "word": " in",
+    "prob": 0.86
+   },
+   {
+    "start": 58.54,
+    "end": 58.8,
+    "word": " grands.",
+    "prob": 0.86
+   },
+   {
+    "start": 59.7,
+    "end": 59.78,
+    "word": " We'll",
+    "prob": 0.96
+   }
+  ]
+ },
+ {
+  "start": 59.78,
+  "end": 59.86,
+  "text": "see you in a minute.",
+  "words": [
+   {
+    "start": 59.78,
+    "end": 59.82,
+    "word": " see",
+    "prob": 0.0
+   },
+   {
+    "start": 59.82,
+    "end": 59.82,
+    "word": " you",
+    "prob": 0.71
+   },
+   {
+    "start": 59.82,
+    "end": 59.82,
+    "word": " in",
+    "prob": 0.11
+   },
+   {
+    "start": 59.82,
+    "end": 59.84,
+    "word": " a",
+    "prob": 0.26
+   },
+   {
+    "start": 59.84,
+    "end": 59.86,
+    "word": " minute.",
+    "prob": 0.4
+   }
+  ]
+ }
+]

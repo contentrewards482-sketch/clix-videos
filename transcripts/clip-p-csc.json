@@ -1,0 +1,1169 @@
+[
+ {
+  "start": 0.0,
+  "end": 29.96,
+  "text": "He's talking very calmly. What do you mean? Yeah, it was like a violent calmly. You know what I mean? It was like a sneak like this. You know, it's just like Too Faced and that's just how it is. What's Too Faced? I just said you're bad. Too Faced means like- Oh my god, not the Too Faced. Too Faced means that- I mean that's what this argument is. So, no, this argument is nothing but the tension that rides has been talking about recently, at least, has just been like one day I see a clip of like, yeah dude, like, bro, I love what Clix is doing. Like we had a great time and in his apartment, bro, he's one of my favorite teammates and the next thing you know, like-",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.5,
+    "word": " He's",
+    "prob": 0.72
+   },
+   {
+    "start": 0.5,
+    "end": 0.64,
+    "word": " talking",
+    "prob": 0.94
+   },
+   {
+    "start": 0.64,
+    "end": 0.82,
+    "word": " very",
+    "prob": 0.34
+   },
+   {
+    "start": 0.82,
+    "end": 1.08,
+    "word": " calmly.",
+    "prob": 0.12
+   },
+   {
+    "start": 1.76,
+    "end": 2.08,
+    "word": " What",
+    "prob": 0.45
+   },
+   {
+    "start": 2.08,
+    "end": 2.08,
+    "word": " do",
+    "prob": 0.42
+   },
+   {
+    "start": 2.08,
+    "end": 2.14,
+    "word": " you",
+    "prob": 0.7
+   },
+   {
+    "start": 2.14,
+    "end": 2.34,
+    "word": " mean?",
+    "prob": 0.99
+   },
+   {
+    "start": 2.68,
+    "end": 2.86,
+    "word": " Yeah,",
+    "prob": 0.76
+   },
+   {
+    "start": 2.92,
+    "end": 3.02,
+    "word": " it",
+    "prob": 0.73
+   },
+   {
+    "start": 3.02,
+    "end": 3.12,
+    "word": " was",
+    "prob": 0.99
+   },
+   {
+    "start": 3.12,
+    "end": 3.24,
+    "word": " like",
+    "prob": 0.99
+   },
+   {
+    "start": 3.24,
+    "end": 3.34,
+    "word": " a",
+    "prob": 0.77
+   },
+   {
+    "start": 3.34,
+    "end": 4.6,
+    "word": " violent",
+    "prob": 0.29
+   },
+   {
+    "start": 4.6,
+    "end": 5.04,
+    "word": " calmly.",
+    "prob": 0.65
+   },
+   {
+    "start": 5.46,
+    "end": 5.52,
+    "word": " You",
+    "prob": 0.98
+   },
+   {
+    "start": 5.52,
+    "end": 5.6,
+    "word": " know",
+    "prob": 1.0
+   },
+   {
+    "start": 5.6,
+    "end": 5.68,
+    "word": " what",
+    "prob": 0.81
+   },
+   {
+    "start": 5.68,
+    "end": 5.72,
+    "word": " I",
+    "prob": 0.9
+   },
+   {
+    "start": 5.72,
+    "end": 5.84,
+    "word": " mean?",
+    "prob": 1.0
+   },
+   {
+    "start": 5.88,
+    "end": 5.96,
+    "word": " It",
+    "prob": 0.97
+   },
+   {
+    "start": 5.96,
+    "end": 6.04,
+    "word": " was",
+    "prob": 1.0
+   },
+   {
+    "start": 6.04,
+    "end": 6.18,
+    "word": " like",
+    "prob": 0.99
+   },
+   {
+    "start": 6.18,
+    "end": 6.32,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 6.32,
+    "end": 6.7,
+    "word": " sneak",
+    "prob": 0.68
+   },
+   {
+    "start": 6.7,
+    "end": 7.14,
+    "word": " like",
+    "prob": 0.88
+   },
+   {
+    "start": 7.14,
+    "end": 7.4,
+    "word": " this.",
+    "prob": 0.14
+   },
+   {
+    "start": 7.56,
+    "end": 7.88,
+    "word": " You",
+    "prob": 0.65
+   },
+   {
+    "start": 7.88,
+    "end": 8.0,
+    "word": " know,",
+    "prob": 0.98
+   },
+   {
+    "start": 8.06,
+    "end": 8.06,
+    "word": " it's",
+    "prob": 0.9
+   },
+   {
+    "start": 8.06,
+    "end": 8.18,
+    "word": " just",
+    "prob": 0.91
+   },
+   {
+    "start": 8.18,
+    "end": 8.36,
+    "word": " like",
+    "prob": 0.97
+   },
+   {
+    "start": 8.36,
+    "end": 8.56,
+    "word": " Too",
+    "prob": 0.13
+   },
+   {
+    "start": 8.56,
+    "end": 8.88,
+    "word": " Faced",
+    "prob": 0.72
+   },
+   {
+    "start": 8.88,
+    "end": 9.02,
+    "word": " and",
+    "prob": 0.76
+   },
+   {
+    "start": 9.02,
+    "end": 9.2,
+    "word": " that's",
+    "prob": 1.0
+   },
+   {
+    "start": 9.2,
+    "end": 9.28,
+    "word": " just",
+    "prob": 0.98
+   },
+   {
+    "start": 9.28,
+    "end": 9.52,
+    "word": " how",
+    "prob": 1.0
+   },
+   {
+    "start": 9.52,
+    "end": 9.86,
+    "word": " it",
+    "prob": 1.0
+   },
+   {
+    "start": 9.86,
+    "end": 10.18,
+    "word": " is.",
+    "prob": 1.0
+   },
+   {
+    "start": 10.36,
+    "end": 10.68,
+    "word": " What's",
+    "prob": 0.7
+   },
+   {
+    "start": 10.68,
+    "end": 10.78,
+    "word": " Too",
+    "prob": 0.42
+   },
+   {
+    "start": 10.78,
+    "end": 11.04,
+    "word": " Faced?",
+    "prob": 0.95
+   },
+   {
+    "start": 11.28,
+    "end": 11.28,
+    "word": " I",
+    "prob": 0.8
+   },
+   {
+    "start": 11.28,
+    "end": 11.36,
+    "word": " just",
+    "prob": 0.92
+   },
+   {
+    "start": 11.36,
+    "end": 11.5,
+    "word": " said",
+    "prob": 1.0
+   },
+   {
+    "start": 11.5,
+    "end": 11.64,
+    "word": " you're",
+    "prob": 0.95
+   },
+   {
+    "start": 11.64,
+    "end": 11.82,
+    "word": " bad.",
+    "prob": 0.99
+   },
+   {
+    "start": 11.96,
+    "end": 12.28,
+    "word": " Too",
+    "prob": 0.96
+   },
+   {
+    "start": 12.28,
+    "end": 12.52,
+    "word": " Faced",
+    "prob": 0.74
+   },
+   {
+    "start": 12.52,
+    "end": 12.68,
+    "word": " means",
+    "prob": 0.95
+   },
+   {
+    "start": 12.68,
+    "end": 12.7,
+    "word": " like",
+    "prob": 0.7
+   },
+   {
+    "start": 12.7,
+    "end": 12.7,
+    "word": "-",
+    "prob": 0.02
+   },
+   {
+    "start": 12.7,
+    "end": 12.84,
+    "word": " Oh",
+    "prob": 0.4
+   },
+   {
+    "start": 12.84,
+    "end": 12.96,
+    "word": " my",
+    "prob": 0.91
+   },
+   {
+    "start": 12.96,
+    "end": 13.2,
+    "word": " god,",
+    "prob": 0.62
+   },
+   {
+    "start": 13.34,
+    "end": 13.34,
+    "word": " not",
+    "prob": 0.98
+   },
+   {
+    "start": 13.34,
+    "end": 13.5,
+    "word": " the",
+    "prob": 0.69
+   },
+   {
+    "start": 13.5,
+    "end": 13.66,
+    "word": " Too",
+    "prob": 0.97
+   },
+   {
+    "start": 13.66,
+    "end": 13.92,
+    "word": " Faced.",
+    "prob": 0.99
+   },
+   {
+    "start": 14.02,
+    "end": 14.12,
+    "word": " Too",
+    "prob": 0.77
+   },
+   {
+    "start": 14.12,
+    "end": 14.38,
+    "word": " Faced",
+    "prob": 0.98
+   },
+   {
+    "start": 14.38,
+    "end": 14.64,
+    "word": " means",
+    "prob": 0.64
+   },
+   {
+    "start": 14.64,
+    "end": 14.78,
+    "word": " that",
+    "prob": 0.46
+   },
+   {
+    "start": 14.78,
+    "end": 14.94,
+    "word": "-",
+    "prob": 0.25
+   },
+   {
+    "start": 14.94,
+    "end": 14.94,
+    "word": " I",
+    "prob": 0.3
+   },
+   {
+    "start": 14.94,
+    "end": 15.08,
+    "word": " mean",
+    "prob": 0.84
+   },
+   {
+    "start": 15.08,
+    "end": 15.36,
+    "word": " that's",
+    "prob": 0.18
+   },
+   {
+    "start": 15.36,
+    "end": 15.36,
+    "word": " what",
+    "prob": 0.22
+   },
+   {
+    "start": 15.36,
+    "end": 15.78,
+    "word": " this",
+    "prob": 0.34
+   },
+   {
+    "start": 15.78,
+    "end": 16.2,
+    "word": " argument",
+    "prob": 0.64
+   },
+   {
+    "start": 16.2,
+    "end": 16.4,
+    "word": " is.",
+    "prob": 0.5
+   },
+   {
+    "start": 17.14,
+    "end": 17.14,
+    "word": " So,",
+    "prob": 0.18
+   },
+   {
+    "start": 17.3,
+    "end": 17.44,
+    "word": " no,",
+    "prob": 0.86
+   },
+   {
+    "start": 17.74,
+    "end": 17.84,
+    "word": " this",
+    "prob": 0.96
+   },
+   {
+    "start": 17.84,
+    "end": 17.98,
+    "word": " argument",
+    "prob": 0.96
+   },
+   {
+    "start": 17.98,
+    "end": 18.38,
+    "word": " is",
+    "prob": 0.86
+   },
+   {
+    "start": 18.38,
+    "end": 18.46,
+    "word": " nothing",
+    "prob": 0.92
+   },
+   {
+    "start": 18.46,
+    "end": 18.96,
+    "word": " but",
+    "prob": 0.55
+   },
+   {
+    "start": 18.96,
+    "end": 19.28,
+    "word": " the",
+    "prob": 0.88
+   },
+   {
+    "start": 19.28,
+    "end": 19.54,
+    "word": " tension",
+    "prob": 1.0
+   },
+   {
+    "start": 19.54,
+    "end": 19.74,
+    "word": " that",
+    "prob": 1.0
+   },
+   {
+    "start": 19.74,
+    "end": 19.94,
+    "word": " rides",
+    "prob": 0.1
+   },
+   {
+    "start": 19.94,
+    "end": 20.14,
+    "word": " has",
+    "prob": 0.97
+   },
+   {
+    "start": 20.14,
+    "end": 20.26,
+    "word": " been",
+    "prob": 1.0
+   },
+   {
+    "start": 20.26,
+    "end": 20.44,
+    "word": " talking",
+    "prob": 0.99
+   },
+   {
+    "start": 20.44,
+    "end": 20.78,
+    "word": " about",
+    "prob": 0.99
+   },
+   {
+    "start": 20.78,
+    "end": 21.02,
+    "word": " recently,",
+    "prob": 0.99
+   },
+   {
+    "start": 21.32,
+    "end": 21.34,
+    "word": " at",
+    "prob": 1.0
+   },
+   {
+    "start": 21.34,
+    "end": 21.48,
+    "word": " least,",
+    "prob": 1.0
+   },
+   {
+    "start": 21.72,
+    "end": 21.72,
+    "word": " has",
+    "prob": 0.8
+   },
+   {
+    "start": 21.72,
+    "end": 21.84,
+    "word": " just",
+    "prob": 0.68
+   },
+   {
+    "start": 21.84,
+    "end": 21.98,
+    "word": " been",
+    "prob": 0.99
+   },
+   {
+    "start": 21.98,
+    "end": 22.16,
+    "word": " like",
+    "prob": 0.9
+   },
+   {
+    "start": 22.16,
+    "end": 22.62,
+    "word": " one",
+    "prob": 0.53
+   },
+   {
+    "start": 22.62,
+    "end": 22.8,
+    "word": " day",
+    "prob": 1.0
+   },
+   {
+    "start": 22.8,
+    "end": 22.88,
+    "word": " I",
+    "prob": 0.83
+   },
+   {
+    "start": 22.88,
+    "end": 23.0,
+    "word": " see",
+    "prob": 1.0
+   },
+   {
+    "start": 23.0,
+    "end": 23.06,
+    "word": " a",
+    "prob": 0.98
+   },
+   {
+    "start": 23.06,
+    "end": 23.2,
+    "word": " clip",
+    "prob": 1.0
+   },
+   {
+    "start": 23.2,
+    "end": 23.38,
+    "word": " of",
+    "prob": 0.98
+   },
+   {
+    "start": 23.38,
+    "end": 23.5,
+    "word": " like,",
+    "prob": 0.93
+   },
+   {
+    "start": 23.66,
+    "end": 23.72,
+    "word": " yeah",
+    "prob": 0.52
+   },
+   {
+    "start": 23.72,
+    "end": 23.88,
+    "word": " dude,",
+    "prob": 0.67
+   },
+   {
+    "start": 24.06,
+    "end": 24.12,
+    "word": " like,",
+    "prob": 0.97
+   },
+   {
+    "start": 24.48,
+    "end": 24.6,
+    "word": " bro,",
+    "prob": 0.86
+   },
+   {
+    "start": 24.86,
+    "end": 24.98,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 24.98,
+    "end": 25.48,
+    "word": " love",
+    "prob": 0.95
+   },
+   {
+    "start": 25.48,
+    "end": 25.7,
+    "word": " what",
+    "prob": 0.99
+   },
+   {
+    "start": 25.7,
+    "end": 26.02,
+    "word": " Clix",
+    "prob": 0.3
+   },
+   {
+    "start": 26.02,
+    "end": 26.1,
+    "word": " is",
+    "prob": 0.44
+   },
+   {
+    "start": 26.1,
+    "end": 26.22,
+    "word": " doing.",
+    "prob": 0.98
+   },
+   {
+    "start": 26.4,
+    "end": 26.46,
+    "word": " Like",
+    "prob": 0.76
+   },
+   {
+    "start": 26.46,
+    "end": 26.56,
+    "word": " we",
+    "prob": 0.58
+   },
+   {
+    "start": 26.56,
+    "end": 26.62,
+    "word": " had",
+    "prob": 0.99
+   },
+   {
+    "start": 26.62,
+    "end": 26.68,
+    "word": " a",
+    "prob": 1.0
+   },
+   {
+    "start": 26.68,
+    "end": 26.84,
+    "word": " great",
+    "prob": 1.0
+   },
+   {
+    "start": 26.84,
+    "end": 27.08,
+    "word": " time",
+    "prob": 1.0
+   },
+   {
+    "start": 27.08,
+    "end": 27.24,
+    "word": " and",
+    "prob": 0.62
+   },
+   {
+    "start": 27.24,
+    "end": 27.58,
+    "word": " in",
+    "prob": 0.76
+   },
+   {
+    "start": 27.58,
+    "end": 27.7,
+    "word": " his",
+    "prob": 0.98
+   },
+   {
+    "start": 27.7,
+    "end": 27.9,
+    "word": " apartment,",
+    "prob": 1.0
+   },
+   {
+    "start": 27.9,
+    "end": 28.18,
+    "word": " bro,",
+    "prob": 0.97
+   },
+   {
+    "start": 28.3,
+    "end": 28.32,
+    "word": " he's",
+    "prob": 0.95
+   },
+   {
+    "start": 28.32,
+    "end": 28.44,
+    "word": " one",
+    "prob": 0.99
+   },
+   {
+    "start": 28.44,
+    "end": 28.56,
+    "word": " of",
+    "prob": 0.99
+   },
+   {
+    "start": 28.56,
+    "end": 28.58,
+    "word": " my",
+    "prob": 1.0
+   },
+   {
+    "start": 28.58,
+    "end": 28.72,
+    "word": " favorite",
+    "prob": 0.97
+   },
+   {
+    "start": 28.72,
+    "end": 28.92,
+    "word": " teammates",
+    "prob": 0.99
+   },
+   {
+    "start": 28.92,
+    "end": 29.24,
+    "word": " and",
+    "prob": 0.59
+   },
+   {
+    "start": 29.24,
+    "end": 29.28,
+    "word": " the",
+    "prob": 0.69
+   },
+   {
+    "start": 29.28,
+    "end": 29.38,
+    "word": " next",
+    "prob": 1.0
+   },
+   {
+    "start": 29.38,
+    "end": 29.44,
+    "word": " thing",
+    "prob": 0.73
+   },
+   {
+    "start": 29.44,
+    "end": 29.56,
+    "word": " you",
+    "prob": 0.98
+   },
+   {
+    "start": 29.56,
+    "end": 29.72,
+    "word": " know,",
+    "prob": 1.0
+   },
+   {
+    "start": 29.8,
+    "end": 29.96,
+    "word": " like",
+    "prob": 0.98
+   },
+   {
+    "start": 29.96,
+    "end": 29.96,
+    "word": "-",
+    "prob": 0.21
+   }
+  ]
+ },
+ {
+  "start": 29.96,
+  "end": 42.16,
+  "text": "No, the clip comes down. It's like, yeah, Clix is one of my worst teammates I've ever wanted to play with ever. David is really crazy. It's like one time he likes me but then a different crowd. Then he's like, then he hates me, bro. It's just like-",
+  "words": [
+   {
+    "start": 29.96,
+    "end": 30.34,
+    "word": " No,",
+    "prob": 0.01
+   },
+   {
+    "start": 30.42,
+    "end": 30.42,
+    "word": " the",
+    "prob": 0.83
+   },
+   {
+    "start": 30.42,
+    "end": 30.54,
+    "word": " clip",
+    "prob": 0.58
+   },
+   {
+    "start": 30.54,
+    "end": 30.72,
+    "word": " comes",
+    "prob": 0.98
+   },
+   {
+    "start": 30.72,
+    "end": 30.94,
+    "word": " down.",
+    "prob": 0.41
+   },
+   {
+    "start": 31.06,
+    "end": 31.06,
+    "word": " It's",
+    "prob": 0.93
+   },
+   {
+    "start": 31.06,
+    "end": 31.24,
+    "word": " like,",
+    "prob": 1.0
+   },
+   {
+    "start": 31.38,
+    "end": 31.7,
+    "word": " yeah,",
+    "prob": 0.93
+   },
+   {
+    "start": 31.78,
+    "end": 32.0,
+    "word": " Clix",
+    "prob": 0.32
+   },
+   {
+    "start": 32.0,
+    "end": 32.1,
+    "word": " is",
+    "prob": 0.41
+   },
+   {
+    "start": 32.1,
+    "end": 32.26,
+    "word": " one",
+    "prob": 0.99
+   },
+   {
+    "start": 32.26,
+    "end": 32.36,
+    "word": " of",
+    "prob": 1.0
+   },
+   {
+    "start": 32.36,
+    "end": 32.48,
+    "word": " my",
+    "prob": 1.0
+   },
+   {
+    "start": 32.48,
+    "end": 32.7,
+    "word": " worst",
+    "prob": 1.0
+   },
+   {
+    "start": 32.7,
+    "end": 32.88,
+    "word": " teammates",
+    "prob": 0.7
+   },
+   {
+    "start": 32.88,
+    "end": 33.08,
+    "word": " I've",
+    "prob": 0.84
+   },
+   {
+    "start": 33.08,
+    "end": 33.48,
+    "word": " ever",
+    "prob": 0.95
+   },
+   {
+    "start": 33.48,
+    "end": 33.68,
+    "word": " wanted",
+    "prob": 0.92
+   },
+   {
+    "start": 33.68,
+    "end": 33.8,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 33.8,
+    "end": 33.96,
+    "word": " play",
+    "prob": 1.0
+   },
+   {
+    "start": 33.96,
+    "end": 34.08,
+    "word": " with",
+    "prob": 0.98
+   },
+   {
+    "start": 34.08,
+    "end": 34.28,
+    "word": " ever.",
+    "prob": 0.65
+   },
+   {
+    "start": 34.98,
+    "end": 35.34,
+    "word": " David",
+    "prob": 0.82
+   },
+   {
+    "start": 35.34,
+    "end": 35.36,
+    "word": " is",
+    "prob": 0.66
+   },
+   {
+    "start": 35.36,
+    "end": 35.8,
+    "word": " really",
+    "prob": 0.32
+   },
+   {
+    "start": 35.8,
+    "end": 36.66,
+    "word": " crazy.",
+    "prob": 1.0
+   },
+   {
+    "start": 37.34,
+    "end": 37.7,
+    "word": " It's",
+    "prob": 0.95
+   },
+   {
+    "start": 37.7,
+    "end": 37.8,
+    "word": " like",
+    "prob": 0.96
+   },
+   {
+    "start": 37.8,
+    "end": 38.02,
+    "word": " one",
+    "prob": 0.97
+   },
+   {
+    "start": 38.02,
+    "end": 38.26,
+    "word": " time",
+    "prob": 0.92
+   },
+   {
+    "start": 38.26,
+    "end": 38.42,
+    "word": " he",
+    "prob": 0.94
+   },
+   {
+    "start": 38.42,
+    "end": 38.64,
+    "word": " likes",
+    "prob": 0.91
+   },
+   {
+    "start": 38.64,
+    "end": 38.88,
+    "word": " me",
+    "prob": 1.0
+   },
+   {
+    "start": 38.88,
+    "end": 39.04,
+    "word": " but",
+    "prob": 0.32
+   },
+   {
+    "start": 39.04,
+    "end": 39.16,
+    "word": " then",
+    "prob": 0.81
+   },
+   {
+    "start": 39.16,
+    "end": 39.24,
+    "word": " a",
+    "prob": 0.98
+   },
+   {
+    "start": 39.24,
+    "end": 39.48,
+    "word": " different",
+    "prob": 0.99
+   },
+   {
+    "start": 39.48,
+    "end": 39.82,
+    "word": " crowd.",
+    "prob": 1.0
+   },
+   {
+    "start": 40.24,
+    "end": 40.26,
+    "word": " Then",
+    "prob": 0.72
+   },
+   {
+    "start": 40.26,
+    "end": 40.42,
+    "word": " he's",
+    "prob": 0.96
+   },
+   {
+    "start": 40.42,
+    "end": 40.58,
+    "word": " like,",
+    "prob": 0.99
+   },
+   {
+    "start": 40.72,
+    "end": 40.92,
+    "word": " then",
+    "prob": 0.09
+   },
+   {
+    "start": 40.92,
+    "end": 41.02,
+    "word": " he",
+    "prob": 0.97
+   },
+   {
+    "start": 41.02,
+    "end": 41.28,
+    "word": " hates",
+    "prob": 0.38
+   },
+   {
+    "start": 41.28,
+    "end": 41.46,
+    "word": " me,",
+    "prob": 1.0
+   },
+   {
+    "start": 41.46,
+    "end": 41.66,
+    "word": " bro.",
+    "prob": 0.97
+   },
+   {
+    "start": 41.94,
+    "end": 41.98,
+    "word": " It's",
+    "prob": 0.96
+   },
+   {
+    "start": 41.98,
+    "end": 42.06,
+    "word": " just",
+    "prob": 0.99
+   },
+   {
+    "start": 42.06,
+    "end": 42.14,
+    "word": " like",
+    "prob": 0.6
+   },
+   {
+    "start": 42.14,
+    "end": 42.16,
+    "word": "-",
+    "prob": 0.02
+   }
+  ]
+ },
+ {
+  "start": 42.16,
+  "end": 42.18,
+  "text": "No, he hates me.",
+  "words": [
+   {
+    "start": 42.16,
+    "end": 42.16,
+    "word": " No,",
+    "prob": 0.0
+   },
+   {
+    "start": 42.16,
+    "end": 42.16,
+    "word": " he",
+    "prob": 0.01
+   },
+   {
+    "start": 42.16,
+    "end": 42.16,
+    "word": " hates",
+    "prob": 0.0
+   },
+   {
+    "start": 42.16,
+    "end": 42.18,
+    "word": " me.",
+    "prob": 0.28
+   }
+  ]
+ }
+]

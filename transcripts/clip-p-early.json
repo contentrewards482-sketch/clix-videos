@@ -1,0 +1,489 @@
+[
+ {
+  "start": 0.4,
+  "end": 29.18,
+  "text": "because I don't get morning wood until those times and I'm starting to get it right now. Wait, did he... Wait, chat, when this happened, was this the right time? Earlier than I expected. Was it the right time? Oh, it was 11 when he said this? Oh, shit! If it's earlier than I expected than bro, we're moving so slow. Oh, fuck. Holy shit. Oh, it's top left, 1123. Yo! Yo! Yo! Wait, do you guys get morning wood?",
+  "words": [
+   {
+    "start": 0.4,
+    "end": 1.1,
+    "word": " because",
+    "prob": 0.14
+   },
+   {
+    "start": 1.1,
+    "end": 1.56,
+    "word": " I",
+    "prob": 0.94
+   },
+   {
+    "start": 1.56,
+    "end": 1.74,
+    "word": " don't",
+    "prob": 1.0
+   },
+   {
+    "start": 1.74,
+    "end": 1.9,
+    "word": " get",
+    "prob": 1.0
+   },
+   {
+    "start": 1.9,
+    "end": 2.22,
+    "word": " morning",
+    "prob": 0.63
+   },
+   {
+    "start": 2.22,
+    "end": 2.76,
+    "word": " wood",
+    "prob": 0.73
+   },
+   {
+    "start": 2.76,
+    "end": 4.76,
+    "word": " until",
+    "prob": 0.34
+   },
+   {
+    "start": 4.76,
+    "end": 5.12,
+    "word": " those",
+    "prob": 0.83
+   },
+   {
+    "start": 5.12,
+    "end": 5.52,
+    "word": " times",
+    "prob": 0.99
+   },
+   {
+    "start": 5.52,
+    "end": 5.82,
+    "word": " and",
+    "prob": 0.77
+   },
+   {
+    "start": 5.82,
+    "end": 5.9,
+    "word": " I'm",
+    "prob": 0.99
+   },
+   {
+    "start": 5.9,
+    "end": 6.14,
+    "word": " starting",
+    "prob": 1.0
+   },
+   {
+    "start": 6.14,
+    "end": 6.36,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 6.36,
+    "end": 6.54,
+    "word": " get",
+    "prob": 1.0
+   },
+   {
+    "start": 6.54,
+    "end": 6.66,
+    "word": " it",
+    "prob": 1.0
+   },
+   {
+    "start": 6.66,
+    "end": 6.84,
+    "word": " right",
+    "prob": 1.0
+   },
+   {
+    "start": 6.84,
+    "end": 7.12,
+    "word": " now.",
+    "prob": 0.99
+   },
+   {
+    "start": 7.16,
+    "end": 7.6,
+    "word": " Wait,",
+    "prob": 0.57
+   },
+   {
+    "start": 7.68,
+    "end": 7.74,
+    "word": " did",
+    "prob": 0.74
+   },
+   {
+    "start": 7.74,
+    "end": 8.1,
+    "word": " he...",
+    "prob": 0.44
+   },
+   {
+    "start": 8.1,
+    "end": 8.52,
+    "word": " Wait,",
+    "prob": 0.7
+   },
+   {
+    "start": 8.66,
+    "end": 8.7,
+    "word": " chat,",
+    "prob": 0.27
+   },
+   {
+    "start": 8.92,
+    "end": 8.92,
+    "word": " when",
+    "prob": 0.9
+   },
+   {
+    "start": 8.92,
+    "end": 9.08,
+    "word": " this",
+    "prob": 0.94
+   },
+   {
+    "start": 9.08,
+    "end": 9.28,
+    "word": " happened,",
+    "prob": 0.92
+   },
+   {
+    "start": 9.6,
+    "end": 9.62,
+    "word": " was",
+    "prob": 0.62
+   },
+   {
+    "start": 9.62,
+    "end": 9.86,
+    "word": " this",
+    "prob": 0.69
+   },
+   {
+    "start": 9.86,
+    "end": 9.9,
+    "word": " the",
+    "prob": 0.5
+   },
+   {
+    "start": 9.9,
+    "end": 10.04,
+    "word": " right",
+    "prob": 0.76
+   },
+   {
+    "start": 10.04,
+    "end": 10.18,
+    "word": " time?",
+    "prob": 0.65
+   },
+   {
+    "start": 10.4,
+    "end": 10.5,
+    "word": " Earlier",
+    "prob": 0.16
+   },
+   {
+    "start": 10.5,
+    "end": 10.82,
+    "word": " than",
+    "prob": 0.94
+   },
+   {
+    "start": 10.82,
+    "end": 10.96,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 10.96,
+    "end": 11.34,
+    "word": " expected.",
+    "prob": 0.99
+   },
+   {
+    "start": 11.6,
+    "end": 11.68,
+    "word": " Was",
+    "prob": 0.88
+   },
+   {
+    "start": 11.68,
+    "end": 11.78,
+    "word": " it",
+    "prob": 0.69
+   },
+   {
+    "start": 11.78,
+    "end": 11.86,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 11.86,
+    "end": 12.0,
+    "word": " right",
+    "prob": 1.0
+   },
+   {
+    "start": 12.0,
+    "end": 12.22,
+    "word": " time?",
+    "prob": 0.97
+   },
+   {
+    "start": 13.4,
+    "end": 13.84,
+    "word": " Oh,",
+    "prob": 0.86
+   },
+   {
+    "start": 13.9,
+    "end": 13.92,
+    "word": " it",
+    "prob": 0.99
+   },
+   {
+    "start": 13.92,
+    "end": 14.02,
+    "word": " was",
+    "prob": 0.99
+   },
+   {
+    "start": 14.02,
+    "end": 14.26,
+    "word": " 11",
+    "prob": 0.88
+   },
+   {
+    "start": 14.26,
+    "end": 14.38,
+    "word": " when",
+    "prob": 0.97
+   },
+   {
+    "start": 14.38,
+    "end": 14.46,
+    "word": " he",
+    "prob": 0.99
+   },
+   {
+    "start": 14.46,
+    "end": 14.6,
+    "word": " said",
+    "prob": 1.0
+   },
+   {
+    "start": 14.6,
+    "end": 14.76,
+    "word": " this?",
+    "prob": 0.99
+   },
+   {
+    "start": 15.02,
+    "end": 15.06,
+    "word": " Oh,",
+    "prob": 0.97
+   },
+   {
+    "start": 15.36,
+    "end": 15.52,
+    "word": " shit!",
+    "prob": 0.94
+   },
+   {
+    "start": 16.84,
+    "end": 17.28,
+    "word": " If",
+    "prob": 0.99
+   },
+   {
+    "start": 17.28,
+    "end": 17.48,
+    "word": " it's",
+    "prob": 0.99
+   },
+   {
+    "start": 17.48,
+    "end": 17.68,
+    "word": " earlier",
+    "prob": 1.0
+   },
+   {
+    "start": 17.68,
+    "end": 17.98,
+    "word": " than",
+    "prob": 0.98
+   },
+   {
+    "start": 17.98,
+    "end": 18.12,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 18.12,
+    "end": 18.46,
+    "word": " expected",
+    "prob": 1.0
+   },
+   {
+    "start": 18.46,
+    "end": 18.82,
+    "word": " than",
+    "prob": 0.44
+   },
+   {
+    "start": 18.82,
+    "end": 19.08,
+    "word": " bro,",
+    "prob": 0.86
+   },
+   {
+    "start": 19.26,
+    "end": 19.32,
+    "word": " we're",
+    "prob": 0.99
+   },
+   {
+    "start": 19.32,
+    "end": 19.58,
+    "word": " moving",
+    "prob": 1.0
+   },
+   {
+    "start": 19.58,
+    "end": 19.96,
+    "word": " so",
+    "prob": 0.99
+   },
+   {
+    "start": 19.96,
+    "end": 20.36,
+    "word": " slow.",
+    "prob": 1.0
+   },
+   {
+    "start": 20.86,
+    "end": 21.0,
+    "word": " Oh,",
+    "prob": 0.42
+   },
+   {
+    "start": 21.32,
+    "end": 21.34,
+    "word": " fuck.",
+    "prob": 0.55
+   },
+   {
+    "start": 21.74,
+    "end": 21.74,
+    "word": " Holy",
+    "prob": 0.97
+   },
+   {
+    "start": 21.74,
+    "end": 22.14,
+    "word": " shit.",
+    "prob": 0.98
+   },
+   {
+    "start": 23.12,
+    "end": 23.4,
+    "word": " Oh,",
+    "prob": 0.96
+   },
+   {
+    "start": 23.58,
+    "end": 23.64,
+    "word": " it's",
+    "prob": 0.94
+   },
+   {
+    "start": 23.64,
+    "end": 23.72,
+    "word": " top",
+    "prob": 0.52
+   },
+   {
+    "start": 23.72,
+    "end": 23.86,
+    "word": " left,",
+    "prob": 0.53
+   },
+   {
+    "start": 24.14,
+    "end": 24.32,
+    "word": " 1123.",
+    "prob": 0.72
+   },
+   {
+    "start": 25.38,
+    "end": 25.62,
+    "word": " Yo!",
+    "prob": 0.37
+   },
+   {
+    "start": 26.12,
+    "end": 26.12,
+    "word": " Yo!",
+    "prob": 0.28
+   },
+   {
+    "start": 26.24,
+    "end": 26.24,
+    "word": " Yo!",
+    "prob": 0.09
+   },
+   {
+    "start": 27.86,
+    "end": 28.0,
+    "word": " Wait,",
+    "prob": 0.85
+   },
+   {
+    "start": 28.3,
+    "end": 28.32,
+    "word": " do",
+    "prob": 0.56
+   },
+   {
+    "start": 28.32,
+    "end": 28.36,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 28.36,
+    "end": 28.48,
+    "word": " guys",
+    "prob": 1.0
+   },
+   {
+    "start": 28.48,
+    "end": 28.64,
+    "word": " get",
+    "prob": 1.0
+   },
+   {
+    "start": 28.64,
+    "end": 28.88,
+    "word": " morning",
+    "prob": 0.99
+   },
+   {
+    "start": 28.88,
+    "end": 29.18,
+    "word": " wood?",
+    "prob": 0.99
+   }
+  ]
+ }
+]

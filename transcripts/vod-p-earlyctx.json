@@ -1,0 +1,3980 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.84,
+  "text": "is that a weird feeling like this was going to be just a good year.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.12,
+    "word": " is",
+    "prob": 0.01
+   },
+   {
+    "start": 0.12,
+    "end": 0.18,
+    "word": " that",
+    "prob": 0.66
+   },
+   {
+    "start": 0.18,
+    "end": 0.52,
+    "word": " a",
+    "prob": 0.58
+   },
+   {
+    "start": 0.52,
+    "end": 0.9,
+    "word": " weird",
+    "prob": 0.93
+   },
+   {
+    "start": 0.9,
+    "end": 1.28,
+    "word": " feeling",
+    "prob": 0.99
+   },
+   {
+    "start": 1.28,
+    "end": 1.48,
+    "word": " like",
+    "prob": 0.93
+   },
+   {
+    "start": 1.48,
+    "end": 1.66,
+    "word": " this",
+    "prob": 0.99
+   },
+   {
+    "start": 1.66,
+    "end": 1.78,
+    "word": " was",
+    "prob": 0.66
+   },
+   {
+    "start": 1.78,
+    "end": 1.92,
+    "word": " going",
+    "prob": 0.19
+   },
+   {
+    "start": 1.92,
+    "end": 2.0,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 2.0,
+    "end": 2.1,
+    "word": " be",
+    "prob": 0.97
+   },
+   {
+    "start": 2.1,
+    "end": 2.24,
+    "word": " just",
+    "prob": 0.99
+   },
+   {
+    "start": 2.24,
+    "end": 2.38,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 2.38,
+    "end": 2.54,
+    "word": " good",
+    "prob": 0.99
+   },
+   {
+    "start": 2.54,
+    "end": 2.84,
+    "word": " year.",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 4.02,
+  "end": 10.45,
+  "text": "Yeah, the morning would, wait cuz I was by the clip I'm trying to jerk, like, watching the mobile",
+  "words": [
+   {
+    "start": 4.02,
+    "end": 4.34,
+    "word": " Yeah,",
+    "prob": 0.27
+   },
+   {
+    "start": 4.38,
+    "end": 4.4,
+    "word": " the",
+    "prob": 0.67
+   },
+   {
+    "start": 4.4,
+    "end": 4.62,
+    "word": " morning",
+    "prob": 0.98
+   },
+   {
+    "start": 4.62,
+    "end": 4.92,
+    "word": " would,",
+    "prob": 0.6
+   },
+   {
+    "start": 5.16,
+    "end": 5.96,
+    "word": " wait",
+    "prob": 0.22
+   },
+   {
+    "start": 5.96,
+    "end": 6.32,
+    "word": " cuz",
+    "prob": 0.55
+   },
+   {
+    "start": 6.32,
+    "end": 6.4,
+    "word": " I",
+    "prob": 0.35
+   },
+   {
+    "start": 6.4,
+    "end": 6.48,
+    "word": " was",
+    "prob": 0.67
+   },
+   {
+    "start": 6.48,
+    "end": 6.66,
+    "word": " by",
+    "prob": 0.26
+   },
+   {
+    "start": 6.66,
+    "end": 6.78,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 6.78,
+    "end": 6.88,
+    "word": " clip",
+    "prob": 0.38
+   },
+   {
+    "start": 6.88,
+    "end": 7.02,
+    "word": " I'm",
+    "prob": 0.72
+   },
+   {
+    "start": 7.02,
+    "end": 7.1,
+    "word": " trying",
+    "prob": 0.97
+   },
+   {
+    "start": 7.1,
+    "end": 7.2,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 7.2,
+    "end": 7.38,
+    "word": " jerk,",
+    "prob": 0.97
+   },
+   {
+    "start": 7.38,
+    "end": 7.84,
+    "word": " like,",
+    "prob": 0.4
+   },
+   {
+    "start": 9.35,
+    "end": 10.19,
+    "word": " watching",
+    "prob": 0.72
+   },
+   {
+    "start": 10.19,
+    "end": 10.35,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 10.35,
+    "end": 10.45,
+    "word": " mobile",
+    "prob": 0.93
+   }
+  ]
+ },
+ {
+  "start": 10.45,
+  "end": 14.33,
+  "text": "vid right now, okay I have a vlog coming out soon, I should have a vlog, like basically like",
+  "words": [
+   {
+    "start": 10.45,
+    "end": 10.69,
+    "word": " vid",
+    "prob": 0.8
+   },
+   {
+    "start": 10.69,
+    "end": 10.81,
+    "word": " right",
+    "prob": 0.99
+   },
+   {
+    "start": 10.81,
+    "end": 11.03,
+    "word": " now,",
+    "prob": 1.0
+   },
+   {
+    "start": 11.03,
+    "end": 12.15,
+    "word": " okay",
+    "prob": 0.86
+   },
+   {
+    "start": 12.15,
+    "end": 12.35,
+    "word": " I",
+    "prob": 0.3
+   },
+   {
+    "start": 12.35,
+    "end": 12.41,
+    "word": " have",
+    "prob": 0.93
+   },
+   {
+    "start": 12.41,
+    "end": 12.47,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 12.47,
+    "end": 12.65,
+    "word": " vlog",
+    "prob": 0.96
+   },
+   {
+    "start": 12.65,
+    "end": 12.81,
+    "word": " coming",
+    "prob": 0.96
+   },
+   {
+    "start": 12.81,
+    "end": 12.95,
+    "word": " out",
+    "prob": 0.98
+   },
+   {
+    "start": 12.95,
+    "end": 13.21,
+    "word": " soon,",
+    "prob": 0.99
+   },
+   {
+    "start": 13.21,
+    "end": 13.39,
+    "word": " I",
+    "prob": 0.96
+   },
+   {
+    "start": 13.39,
+    "end": 13.49,
+    "word": " should",
+    "prob": 0.93
+   },
+   {
+    "start": 13.49,
+    "end": 13.61,
+    "word": " have",
+    "prob": 0.97
+   },
+   {
+    "start": 13.61,
+    "end": 13.69,
+    "word": " a",
+    "prob": 0.86
+   },
+   {
+    "start": 13.69,
+    "end": 13.85,
+    "word": " vlog,",
+    "prob": 0.84
+   },
+   {
+    "start": 13.85,
+    "end": 13.95,
+    "word": " like",
+    "prob": 0.81
+   },
+   {
+    "start": 13.95,
+    "end": 14.11,
+    "word": " basically",
+    "prob": 0.65
+   },
+   {
+    "start": 14.11,
+    "end": 14.33,
+    "word": " like",
+    "prob": 0.47
+   }
+  ]
+ },
+ {
+  "start": 14.33,
+  "end": 19.91,
+  "text": "a moving vlog, I have like a moving vlog plus a flood vlog plus in the same thing I have,",
+  "words": [
+   {
+    "start": 14.33,
+    "end": 14.35,
+    "word": " a",
+    "prob": 0.9
+   },
+   {
+    "start": 14.35,
+    "end": 14.63,
+    "word": " moving",
+    "prob": 0.98
+   },
+   {
+    "start": 14.63,
+    "end": 15.03,
+    "word": " vlog,",
+    "prob": 0.99
+   },
+   {
+    "start": 15.53,
+    "end": 15.71,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 15.71,
+    "end": 15.79,
+    "word": " have",
+    "prob": 0.97
+   },
+   {
+    "start": 15.79,
+    "end": 15.87,
+    "word": " like",
+    "prob": 0.87
+   },
+   {
+    "start": 15.87,
+    "end": 15.95,
+    "word": " a",
+    "prob": 0.97
+   },
+   {
+    "start": 15.95,
+    "end": 16.17,
+    "word": " moving",
+    "prob": 0.99
+   },
+   {
+    "start": 16.17,
+    "end": 16.57,
+    "word": " vlog",
+    "prob": 1.0
+   },
+   {
+    "start": 16.57,
+    "end": 16.91,
+    "word": " plus",
+    "prob": 0.7
+   },
+   {
+    "start": 16.91,
+    "end": 17.27,
+    "word": " a",
+    "prob": 0.98
+   },
+   {
+    "start": 17.27,
+    "end": 17.47,
+    "word": " flood",
+    "prob": 0.97
+   },
+   {
+    "start": 17.47,
+    "end": 17.87,
+    "word": " vlog",
+    "prob": 0.96
+   },
+   {
+    "start": 17.87,
+    "end": 18.41,
+    "word": " plus",
+    "prob": 0.93
+   },
+   {
+    "start": 18.41,
+    "end": 19.01,
+    "word": " in",
+    "prob": 0.83
+   },
+   {
+    "start": 19.01,
+    "end": 19.09,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 19.09,
+    "end": 19.31,
+    "word": " same",
+    "prob": 1.0
+   },
+   {
+    "start": 19.31,
+    "end": 19.57,
+    "word": " thing",
+    "prob": 1.0
+   },
+   {
+    "start": 19.57,
+    "end": 19.69,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 19.69,
+    "end": 19.91,
+    "word": " have,",
+    "prob": 0.9
+   }
+  ]
+ },
+ {
+  "start": 20.09,
+  "end": 23.95,
+  "text": "oh me and theta go to New York City together, oh my god, theta's in the vlog, oh my god,",
+  "words": [
+   {
+    "start": 20.09,
+    "end": 20.19,
+    "word": " oh",
+    "prob": 0.9
+   },
+   {
+    "start": 20.19,
+    "end": 20.35,
+    "word": " me",
+    "prob": 0.83
+   },
+   {
+    "start": 20.35,
+    "end": 20.47,
+    "word": " and",
+    "prob": 0.99
+   },
+   {
+    "start": 20.47,
+    "end": 20.67,
+    "word": " theta",
+    "prob": 0.37
+   },
+   {
+    "start": 20.67,
+    "end": 20.77,
+    "word": " go",
+    "prob": 0.64
+   },
+   {
+    "start": 20.77,
+    "end": 20.87,
+    "word": " to",
+    "prob": 0.97
+   },
+   {
+    "start": 20.87,
+    "end": 20.97,
+    "word": " New",
+    "prob": 0.92
+   },
+   {
+    "start": 20.97,
+    "end": 21.07,
+    "word": " York",
+    "prob": 0.9
+   },
+   {
+    "start": 21.07,
+    "end": 21.21,
+    "word": " City",
+    "prob": 0.96
+   },
+   {
+    "start": 21.21,
+    "end": 21.47,
+    "word": " together,",
+    "prob": 0.99
+   },
+   {
+    "start": 21.81,
+    "end": 22.23,
+    "word": " oh",
+    "prob": 0.84
+   },
+   {
+    "start": 22.23,
+    "end": 22.31,
+    "word": " my",
+    "prob": 0.99
+   },
+   {
+    "start": 22.31,
+    "end": 22.41,
+    "word": " god,",
+    "prob": 0.86
+   },
+   {
+    "start": 22.53,
+    "end": 22.73,
+    "word": " theta's",
+    "prob": 0.66
+   },
+   {
+    "start": 22.73,
+    "end": 22.77,
+    "word": " in",
+    "prob": 0.9
+   },
+   {
+    "start": 22.77,
+    "end": 22.85,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 22.85,
+    "end": 23.11,
+    "word": " vlog,",
+    "prob": 0.99
+   },
+   {
+    "start": 23.31,
+    "end": 23.63,
+    "word": " oh",
+    "prob": 0.98
+   },
+   {
+    "start": 23.63,
+    "end": 23.75,
+    "word": " my",
+    "prob": 1.0
+   },
+   {
+    "start": 23.75,
+    "end": 23.95,
+    "word": " god,",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 23.95,
+  "end": 27.17,
+  "text": "this is why I hate the chat bro, they're dead ass people that only will watch my vlogs if",
+  "words": [
+   {
+    "start": 23.95,
+    "end": 24.41,
+    "word": " this",
+    "prob": 0.53
+   },
+   {
+    "start": 24.41,
+    "end": 24.51,
+    "word": " is",
+    "prob": 0.64
+   },
+   {
+    "start": 24.51,
+    "end": 24.53,
+    "word": " why",
+    "prob": 0.98
+   },
+   {
+    "start": 24.53,
+    "end": 24.65,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 24.65,
+    "end": 24.71,
+    "word": " hate",
+    "prob": 1.0
+   },
+   {
+    "start": 24.71,
+    "end": 24.83,
+    "word": " the",
+    "prob": 0.94
+   },
+   {
+    "start": 24.83,
+    "end": 24.95,
+    "word": " chat",
+    "prob": 0.88
+   },
+   {
+    "start": 24.95,
+    "end": 25.15,
+    "word": " bro,",
+    "prob": 0.71
+   },
+   {
+    "start": 25.37,
+    "end": 25.53,
+    "word": " they're",
+    "prob": 0.69
+   },
+   {
+    "start": 25.53,
+    "end": 25.67,
+    "word": " dead",
+    "prob": 0.75
+   },
+   {
+    "start": 25.67,
+    "end": 25.81,
+    "word": " ass",
+    "prob": 0.61
+   },
+   {
+    "start": 25.81,
+    "end": 25.95,
+    "word": " people",
+    "prob": 0.99
+   },
+   {
+    "start": 25.95,
+    "end": 26.13,
+    "word": " that",
+    "prob": 0.94
+   },
+   {
+    "start": 26.13,
+    "end": 26.31,
+    "word": " only",
+    "prob": 0.89
+   },
+   {
+    "start": 26.31,
+    "end": 26.55,
+    "word": " will",
+    "prob": 0.65
+   },
+   {
+    "start": 26.55,
+    "end": 26.73,
+    "word": " watch",
+    "prob": 0.89
+   },
+   {
+    "start": 26.73,
+    "end": 26.85,
+    "word": " my",
+    "prob": 0.99
+   },
+   {
+    "start": 26.85,
+    "end": 27.11,
+    "word": " vlogs",
+    "prob": 0.99
+   },
+   {
+    "start": 27.11,
+    "end": 27.17,
+    "word": " if",
+    "prob": 0.85
+   }
+  ]
+ },
+ {
+  "start": 27.17,
+  "end": 28.41,
+  "text": "theta's in it, fucking corny.",
+  "words": [
+   {
+    "start": 27.17,
+    "end": 27.33,
+    "word": " theta's",
+    "prob": 0.76
+   },
+   {
+    "start": 27.33,
+    "end": 27.49,
+    "word": " in",
+    "prob": 0.91
+   },
+   {
+    "start": 27.49,
+    "end": 27.61,
+    "word": " it,",
+    "prob": 0.97
+   },
+   {
+    "start": 27.81,
+    "end": 28.03,
+    "word": " fucking",
+    "prob": 0.93
+   },
+   {
+    "start": 28.03,
+    "end": 28.41,
+    "word": " corny.",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "start": 28.93,
+  "end": 35.51,
+  "text": "Oh my god, wait I could cheat, I'm getting morning wood right now, which means that it",
+  "words": [
+   {
+    "start": 28.93,
+    "end": 29.17,
+    "word": " Oh",
+    "prob": 0.25
+   },
+   {
+    "start": 29.17,
+    "end": 29.35,
+    "word": " my",
+    "prob": 0.87
+   },
+   {
+    "start": 29.35,
+    "end": 29.65,
+    "word": " god,",
+    "prob": 0.64
+   },
+   {
+    "start": 29.65,
+    "end": 30.03,
+    "word": " wait",
+    "prob": 0.98
+   },
+   {
+    "start": 30.03,
+    "end": 30.35,
+    "word": " I",
+    "prob": 0.27
+   },
+   {
+    "start": 30.35,
+    "end": 30.59,
+    "word": " could",
+    "prob": 0.99
+   },
+   {
+    "start": 30.59,
+    "end": 31.07,
+    "word": " cheat,",
+    "prob": 0.99
+   },
+   {
+    "start": 31.61,
+    "end": 32.25,
+    "word": " I'm",
+    "prob": 0.98
+   },
+   {
+    "start": 32.25,
+    "end": 32.41,
+    "word": " getting",
+    "prob": 1.0
+   },
+   {
+    "start": 32.41,
+    "end": 32.83,
+    "word": " morning",
+    "prob": 0.76
+   },
+   {
+    "start": 32.83,
+    "end": 33.23,
+    "word": " wood",
+    "prob": 0.94
+   },
+   {
+    "start": 33.23,
+    "end": 33.51,
+    "word": " right",
+    "prob": 0.99
+   },
+   {
+    "start": 33.51,
+    "end": 33.81,
+    "word": " now,",
+    "prob": 1.0
+   },
+   {
+    "start": 34.17,
+    "end": 34.45,
+    "word": " which",
+    "prob": 0.99
+   },
+   {
+    "start": 34.45,
+    "end": 34.83,
+    "word": " means",
+    "prob": 1.0
+   },
+   {
+    "start": 34.83,
+    "end": 35.39,
+    "word": " that",
+    "prob": 0.94
+   },
+   {
+    "start": 35.39,
+    "end": 35.51,
+    "word": " it",
+    "prob": 0.95
+   }
+  ]
+ },
+ {
+  "start": 35.51,
+  "end": 43.57,
+  "text": "might not be five o'clock, it might be like one, twelve, eleven or ten, because I don't",
+  "words": [
+   {
+    "start": 35.51,
+    "end": 35.71,
+    "word": " might",
+    "prob": 0.99
+   },
+   {
+    "start": 35.71,
+    "end": 35.93,
+    "word": " not",
+    "prob": 1.0
+   },
+   {
+    "start": 35.93,
+    "end": 36.15,
+    "word": " be",
+    "prob": 0.99
+   },
+   {
+    "start": 36.15,
+    "end": 36.43,
+    "word": " five",
+    "prob": 0.69
+   },
+   {
+    "start": 36.43,
+    "end": 36.59,
+    "word": " o",
+    "prob": 0.99
+   },
+   {
+    "start": 36.59,
+    "end": 36.87,
+    "word": "'clock,",
+    "prob": 1.0
+   },
+   {
+    "start": 37.25,
+    "end": 37.43,
+    "word": " it",
+    "prob": 0.97
+   },
+   {
+    "start": 37.43,
+    "end": 37.59,
+    "word": " might",
+    "prob": 1.0
+   },
+   {
+    "start": 37.59,
+    "end": 37.77,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 37.77,
+    "end": 37.93,
+    "word": " like",
+    "prob": 0.98
+   },
+   {
+    "start": 37.93,
+    "end": 38.49,
+    "word": " one,",
+    "prob": 0.48
+   },
+   {
+    "start": 38.99,
+    "end": 39.47,
+    "word": " twelve,",
+    "prob": 0.86
+   },
+   {
+    "start": 39.85,
+    "end": 40.11,
+    "word": " eleven",
+    "prob": 0.98
+   },
+   {
+    "start": 40.11,
+    "end": 40.37,
+    "word": " or",
+    "prob": 0.72
+   },
+   {
+    "start": 40.37,
+    "end": 40.67,
+    "word": " ten,",
+    "prob": 0.99
+   },
+   {
+    "start": 41.21,
+    "end": 42.89,
+    "word": " because",
+    "prob": 0.92
+   },
+   {
+    "start": 42.89,
+    "end": 43.39,
+    "word": " I",
+    "prob": 0.96
+   },
+   {
+    "start": 43.39,
+    "end": 43.57,
+    "word": " don't",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 43.57,
+  "end": 48.95,
+  "text": "get morning wood until those times and I'm starting to get it right now.",
+  "words": [
+   {
+    "start": 43.57,
+    "end": 43.73,
+    "word": " get",
+    "prob": 0.99
+   },
+   {
+    "start": 43.73,
+    "end": 44.07,
+    "word": " morning",
+    "prob": 0.99
+   },
+   {
+    "start": 44.07,
+    "end": 44.63,
+    "word": " wood",
+    "prob": 0.99
+   },
+   {
+    "start": 44.63,
+    "end": 46.61,
+    "word": " until",
+    "prob": 0.75
+   },
+   {
+    "start": 46.61,
+    "end": 46.99,
+    "word": " those",
+    "prob": 0.99
+   },
+   {
+    "start": 46.99,
+    "end": 47.41,
+    "word": " times",
+    "prob": 1.0
+   },
+   {
+    "start": 47.41,
+    "end": 47.67,
+    "word": " and",
+    "prob": 0.7
+   },
+   {
+    "start": 47.67,
+    "end": 47.75,
+    "word": " I'm",
+    "prob": 0.99
+   },
+   {
+    "start": 47.75,
+    "end": 47.97,
+    "word": " starting",
+    "prob": 1.0
+   },
+   {
+    "start": 47.97,
+    "end": 48.21,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 48.21,
+    "end": 48.39,
+    "word": " get",
+    "prob": 1.0
+   },
+   {
+    "start": 48.39,
+    "end": 48.49,
+    "word": " it",
+    "prob": 1.0
+   },
+   {
+    "start": 48.49,
+    "end": 48.69,
+    "word": " right",
+    "prob": 1.0
+   },
+   {
+    "start": 48.69,
+    "end": 48.95,
+    "word": " now.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 49.35,
+  "end": 52.07,
+  "text": "Wait, did he, wait chat, when this happened, was this right off?",
+  "words": [
+   {
+    "start": 49.35,
+    "end": 49.45,
+    "word": " Wait,",
+    "prob": 0.55
+   },
+   {
+    "start": 49.55,
+    "end": 49.59,
+    "word": " did",
+    "prob": 0.8
+   },
+   {
+    "start": 49.59,
+    "end": 49.71,
+    "word": " he,",
+    "prob": 0.69
+   },
+   {
+    "start": 49.91,
+    "end": 50.37,
+    "word": " wait",
+    "prob": 0.49
+   },
+   {
+    "start": 50.37,
+    "end": 50.57,
+    "word": " chat,",
+    "prob": 0.29
+   },
+   {
+    "start": 50.77,
+    "end": 50.79,
+    "word": " when",
+    "prob": 0.97
+   },
+   {
+    "start": 50.79,
+    "end": 50.91,
+    "word": " this",
+    "prob": 0.97
+   },
+   {
+    "start": 50.91,
+    "end": 51.13,
+    "word": " happened,",
+    "prob": 0.92
+   },
+   {
+    "start": 51.47,
+    "end": 51.47,
+    "word": " was",
+    "prob": 0.74
+   },
+   {
+    "start": 51.47,
+    "end": 51.73,
+    "word": " this",
+    "prob": 0.69
+   },
+   {
+    "start": 51.73,
+    "end": 51.85,
+    "word": " right",
+    "prob": 0.57
+   },
+   {
+    "start": 51.85,
+    "end": 52.07,
+    "word": " off?",
+    "prob": 0.17
+   }
+  ]
+ },
+ {
+  "start": 52.27,
+  "end": 53.17,
+  "text": "So he's earlier than I expected.",
+  "words": [
+   {
+    "start": 52.27,
+    "end": 52.27,
+    "word": " So",
+    "prob": 0.53
+   },
+   {
+    "start": 52.27,
+    "end": 52.35,
+    "word": " he's",
+    "prob": 0.68
+   },
+   {
+    "start": 52.35,
+    "end": 52.35,
+    "word": " earlier",
+    "prob": 0.78
+   },
+   {
+    "start": 52.35,
+    "end": 52.67,
+    "word": " than",
+    "prob": 0.97
+   },
+   {
+    "start": 52.67,
+    "end": 52.81,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 52.81,
+    "end": 53.17,
+    "word": " expected.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 53.51,
+  "end": 54.07,
+  "text": "Was it the right time?",
+  "words": [
+   {
+    "start": 53.51,
+    "end": 53.51,
+    "word": " Was",
+    "prob": 0.93
+   },
+   {
+    "start": 53.51,
+    "end": 53.63,
+    "word": " it",
+    "prob": 0.79
+   },
+   {
+    "start": 53.63,
+    "end": 53.71,
+    "word": " the",
+    "prob": 0.97
+   },
+   {
+    "start": 53.71,
+    "end": 53.87,
+    "word": " right",
+    "prob": 1.0
+   },
+   {
+    "start": 53.87,
+    "end": 54.07,
+    "word": " time?",
+    "prob": 0.41
+   }
+  ]
+ },
+ {
+  "start": 55.59,
+  "end": 57.41,
+  "text": "Oh it was eleven when he said this, oh shit.",
+  "words": [
+   {
+    "start": 55.59,
+    "end": 55.69,
+    "word": " Oh",
+    "prob": 0.9
+   },
+   {
+    "start": 55.69,
+    "end": 55.77,
+    "word": " it",
+    "prob": 0.42
+   },
+   {
+    "start": 55.77,
+    "end": 55.87,
+    "word": " was",
+    "prob": 0.99
+   },
+   {
+    "start": 55.87,
+    "end": 56.05,
+    "word": " eleven",
+    "prob": 0.7
+   },
+   {
+    "start": 56.05,
+    "end": 56.31,
+    "word": " when",
+    "prob": 0.95
+   },
+   {
+    "start": 56.31,
+    "end": 56.31,
+    "word": " he",
+    "prob": 1.0
+   },
+   {
+    "start": 56.31,
+    "end": 56.45,
+    "word": " said",
+    "prob": 1.0
+   },
+   {
+    "start": 56.45,
+    "end": 56.63,
+    "word": " this,",
+    "prob": 0.99
+   },
+   {
+    "start": 56.77,
+    "end": 56.91,
+    "word": " oh",
+    "prob": 0.92
+   },
+   {
+    "start": 56.91,
+    "end": 57.41,
+    "word": " shit.",
+    "prob": 0.9
+   }
+  ]
+ },
+ {
+  "start": 58.79,
+  "end": 64.01,
+  "text": "If it's earlier than I expected than bro, we're moving so slow, holy shit.",
+  "words": [
+   {
+    "start": 58.79,
+    "end": 59.17,
+    "word": " If",
+    "prob": 0.78
+   },
+   {
+    "start": 59.17,
+    "end": 59.35,
+    "word": " it's",
+    "prob": 0.99
+   },
+   {
+    "start": 59.35,
+    "end": 59.55,
+    "word": " earlier",
+    "prob": 0.97
+   },
+   {
+    "start": 59.55,
+    "end": 59.85,
+    "word": " than",
+    "prob": 0.97
+   },
+   {
+    "start": 59.85,
+    "end": 59.97,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 59.97,
+    "end": 60.31,
+    "word": " expected",
+    "prob": 0.99
+   },
+   {
+    "start": 60.31,
+    "end": 60.65,
+    "word": " than",
+    "prob": 0.64
+   },
+   {
+    "start": 60.65,
+    "end": 60.93,
+    "word": " bro,",
+    "prob": 0.77
+   },
+   {
+    "start": 60.93,
+    "end": 61.17,
+    "word": " we're",
+    "prob": 0.99
+   },
+   {
+    "start": 61.17,
+    "end": 61.47,
+    "word": " moving",
+    "prob": 1.0
+   },
+   {
+    "start": 61.47,
+    "end": 61.79,
+    "word": " so",
+    "prob": 0.98
+   },
+   {
+    "start": 61.79,
+    "end": 62.23,
+    "word": " slow,",
+    "prob": 1.0
+   },
+   {
+    "start": 62.23,
+    "end": 63.31,
+    "word": " holy",
+    "prob": 0.39
+   },
+   {
+    "start": 63.31,
+    "end": 64.01,
+    "word": " shit.",
+    "prob": 0.88
+   }
+  ]
+ },
+ {
+  "start": 64.91,
+  "end": 71.03,
+  "text": "Oh it's top left, eleven, twenty three, yo, yo, wait, you guys get morning wood?",
+  "words": [
+   {
+    "start": 64.91,
+    "end": 65.29,
+    "word": " Oh",
+    "prob": 0.78
+   },
+   {
+    "start": 65.29,
+    "end": 65.49,
+    "word": " it's",
+    "prob": 0.6
+   },
+   {
+    "start": 65.49,
+    "end": 65.57,
+    "word": " top",
+    "prob": 0.47
+   },
+   {
+    "start": 65.57,
+    "end": 65.73,
+    "word": " left,",
+    "prob": 0.29
+   },
+   {
+    "start": 65.97,
+    "end": 65.97,
+    "word": " eleven,",
+    "prob": 0.02
+   },
+   {
+    "start": 66.07,
+    "end": 66.13,
+    "word": " twenty",
+    "prob": 0.62
+   },
+   {
+    "start": 66.13,
+    "end": 66.41,
+    "word": " three,",
+    "prob": 0.52
+   },
+   {
+    "start": 66.71,
+    "end": 67.53,
+    "word": " yo,",
+    "prob": 0.55
+   },
+   {
+    "start": 68.05,
+    "end": 68.61,
+    "word": " yo,",
+    "prob": 0.5
+   },
+   {
+    "start": 69.67,
+    "end": 69.95,
+    "word": " wait,",
+    "prob": 0.13
+   },
+   {
+    "start": 70.15,
+    "end": 70.19,
+    "word": " you",
+    "prob": 0.57
+   },
+   {
+    "start": 70.19,
+    "end": 70.33,
+    "word": " guys",
+    "prob": 0.99
+   },
+   {
+    "start": 70.33,
+    "end": 70.49,
+    "word": " get",
+    "prob": 0.61
+   },
+   {
+    "start": 70.49,
+    "end": 70.75,
+    "word": " morning",
+    "prob": 0.93
+   },
+   {
+    "start": 70.75,
+    "end": 71.03,
+    "word": " wood?",
+    "prob": 0.94
+   }
+  ]
+ },
+ {
+  "start": 71.99,
+  "end": 75.25,
+  "text": "Okay, wait real quick, sorry, that's not kind of TMI for the ladies in the chat,",
+  "words": [
+   {
+    "start": 71.99,
+    "end": 72.33,
+    "word": " Okay,",
+    "prob": 0.92
+   },
+   {
+    "start": 72.45,
+    "end": 72.49,
+    "word": " wait",
+    "prob": 0.86
+   },
+   {
+    "start": 72.49,
+    "end": 72.65,
+    "word": " real",
+    "prob": 0.89
+   },
+   {
+    "start": 72.65,
+    "end": 72.85,
+    "word": " quick,",
+    "prob": 1.0
+   },
+   {
+    "start": 73.07,
+    "end": 73.29,
+    "word": " sorry,",
+    "prob": 0.95
+   },
+   {
+    "start": 73.47,
+    "end": 73.55,
+    "word": " that's",
+    "prob": 0.71
+   },
+   {
+    "start": 73.55,
+    "end": 73.63,
+    "word": " not",
+    "prob": 0.8
+   },
+   {
+    "start": 73.63,
+    "end": 73.75,
+    "word": " kind",
+    "prob": 0.6
+   },
+   {
+    "start": 73.75,
+    "end": 73.83,
+    "word": " of",
+    "prob": 1.0
+   },
+   {
+    "start": 73.83,
+    "end": 74.01,
+    "word": " TMI",
+    "prob": 0.57
+   },
+   {
+    "start": 74.01,
+    "end": 74.21,
+    "word": " for",
+    "prob": 0.97
+   },
+   {
+    "start": 74.21,
+    "end": 74.29,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 74.29,
+    "end": 74.55,
+    "word": " ladies",
+    "prob": 0.49
+   },
+   {
+    "start": 74.55,
+    "end": 74.97,
+    "word": " in",
+    "prob": 0.98
+   },
+   {
+    "start": 74.97,
+    "end": 75.05,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 75.05,
+    "end": 75.25,
+    "word": " chat,",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 75.39,
+  "end": 77.57,
+  "text": "yo is that morning wood just when you need to pee?",
+  "words": [
+   {
+    "start": 75.39,
+    "end": 75.67,
+    "word": " yo",
+    "prob": 0.92
+   },
+   {
+    "start": 75.67,
+    "end": 75.85,
+    "word": " is",
+    "prob": 0.3
+   },
+   {
+    "start": 75.85,
+    "end": 75.95,
+    "word": " that",
+    "prob": 0.35
+   },
+   {
+    "start": 75.95,
+    "end": 76.21,
+    "word": " morning",
+    "prob": 0.97
+   },
+   {
+    "start": 76.21,
+    "end": 76.49,
+    "word": " wood",
+    "prob": 0.95
+   },
+   {
+    "start": 76.49,
+    "end": 76.73,
+    "word": " just",
+    "prob": 0.91
+   },
+   {
+    "start": 76.73,
+    "end": 76.87,
+    "word": " when",
+    "prob": 0.97
+   },
+   {
+    "start": 76.87,
+    "end": 76.99,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 76.99,
+    "end": 77.17,
+    "word": " need",
+    "prob": 0.99
+   },
+   {
+    "start": 77.17,
+    "end": 77.33,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 77.33,
+    "end": 77.57,
+    "word": " pee?",
+    "prob": 0.96
+   }
+  ]
+ },
+ {
+  "start": 78.53,
+  "end": 82.65,
+  "text": "It's like when you just like, you wake up and you just like need to pee, like I only,",
+  "words": [
+   {
+    "start": 78.53,
+    "end": 78.55,
+    "word": " It's",
+    "prob": 0.96
+   },
+   {
+    "start": 78.55,
+    "end": 78.69,
+    "word": " like",
+    "prob": 1.0
+   },
+   {
+    "start": 78.69,
+    "end": 78.81,
+    "word": " when",
+    "prob": 0.77
+   },
+   {
+    "start": 78.81,
+    "end": 78.87,
+    "word": " you",
+    "prob": 0.97
+   },
+   {
+    "start": 78.87,
+    "end": 79.01,
+    "word": " just",
+    "prob": 0.93
+   },
+   {
+    "start": 79.01,
+    "end": 79.13,
+    "word": " like,",
+    "prob": 0.99
+   },
+   {
+    "start": 79.27,
+    "end": 79.57,
+    "word": " you",
+    "prob": 0.67
+   },
+   {
+    "start": 79.57,
+    "end": 79.71,
+    "word": " wake",
+    "prob": 1.0
+   },
+   {
+    "start": 79.71,
+    "end": 79.87,
+    "word": " up",
+    "prob": 1.0
+   },
+   {
+    "start": 79.87,
+    "end": 79.95,
+    "word": " and",
+    "prob": 0.96
+   },
+   {
+    "start": 79.95,
+    "end": 80.03,
+    "word": " you",
+    "prob": 0.93
+   },
+   {
+    "start": 80.03,
+    "end": 80.09,
+    "word": " just",
+    "prob": 0.68
+   },
+   {
+    "start": 80.09,
+    "end": 80.19,
+    "word": " like",
+    "prob": 0.93
+   },
+   {
+    "start": 80.19,
+    "end": 80.29,
+    "word": " need",
+    "prob": 0.98
+   },
+   {
+    "start": 80.29,
+    "end": 80.43,
+    "word": " to",
+    "prob": 0.38
+   },
+   {
+    "start": 80.43,
+    "end": 80.57,
+    "word": " pee,",
+    "prob": 0.99
+   },
+   {
+    "start": 81.11,
+    "end": 81.51,
+    "word": " like",
+    "prob": 0.93
+   },
+   {
+    "start": 81.51,
+    "end": 81.97,
+    "word": " I",
+    "prob": 0.65
+   },
+   {
+    "start": 81.97,
+    "end": 82.65,
+    "word": " only,",
+    "prob": 0.3
+   }
+  ]
+ },
+ {
+  "start": 82.75,
+  "end": 87.57,
+  "text": "I get that every single day but I just have to pee, isn't it just like you have to pee?",
+  "words": [
+   {
+    "start": 82.75,
+    "end": 83.21,
+    "word": " I",
+    "prob": 0.95
+   },
+   {
+    "start": 83.21,
+    "end": 83.45,
+    "word": " get",
+    "prob": 0.75
+   },
+   {
+    "start": 83.45,
+    "end": 83.59,
+    "word": " that",
+    "prob": 0.93
+   },
+   {
+    "start": 83.59,
+    "end": 83.79,
+    "word": " every",
+    "prob": 0.98
+   },
+   {
+    "start": 83.79,
+    "end": 83.93,
+    "word": " single",
+    "prob": 1.0
+   },
+   {
+    "start": 83.93,
+    "end": 84.19,
+    "word": " day",
+    "prob": 1.0
+   },
+   {
+    "start": 84.19,
+    "end": 84.37,
+    "word": " but",
+    "prob": 0.39
+   },
+   {
+    "start": 84.37,
+    "end": 84.45,
+    "word": " I",
+    "prob": 0.77
+   },
+   {
+    "start": 84.45,
+    "end": 84.71,
+    "word": " just",
+    "prob": 0.3
+   },
+   {
+    "start": 84.71,
+    "end": 84.79,
+    "word": " have",
+    "prob": 0.99
+   },
+   {
+    "start": 84.79,
+    "end": 84.87,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 84.87,
+    "end": 85.07,
+    "word": " pee,",
+    "prob": 1.0
+   },
+   {
+    "start": 85.41,
+    "end": 86.73,
+    "word": " isn't",
+    "prob": 0.98
+   },
+   {
+    "start": 86.73,
+    "end": 86.81,
+    "word": " it",
+    "prob": 0.99
+   },
+   {
+    "start": 86.81,
+    "end": 86.95,
+    "word": " just",
+    "prob": 0.61
+   },
+   {
+    "start": 86.95,
+    "end": 87.17,
+    "word": " like",
+    "prob": 0.63
+   },
+   {
+    "start": 87.17,
+    "end": 87.29,
+    "word": " you",
+    "prob": 0.78
+   },
+   {
+    "start": 87.29,
+    "end": 87.31,
+    "word": " have",
+    "prob": 0.98
+   },
+   {
+    "start": 87.31,
+    "end": 87.39,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 87.39,
+    "end": 87.57,
+    "word": " pee?",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 88.81,
+  "end": 90.97,
+  "text": "Wait ladies, no, that's kind of TMI.",
+  "words": [
+   {
+    "start": 88.81,
+    "end": 89.17,
+    "word": " Wait",
+    "prob": 0.86
+   },
+   {
+    "start": 89.17,
+    "end": 89.49,
+    "word": " ladies,",
+    "prob": 0.85
+   },
+   {
+    "start": 89.97,
+    "end": 90.33,
+    "word": " no,",
+    "prob": 0.63
+   },
+   {
+    "start": 90.43,
+    "end": 90.55,
+    "word": " that's",
+    "prob": 0.7
+   },
+   {
+    "start": 90.55,
+    "end": 90.63,
+    "word": " kind",
+    "prob": 0.78
+   },
+   {
+    "start": 90.63,
+    "end": 90.73,
+    "word": " of",
+    "prob": 1.0
+   },
+   {
+    "start": 90.73,
+    "end": 90.97,
+    "word": " TMI.",
+    "prob": 0.24
+   }
+  ]
+ },
+ {
+  "start": 91.21,
+  "end": 92.45,
+  "text": "Wait, do ladies get morning wood?",
+  "words": [
+   {
+    "start": 91.21,
+    "end": 91.45,
+    "word": " Wait,",
+    "prob": 0.88
+   },
+   {
+    "start": 91.49,
+    "end": 91.59,
+    "word": " do",
+    "prob": 0.83
+   },
+   {
+    "start": 91.59,
+    "end": 91.79,
+    "word": " ladies",
+    "prob": 0.9
+   },
+   {
+    "start": 91.79,
+    "end": 91.99,
+    "word": " get",
+    "prob": 0.68
+   },
+   {
+    "start": 91.99,
+    "end": 92.21,
+    "word": " morning",
+    "prob": 0.58
+   },
+   {
+    "start": 92.21,
+    "end": 92.45,
+    "word": " wood?",
+    "prob": 0.73
+   }
+  ]
+ },
+ {
+  "start": 92.87,
+  "end": 93.63,
+  "text": "Is it like a different?",
+  "words": [
+   {
+    "start": 92.87,
+    "end": 93.13,
+    "word": " Is",
+    "prob": 0.55
+   },
+   {
+    "start": 93.13,
+    "end": 93.21,
+    "word": " it",
+    "prob": 0.64
+   },
+   {
+    "start": 93.21,
+    "end": 93.33,
+    "word": " like",
+    "prob": 0.96
+   },
+   {
+    "start": 93.33,
+    "end": 93.39,
+    "word": " a",
+    "prob": 0.83
+   },
+   {
+    "start": 93.39,
+    "end": 93.63,
+    "word": " different?",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 94.03,
+  "end": 95.53,
+  "text": "No, no, does it make sense at all?",
+  "words": [
+   {
+    "start": 94.03,
+    "end": 94.39,
+    "word": " No,",
+    "prob": 0.95
+   },
+   {
+    "start": 94.63,
+    "end": 94.77,
+    "word": " no,",
+    "prob": 0.37
+   },
+   {
+    "start": 94.85,
+    "end": 94.97,
+    "word": " does",
+    "prob": 0.36
+   },
+   {
+    "start": 94.97,
+    "end": 95.03,
+    "word": " it",
+    "prob": 0.97
+   },
+   {
+    "start": 95.03,
+    "end": 95.15,
+    "word": " make",
+    "prob": 0.96
+   },
+   {
+    "start": 95.15,
+    "end": 95.29,
+    "word": " sense",
+    "prob": 1.0
+   },
+   {
+    "start": 95.29,
+    "end": 95.43,
+    "word": " at",
+    "prob": 1.0
+   },
+   {
+    "start": 95.43,
+    "end": 95.53,
+    "word": " all?",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 96.91,
+  "end": 97.49,
+  "text": "No, right?",
+  "words": [
+   {
+    "start": 96.91,
+    "end": 97.27,
+    "word": " No,",
+    "prob": 0.74
+   },
+   {
+    "start": 97.41,
+    "end": 97.49,
+    "word": " right?",
+    "prob": 0.94
+   }
+  ]
+ },
+ {
+  "start": 98.89,
+  "end": 100.71,
+  "text": "No, no, no, yeah, I don't know what the fuck I'm saying.",
+  "words": [
+   {
+    "start": 98.89,
+    "end": 99.25,
+    "word": " No,",
+    "prob": 0.97
+   },
+   {
+    "start": 99.25,
+    "end": 99.41,
+    "word": " no,",
+    "prob": 0.9
+   },
+   {
+    "start": 99.57,
+    "end": 99.57,
+    "word": " no,",
+    "prob": 0.94
+   },
+   {
+    "start": 99.91,
+    "end": 99.99,
+    "word": " yeah,",
+    "prob": 0.74
+   },
+   {
+    "start": 100.09,
+    "end": 100.11,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 100.11,
+    "end": 100.19,
+    "word": " don't",
+    "prob": 0.99
+   },
+   {
+    "start": 100.19,
+    "end": 100.27,
+    "word": " know",
+    "prob": 0.94
+   },
+   {
+    "start": 100.27,
+    "end": 100.33,
+    "word": " what",
+    "prob": 0.38
+   },
+   {
+    "start": 100.33,
+    "end": 100.37,
+    "word": " the",
+    "prob": 0.44
+   },
+   {
+    "start": 100.37,
+    "end": 100.47,
+    "word": " fuck",
+    "prob": 0.94
+   },
+   {
+    "start": 100.47,
+    "end": 100.55,
+    "word": " I'm",
+    "prob": 0.97
+   },
+   {
+    "start": 100.55,
+    "end": 100.71,
+    "word": " saying.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 101.27,
+  "end": 101.67,
+  "text": "What bad?",
+  "words": [
+   {
+    "start": 101.27,
+    "end": 101.55,
+    "word": " What",
+    "prob": 0.21
+   },
+   {
+    "start": 101.55,
+    "end": 101.67,
+    "word": " bad?",
+    "prob": 0.54
+   }
+  ]
+ },
+ {
+  "start": 102.01,
+  "end": 102.63,
+  "text": "I don't know what the fuck I'm saying.",
+  "words": [
+   {
+    "start": 102.01,
+    "end": 102.05,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 102.05,
+    "end": 102.15,
+    "word": " don't",
+    "prob": 0.99
+   },
+   {
+    "start": 102.15,
+    "end": 102.19,
+    "word": " know",
+    "prob": 0.9
+   },
+   {
+    "start": 102.19,
+    "end": 102.23,
+    "word": " what",
+    "prob": 0.64
+   },
+   {
+    "start": 102.23,
+    "end": 102.29,
+    "word": " the",
+    "prob": 0.93
+   },
+   {
+    "start": 102.29,
+    "end": 102.37,
+    "word": " fuck",
+    "prob": 0.97
+   },
+   {
+    "start": 102.37,
+    "end": 102.45,
+    "word": " I'm",
+    "prob": 0.98
+   },
+   {
+    "start": 102.45,
+    "end": 102.63,
+    "word": " saying.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 102.85,
+  "end": 104.25,
+  "text": "Hey, throw me off instantly.",
+  "words": [
+   {
+    "start": 102.85,
+    "end": 103.15,
+    "word": " Hey,",
+    "prob": 0.17
+   },
+   {
+    "start": 103.27,
+    "end": 103.39,
+    "word": " throw",
+    "prob": 0.97
+   },
+   {
+    "start": 103.39,
+    "end": 103.55,
+    "word": " me",
+    "prob": 1.0
+   },
+   {
+    "start": 103.55,
+    "end": 103.69,
+    "word": " off",
+    "prob": 0.78
+   },
+   {
+    "start": 103.69,
+    "end": 104.25,
+    "word": " instantly.",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "start": 105.13,
+  "end": 105.87,
+  "text": "Not bad, not bad.",
+  "words": [
+   {
+    "start": 105.13,
+    "end": 105.41,
+    "word": " Not",
+    "prob": 0.2
+   },
+   {
+    "start": 105.41,
+    "end": 105.55,
+    "word": " bad,",
+    "prob": 1.0
+   },
+   {
+    "start": 105.61,
+    "end": 105.73,
+    "word": " not",
+    "prob": 0.58
+   },
+   {
+    "start": 105.73,
+    "end": 105.87,
+    "word": " bad.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 106.53,
+  "end": 106.79,
+  "text": "Drop that.",
+  "words": [
+   {
+    "start": 106.53,
+    "end": 106.57,
+    "word": " Drop",
+    "prob": 0.3
+   },
+   {
+    "start": 106.57,
+    "end": 106.79,
+    "word": " that.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 107.09,
+  "end": 107.47,
+  "text": "Sorry, ladies.",
+  "words": [
+   {
+    "start": 107.09,
+    "end": 107.19,
+    "word": " Sorry,",
+    "prob": 0.95
+   },
+   {
+    "start": 107.37,
+    "end": 107.47,
+    "word": " ladies.",
+    "prob": 0.8
+   }
+  ]
+ },
+ {
+  "start": 107.91,
+  "end": 108.67,
+  "text": "Ever play form simulator?",
+  "words": [
+   {
+    "start": 107.91,
+    "end": 107.91,
+    "word": " Ever",
+    "prob": 0.24
+   },
+   {
+    "start": 107.91,
+    "end": 108.07,
+    "word": " play",
+    "prob": 0.96
+   },
+   {
+    "start": 108.07,
+    "end": 108.29,
+    "word": " form",
+    "prob": 0.61
+   },
+   {
+    "start": 108.29,
+    "end": 108.67,
+    "word": " simulator?",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "start": 109.81,
+  "end": 111.45,
+  "text": "I feel like I'm the tractor right now.",
+  "words": [
+   {
+    "start": 109.81,
+    "end": 110.17,
+    "word": " I",
+    "prob": 0.96
+   },
+   {
+    "start": 110.17,
+    "end": 110.31,
+    "word": " feel",
+    "prob": 0.99
+   },
+   {
+    "start": 110.31,
+    "end": 110.47,
+    "word": " like",
+    "prob": 1.0
+   },
+   {
+    "start": 110.47,
+    "end": 110.57,
+    "word": " I'm",
+    "prob": 0.99
+   },
+   {
+    "start": 110.57,
+    "end": 110.67,
+    "word": " the",
+    "prob": 0.97
+   },
+   {
+    "start": 110.67,
+    "end": 110.89,
+    "word": " tractor",
+    "prob": 0.95
+   },
+   {
+    "start": 110.89,
+    "end": 111.27,
+    "word": " right",
+    "prob": 0.99
+   },
+   {
+    "start": 111.27,
+    "end": 111.45,
+    "word": " now.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 111.49,
+  "end": 116.69,
+  "text": "Oh, yo, yo, he's losing his shit, he's losing his fucking shit.",
+  "words": [
+   {
+    "start": 111.49,
+    "end": 111.83,
+    "word": " Oh,",
+    "prob": 0.29
+   },
+   {
+    "start": 112.09,
+    "end": 112.33,
+    "word": " yo,",
+    "prob": 0.09
+   },
+   {
+    "start": 112.57,
+    "end": 112.57,
+    "word": " yo,",
+    "prob": 0.24
+   },
+   {
+    "start": 113.75,
+    "end": 113.77,
+    "word": " he's",
+    "prob": 0.78
+   },
+   {
+    "start": 113.77,
+    "end": 113.97,
+    "word": " losing",
+    "prob": 0.97
+   },
+   {
+    "start": 113.97,
+    "end": 114.25,
+    "word": " his",
+    "prob": 0.92
+   },
+   {
+    "start": 114.25,
+    "end": 114.51,
+    "word": " shit,",
+    "prob": 0.93
+   },
+   {
+    "start": 114.77,
+    "end": 115.21,
+    "word": " he's",
+    "prob": 0.99
+   },
+   {
+    "start": 115.21,
+    "end": 115.49,
+    "word": " losing",
+    "prob": 0.98
+   },
+   {
+    "start": 115.49,
+    "end": 115.81,
+    "word": " his",
+    "prob": 0.99
+   },
+   {
+    "start": 115.81,
+    "end": 116.07,
+    "word": " fucking",
+    "prob": 0.93
+   },
+   {
+    "start": 116.07,
+    "end": 116.69,
+    "word": " shit.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 117.37,
+  "end": 123.29,
+  "text": "Bro, no, this is like, I feel like tonight is just going to be off.",
+  "words": [
+   {
+    "start": 117.37,
+    "end": 117.61,
+    "word": " Bro,",
+    "prob": 0.07
+   },
+   {
+    "start": 118.29,
+    "end": 118.71,
+    "word": " no,",
+    "prob": 0.84
+   },
+   {
+    "start": 119.59,
+    "end": 120.49,
+    "word": " this",
+    "prob": 0.21
+   },
+   {
+    "start": 120.49,
+    "end": 120.63,
+    "word": " is",
+    "prob": 0.91
+   },
+   {
+    "start": 120.63,
+    "end": 120.85,
+    "word": " like,",
+    "prob": 0.44
+   },
+   {
+    "start": 121.01,
+    "end": 121.29,
+    "word": " I",
+    "prob": 0.96
+   },
+   {
+    "start": 121.29,
+    "end": 121.55,
+    "word": " feel",
+    "prob": 1.0
+   },
+   {
+    "start": 121.55,
+    "end": 121.65,
+    "word": " like",
+    "prob": 1.0
+   },
+   {
+    "start": 121.65,
+    "end": 121.95,
+    "word": " tonight",
+    "prob": 0.96
+   },
+   {
+    "start": 121.95,
+    "end": 122.53,
+    "word": " is",
+    "prob": 0.98
+   },
+   {
+    "start": 122.53,
+    "end": 122.71,
+    "word": " just",
+    "prob": 0.98
+   },
+   {
+    "start": 122.71,
+    "end": 122.83,
+    "word": " going",
+    "prob": 0.11
+   },
+   {
+    "start": 122.83,
+    "end": 122.91,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 122.91,
+    "end": 123.03,
+    "word": " be",
+    "prob": 0.99
+   },
+   {
+    "start": 123.03,
+    "end": 123.29,
+    "word": " off.",
+    "prob": 0.42
+   }
+  ]
+ },
+ {
+  "start": 123.89,
+  "end": 126.07,
+  "text": "Chad, this is day one.",
+  "words": [
+   {
+    "start": 123.89,
+    "end": 124.23,
+    "word": " Chad,",
+    "prob": 0.03
+   },
+   {
+    "start": 124.41,
+    "end": 124.53,
+    "word": " this",
+    "prob": 0.99
+   },
+   {
+    "start": 124.53,
+    "end": 124.67,
+    "word": " is",
+    "prob": 1.0
+   },
+   {
+    "start": 124.67,
+    "end": 125.07,
+    "word": " day",
+    "prob": 0.98
+   },
+   {
+    "start": 125.07,
+    "end": 126.07,
+    "word": " one.",
+    "prob": 0.93
+   }
+  ]
+ },
+ {
+  "start": 127.67,
+  "end": 130.69,
+  "text": "I want to learn new things intellectually.",
+  "words": [
+   {
+    "start": 127.67,
+    "end": 127.87,
+    "word": " I",
+    "prob": 0.9
+   },
+   {
+    "start": 127.87,
+    "end": 128.05,
+    "word": " want",
+    "prob": 0.99
+   },
+   {
+    "start": 128.05,
+    "end": 128.23,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 128.23,
+    "end": 128.53,
+    "word": " learn",
+    "prob": 1.0
+   },
+   {
+    "start": 128.53,
+    "end": 128.77,
+    "word": " new",
+    "prob": 1.0
+   },
+   {
+    "start": 128.77,
+    "end": 129.23,
+    "word": " things",
+    "prob": 1.0
+   },
+   {
+    "start": 129.23,
+    "end": 130.69,
+    "word": " intellectually.",
+    "prob": 0.5
+   }
+  ]
+ },
+ {
+  "start": 131.51,
+  "end": 135.51,
+  "text": "Like I want to, I want to, I want to learn and become smarter.",
+  "words": [
+   {
+    "start": 131.51,
+    "end": 131.51,
+    "word": " Like",
+    "prob": 0.91
+   },
+   {
+    "start": 131.51,
+    "end": 131.69,
+    "word": " I",
+    "prob": 0.42
+   },
+   {
+    "start": 131.69,
+    "end": 131.93,
+    "word": " want",
+    "prob": 0.87
+   },
+   {
+    "start": 131.93,
+    "end": 132.03,
+    "word": " to,",
+    "prob": 0.88
+   },
+   {
+    "start": 132.07,
+    "end": 132.19,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 132.19,
+    "end": 132.41,
+    "word": " want",
+    "prob": 0.98
+   },
+   {
+    "start": 132.41,
+    "end": 132.51,
+    "word": " to,",
+    "prob": 0.96
+   },
+   {
+    "start": 132.51,
+    "end": 132.69,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 132.69,
+    "end": 132.87,
+    "word": " want",
+    "prob": 0.99
+   },
+   {
+    "start": 132.87,
+    "end": 132.97,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 132.97,
+    "end": 133.37,
+    "word": " learn",
+    "prob": 0.97
+   },
+   {
+    "start": 133.37,
+    "end": 134.61,
+    "word": " and",
+    "prob": 0.86
+   },
+   {
+    "start": 134.61,
+    "end": 134.91,
+    "word": " become",
+    "prob": 0.99
+   },
+   {
+    "start": 134.91,
+    "end": 135.51,
+    "word": " smarter.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 136.01,
+  "end": 139.23,
+  "text": "I want to learn about topics I'm not that smart about.",
+  "words": [
+   {
+    "start": 136.01,
+    "end": 136.13,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 136.13,
+    "end": 136.27,
+    "word": " want",
+    "prob": 0.99
+   },
+   {
+    "start": 136.27,
+    "end": 136.37,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 136.37,
+    "end": 136.59,
+    "word": " learn",
+    "prob": 1.0
+   },
+   {
+    "start": 136.59,
+    "end": 136.87,
+    "word": " about",
+    "prob": 1.0
+   },
+   {
+    "start": 136.87,
+    "end": 137.29,
+    "word": " topics",
+    "prob": 1.0
+   },
+   {
+    "start": 137.29,
+    "end": 137.69,
+    "word": " I'm",
+    "prob": 0.87
+   },
+   {
+    "start": 137.69,
+    "end": 137.91,
+    "word": " not",
+    "prob": 1.0
+   },
+   {
+    "start": 137.91,
+    "end": 138.17,
+    "word": " that",
+    "prob": 1.0
+   },
+   {
+    "start": 138.17,
+    "end": 138.93,
+    "word": " smart",
+    "prob": 0.91
+   },
+   {
+    "start": 138.93,
+    "end": 139.23,
+    "word": " about.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 139.63,
+  "end": 141.01,
+  "text": "I want to learn more about politics.",
+  "words": [
+   {
+    "start": 139.63,
+    "end": 139.69,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 139.69,
+    "end": 139.83,
+    "word": " want",
+    "prob": 1.0
+   },
+   {
+    "start": 139.83,
+    "end": 139.91,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 139.91,
+    "end": 140.11,
+    "word": " learn",
+    "prob": 1.0
+   },
+   {
+    "start": 140.11,
+    "end": 140.27,
+    "word": " more",
+    "prob": 1.0
+   },
+   {
+    "start": 140.27,
+    "end": 140.49,
+    "word": " about",
+    "prob": 1.0
+   },
+   {
+    "start": 140.49,
+    "end": 141.01,
+    "word": " politics.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 141.67,
+  "end": 144.93,
+  "text": "I want to learn more about like the way the world works.",
+  "words": [
+   {
+    "start": 141.67,
+    "end": 141.77,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 141.77,
+    "end": 141.93,
+    "word": " want",
+    "prob": 1.0
+   },
+   {
+    "start": 141.93,
+    "end": 142.07,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 142.07,
+    "end": 142.27,
+    "word": " learn",
+    "prob": 1.0
+   },
+   {
+    "start": 142.27,
+    "end": 142.51,
+    "word": " more",
+    "prob": 1.0
+   },
+   {
+    "start": 142.51,
+    "end": 142.81,
+    "word": " about",
+    "prob": 1.0
+   },
+   {
+    "start": 142.81,
+    "end": 143.13,
+    "word": " like",
+    "prob": 0.9
+   },
+   {
+    "start": 143.13,
+    "end": 143.69,
+    "word": " the",
+    "prob": 0.82
+   },
+   {
+    "start": 143.69,
+    "end": 143.93,
+    "word": " way",
+    "prob": 1.0
+   },
+   {
+    "start": 143.93,
+    "end": 144.13,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 144.13,
+    "end": 144.43,
+    "word": " world",
+    "prob": 0.98
+   },
+   {
+    "start": 144.43,
+    "end": 144.93,
+    "word": " works.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 144.93,
+  "end": 146.75,
+  "text": "I want to learn more about the environment.",
+  "words": [
+   {
+    "start": 144.93,
+    "end": 145.29,
+    "word": " I",
+    "prob": 0.79
+   },
+   {
+    "start": 145.29,
+    "end": 145.45,
+    "word": " want",
+    "prob": 0.38
+   },
+   {
+    "start": 145.45,
+    "end": 145.55,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 145.55,
+    "end": 145.71,
+    "word": " learn",
+    "prob": 0.98
+   },
+   {
+    "start": 145.71,
+    "end": 145.93,
+    "word": " more",
+    "prob": 0.99
+   },
+   {
+    "start": 145.93,
+    "end": 146.23,
+    "word": " about",
+    "prob": 0.99
+   },
+   {
+    "start": 146.23,
+    "end": 146.41,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 146.41,
+    "end": 146.75,
+    "word": " environment.",
+    "prob": 0.95
+   }
+  ]
+ },
+ {
+  "start": 147.37,
+  "end": 147.83,
+  "text": "I have a question.",
+  "words": [
+   {
+    "start": 147.37,
+    "end": 147.53,
+    "word": " I",
+    "prob": 0.85
+   },
+   {
+    "start": 147.53,
+    "end": 147.63,
+    "word": " have",
+    "prob": 0.98
+   },
+   {
+    "start": 147.63,
+    "end": 147.65,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 147.65,
+    "end": 147.83,
+    "word": " question.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 148.01,
+  "end": 149.25,
+  "text": "Am I a piece of shit, Chad?",
+  "words": [
+   {
+    "start": 148.01,
+    "end": 148.07,
+    "word": " Am",
+    "prob": 0.95
+   },
+   {
+    "start": 148.07,
+    "end": 148.23,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 148.23,
+    "end": 148.29,
+    "word": " a",
+    "prob": 0.95
+   },
+   {
+    "start": 148.29,
+    "end": 148.53,
+    "word": " piece",
+    "prob": 0.99
+   },
+   {
+    "start": 148.53,
+    "end": 148.71,
+    "word": " of",
+    "prob": 0.99
+   },
+   {
+    "start": 148.71,
+    "end": 149.13,
+    "word": " shit,",
+    "prob": 0.82
+   },
+   {
+    "start": 149.13,
+    "end": 149.25,
+    "word": " Chad?",
+    "prob": 0.11
+   }
+  ]
+ },
+ {
+  "start": 149.65,
+  "end": 153.69,
+  "text": "If I don't give a fuck about politics, I have no clue about politics.",
+  "words": [
+   {
+    "start": 149.65,
+    "end": 149.75,
+    "word": " If",
+    "prob": 0.98
+   },
+   {
+    "start": 149.75,
+    "end": 149.85,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 149.85,
+    "end": 150.29,
+    "word": " don't",
+    "prob": 1.0
+   },
+   {
+    "start": 150.29,
+    "end": 150.39,
+    "word": " give",
+    "prob": 0.98
+   },
+   {
+    "start": 150.39,
+    "end": 150.49,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 150.49,
+    "end": 150.63,
+    "word": " fuck",
+    "prob": 0.88
+   },
+   {
+    "start": 150.63,
+    "end": 150.87,
+    "word": " about",
+    "prob": 0.99
+   },
+   {
+    "start": 150.87,
+    "end": 151.37,
+    "word": " politics,",
+    "prob": 1.0
+   },
+   {
+    "start": 152.39,
+    "end": 152.49,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 152.49,
+    "end": 152.65,
+    "word": " have",
+    "prob": 1.0
+   },
+   {
+    "start": 152.65,
+    "end": 152.97,
+    "word": " no",
+    "prob": 0.99
+   },
+   {
+    "start": 152.97,
+    "end": 153.19,
+    "word": " clue",
+    "prob": 1.0
+   },
+   {
+    "start": 153.19,
+    "end": 153.39,
+    "word": " about",
+    "prob": 0.99
+   },
+   {
+    "start": 153.39,
+    "end": 153.69,
+    "word": " politics.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 154.29,
+  "end": 155.29,
+  "text": "I'm going to keep it on a percentage with you.",
+  "words": [
+   {
+    "start": 154.29,
+    "end": 154.35,
+    "word": " I'm",
+    "prob": 0.99
+   },
+   {
+    "start": 154.35,
+    "end": 154.49,
+    "word": " going",
+    "prob": 0.37
+   },
+   {
+    "start": 154.49,
+    "end": 154.51,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 154.51,
+    "end": 154.57,
+    "word": " keep",
+    "prob": 0.64
+   },
+   {
+    "start": 154.57,
+    "end": 154.65,
+    "word": " it",
+    "prob": 0.82
+   },
+   {
+    "start": 154.65,
+    "end": 154.73,
+    "word": " on",
+    "prob": 0.64
+   },
+   {
+    "start": 154.73,
+    "end": 154.81,
+    "word": " a",
+    "prob": 0.58
+   },
+   {
+    "start": 154.81,
+    "end": 154.91,
+    "word": " percentage",
+    "prob": 0.36
+   },
+   {
+    "start": 154.91,
+    "end": 155.07,
+    "word": " with",
+    "prob": 0.29
+   },
+   {
+    "start": 155.07,
+    "end": 155.29,
+    "word": " you.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 155.49,
+  "end": 157.25,
+  "text": "I have no fucking clue anything about politics.",
+  "words": [
+   {
+    "start": 155.49,
+    "end": 155.55,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 155.55,
+    "end": 155.69,
+    "word": " have",
+    "prob": 0.98
+   },
+   {
+    "start": 155.69,
+    "end": 156.03,
+    "word": " no",
+    "prob": 0.94
+   },
+   {
+    "start": 156.03,
+    "end": 156.35,
+    "word": " fucking",
+    "prob": 0.93
+   },
+   {
+    "start": 156.35,
+    "end": 156.55,
+    "word": " clue",
+    "prob": 0.99
+   },
+   {
+    "start": 156.55,
+    "end": 156.79,
+    "word": " anything",
+    "prob": 0.49
+   },
+   {
+    "start": 156.79,
+    "end": 157.01,
+    "word": " about",
+    "prob": 0.94
+   },
+   {
+    "start": 157.01,
+    "end": 157.25,
+    "word": " politics.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 157.47,
+  "end": 158.71,
+  "text": "And like, I don't really want to get into it.",
+  "words": [
+   {
+    "start": 157.47,
+    "end": 157.47,
+    "word": " And",
+    "prob": 0.87
+   },
+   {
+    "start": 157.47,
+    "end": 157.59,
+    "word": " like,",
+    "prob": 0.41
+   },
+   {
+    "start": 157.69,
+    "end": 157.71,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 157.71,
+    "end": 157.85,
+    "word": " don't",
+    "prob": 1.0
+   },
+   {
+    "start": 157.85,
+    "end": 157.97,
+    "word": " really",
+    "prob": 0.98
+   },
+   {
+    "start": 157.97,
+    "end": 158.13,
+    "word": " want",
+    "prob": 0.98
+   },
+   {
+    "start": 158.13,
+    "end": 158.19,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 158.19,
+    "end": 158.29,
+    "word": " get",
+    "prob": 1.0
+   },
+   {
+    "start": 158.29,
+    "end": 158.53,
+    "word": " into",
+    "prob": 1.0
+   },
+   {
+    "start": 158.53,
+    "end": 158.71,
+    "word": " it.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 159.85,
+  "end": 161.59,
+  "text": "I just feel like it's such like a scary like,",
+  "words": [
+   {
+    "start": 159.85,
+    "end": 159.91,
+    "word": " I",
+    "prob": 0.41
+   },
+   {
+    "start": 159.91,
+    "end": 160.09,
+    "word": " just",
+    "prob": 0.73
+   },
+   {
+    "start": 160.09,
+    "end": 160.21,
+    "word": " feel",
+    "prob": 0.93
+   },
+   {
+    "start": 160.21,
+    "end": 160.31,
+    "word": " like",
+    "prob": 0.95
+   },
+   {
+    "start": 160.31,
+    "end": 160.45,
+    "word": " it's",
+    "prob": 0.94
+   },
+   {
+    "start": 160.45,
+    "end": 160.51,
+    "word": " such",
+    "prob": 0.61
+   },
+   {
+    "start": 160.51,
+    "end": 160.71,
+    "word": " like",
+    "prob": 0.81
+   },
+   {
+    "start": 160.71,
+    "end": 160.79,
+    "word": " a",
+    "prob": 0.88
+   },
+   {
+    "start": 160.79,
+    "end": 161.23,
+    "word": " scary",
+    "prob": 0.99
+   },
+   {
+    "start": 161.23,
+    "end": 161.59,
+    "word": " like,",
+    "prob": 0.75
+   }
+  ]
+ },
+ {
+  "start": 162.17,
+  "end": 164.21,
+  "text": "like, I feel like we're in a position in the world right now,",
+  "words": [
+   {
+    "start": 162.17,
+    "end": 162.49,
+    "word": " like,",
+    "prob": 0.68
+   },
+   {
+    "start": 162.57,
+    "end": 162.69,
+    "word": " I",
+    "prob": 0.47
+   },
+   {
+    "start": 162.69,
+    "end": 162.81,
+    "word": " feel",
+    "prob": 0.92
+   },
+   {
+    "start": 162.81,
+    "end": 162.93,
+    "word": " like",
+    "prob": 0.94
+   },
+   {
+    "start": 162.93,
+    "end": 162.99,
+    "word": " we're",
+    "prob": 0.98
+   },
+   {
+    "start": 162.99,
+    "end": 163.07,
+    "word": " in",
+    "prob": 0.99
+   },
+   {
+    "start": 163.07,
+    "end": 163.11,
+    "word": " a",
+    "prob": 1.0
+   },
+   {
+    "start": 163.11,
+    "end": 163.35,
+    "word": " position",
+    "prob": 1.0
+   },
+   {
+    "start": 163.35,
+    "end": 163.61,
+    "word": " in",
+    "prob": 0.98
+   },
+   {
+    "start": 163.61,
+    "end": 163.63,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 163.63,
+    "end": 163.83,
+    "word": " world",
+    "prob": 1.0
+   },
+   {
+    "start": 163.83,
+    "end": 164.01,
+    "word": " right",
+    "prob": 0.98
+   },
+   {
+    "start": 164.01,
+    "end": 164.21,
+    "word": " now,",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 164.21,
+  "end": 166.05,
+  "text": "where like, depending on your political views,",
+  "words": [
+   {
+    "start": 164.21,
+    "end": 164.37,
+    "word": " where",
+    "prob": 0.95
+   },
+   {
+    "start": 164.37,
+    "end": 164.57,
+    "word": " like,",
+    "prob": 0.94
+   },
+   {
+    "start": 164.85,
+    "end": 164.89,
+    "word": " depending",
+    "prob": 1.0
+   },
+   {
+    "start": 164.89,
+    "end": 165.31,
+    "word": " on",
+    "prob": 1.0
+   },
+   {
+    "start": 165.31,
+    "end": 165.39,
+    "word": " your",
+    "prob": 1.0
+   },
+   {
+    "start": 165.39,
+    "end": 165.59,
+    "word": " political",
+    "prob": 1.0
+   },
+   {
+    "start": 165.59,
+    "end": 166.05,
+    "word": " views,",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 166.27,
+  "end": 169.21,
+  "text": "people will like either choose to like you or dislike you.",
+  "words": [
+   {
+    "start": 166.27,
+    "end": 166.37,
+    "word": " people",
+    "prob": 1.0
+   },
+   {
+    "start": 166.37,
+    "end": 166.59,
+    "word": " will",
+    "prob": 0.96
+   },
+   {
+    "start": 166.59,
+    "end": 166.85,
+    "word": " like",
+    "prob": 0.84
+   },
+   {
+    "start": 166.85,
+    "end": 167.67,
+    "word": " either",
+    "prob": 0.59
+   },
+   {
+    "start": 167.67,
+    "end": 168.21,
+    "word": " choose",
+    "prob": 0.94
+   },
+   {
+    "start": 168.21,
+    "end": 168.41,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 168.41,
+    "end": 168.57,
+    "word": " like",
+    "prob": 0.99
+   },
+   {
+    "start": 168.57,
+    "end": 168.71,
+    "word": " you",
+    "prob": 0.97
+   },
+   {
+    "start": 168.71,
+    "end": 168.81,
+    "word": " or",
+    "prob": 0.95
+   },
+   {
+    "start": 168.81,
+    "end": 168.93,
+    "word": " dislike",
+    "prob": 0.96
+   },
+   {
+    "start": 168.93,
+    "end": 169.21,
+    "word": " you.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 169.25,
+  "end": 169.85,
+  "text": "Such a weird thing.",
+  "words": [
+   {
+    "start": 169.25,
+    "end": 169.35,
+    "word": " Such",
+    "prob": 0.15
+   },
+   {
+    "start": 169.35,
+    "end": 169.45,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 169.45,
+    "end": 169.59,
+    "word": " weird",
+    "prob": 1.0
+   },
+   {
+    "start": 169.59,
+    "end": 169.85,
+    "word": " thing.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 170.75,
+  "end": 171.77,
+  "text": "Like, I'm not going to lie.",
+  "words": [
+   {
+    "start": 170.75,
+    "end": 171.07,
+    "word": " Like,",
+    "prob": 0.99
+   },
+   {
+    "start": 171.07,
+    "end": 171.39,
+    "word": " I'm",
+    "prob": 1.0
+   },
+   {
+    "start": 171.39,
+    "end": 171.53,
+    "word": " not",
+    "prob": 0.96
+   },
+   {
+    "start": 171.53,
+    "end": 171.61,
+    "word": " going",
+    "prob": 0.53
+   },
+   {
+    "start": 171.61,
+    "end": 171.69,
+    "word": " to",
+    "prob": 0.76
+   },
+   {
+    "start": 171.69,
+    "end": 171.77,
+    "word": " lie.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 171.93,
+  "end": 173.31,
+  "text": "Like, I'll definitely become president one day.",
+  "words": [
+   {
+    "start": 171.93,
+    "end": 171.95,
+    "word": " Like,",
+    "prob": 0.95
+   },
+   {
+    "start": 172.05,
+    "end": 172.17,
+    "word": " I'll",
+    "prob": 0.99
+   },
+   {
+    "start": 172.17,
+    "end": 172.41,
+    "word": " definitely",
+    "prob": 0.99
+   },
+   {
+    "start": 172.41,
+    "end": 172.63,
+    "word": " become",
+    "prob": 1.0
+   },
+   {
+    "start": 172.63,
+    "end": 172.85,
+    "word": " president",
+    "prob": 0.93
+   },
+   {
+    "start": 172.85,
+    "end": 173.13,
+    "word": " one",
+    "prob": 0.97
+   },
+   {
+    "start": 173.13,
+    "end": 173.31,
+    "word": " day.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 173.57,
+  "end": 174.69,
+  "text": "But like, I don't really care about politics.",
+  "words": [
+   {
+    "start": 173.57,
+    "end": 173.75,
+    "word": " But",
+    "prob": 0.85
+   },
+   {
+    "start": 173.75,
+    "end": 173.85,
+    "word": " like,",
+    "prob": 0.74
+   },
+   {
+    "start": 173.89,
+    "end": 173.93,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 173.93,
+    "end": 174.03,
+    "word": " don't",
+    "prob": 1.0
+   },
+   {
+    "start": 174.03,
+    "end": 174.13,
+    "word": " really",
+    "prob": 0.98
+   },
+   {
+    "start": 174.13,
+    "end": 174.29,
+    "word": " care",
+    "prob": 1.0
+   },
+   {
+    "start": 174.29,
+    "end": 174.43,
+    "word": " about",
+    "prob": 0.99
+   },
+   {
+    "start": 174.43,
+    "end": 174.69,
+    "word": " politics.",
+    "prob": 0.94
+   }
+  ]
+ },
+ {
+  "start": 174.69,
+  "end": 175.45,
+  "text": "It's like, be compressing it.",
+  "words": [
+   {
+    "start": 174.69,
+    "end": 174.81,
+    "word": " It's",
+    "prob": 0.51
+   },
+   {
+    "start": 174.81,
+    "end": 174.91,
+    "word": " like,",
+    "prob": 0.22
+   },
+   {
+    "start": 174.95,
+    "end": 175.03,
+    "word": " be",
+    "prob": 0.22
+   },
+   {
+    "start": 175.03,
+    "end": 175.27,
+    "word": " compressing",
+    "prob": 0.92
+   },
+   {
+    "start": 175.27,
+    "end": 175.45,
+    "word": " it.",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "start": 175.71,
+  "end": 176.09,
+  "text": "You know what I'm saying?",
+  "words": [
+   {
+    "start": 175.71,
+    "end": 175.79,
+    "word": " You",
+    "prob": 0.95
+   },
+   {
+    "start": 175.79,
+    "end": 175.85,
+    "word": " know",
+    "prob": 0.99
+   },
+   {
+    "start": 175.85,
+    "end": 175.89,
+    "word": " what",
+    "prob": 0.95
+   },
+   {
+    "start": 175.89,
+    "end": 175.97,
+    "word": " I'm",
+    "prob": 0.99
+   },
+   {
+    "start": 175.97,
+    "end": 176.09,
+    "word": " saying?",
+    "prob": 0.93
+   }
+  ]
+ },
+ {
+  "start": 178.42,
+  "end": 179.88,
+  "text": "That's really like, yeah.",
+  "words": [
+   {
+    "start": 178.42,
+    "end": 178.66,
+    "word": " That's",
+    "prob": 0.95
+   },
+   {
+    "start": 178.66,
+    "end": 178.84,
+    "word": " really",
+    "prob": 0.98
+   },
+   {
+    "start": 178.84,
+    "end": 179.4,
+    "word": " like,",
+    "prob": 0.5
+   },
+   {
+    "start": 179.66,
+    "end": 179.88,
+    "word": " yeah.",
+    "prob": 0.93
+   }
+  ]
+ }
+]
