@@ -1,3 +1,174 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "out": "01-haircut",
+      "title": "Clix Needs Chat's Honest Thoughts on His New Haircut",
+      "caption": "Clix needs chat's honest thoughts on his new haircut 😭 #clix #fortnite #haircut",
+      "hashtags": "#clix #fortnite #haircut #fyp #viral",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-p-intro", "start": 92.2, "end": 118.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.8, "lines": [["w", "\"WE NEED TO TALK ABOUT"], ["y", "SOMETHING VERY SERIOUS\""]]},
+        {"from": 3.8, "to": 7.5, "lines": [["w", "\"WHAT ARE YOUR THOUGHTS"], ["y", "ON MY HAIRCUT?\""]]},
+        {"from": 7.5, "to": 12.0, "lines": [["w", "\"I FOUND A BRAND"], ["y", "NEW BARBER\""]]},
+        {"from": 12.0, "to": 17.5, "lines": [["w", "\"DO I KEEP HIM"], ["y", "OR DROP HIS ASS?\""]]},
+        {"from": 17.5, "to": 25.8, "lines": [["w", "\"I NEED YOUR"], ["y", "HONEST THOUGHTS\""]]}
+      ]
+    },
+    {
+      "out": "02-president",
+      "title": "Clix: \"I'll Definitely Become President One Day\"",
+      "caption": "Clix: \"I'll definitely become president one day\" 😭 #clix #fortnite #politics",
+      "hashtags": "#clix #fortnite #fyp #viral #clips",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-p-earlyctx", "start": 143.8, "end": 174.5}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 6.0, "lines": [["w", "\"I HAVE NO CLUE"], ["y", "ABOUT POLITICS\""]]},
+        {"from": 6.0, "to": 14.0, "lines": [["w", "\"PEOPLE WILL CHOOSE"], ["y", "TO LIKE YOU OR NOT\""]]},
+        {"from": 14.0, "to": 22.0, "lines": [["w", "\"I'M NOT GOING TO LIE..."], ["y", "SUCH A WEIRD THING\""]]},
+        {"from": 22.0, "to": 30.7, "lines": [["w", "\"I'LL DEFINITELY BECOME"], ["y", "PRESIDENT ONE DAY\""]]}
+      ]
+    },
+    {
+      "out": "03-scrim-win",
+      "title": "Clix Flexes His Grands Wins: \"What's Yours?\"",
+      "caption": "\"You can have your little scrim win, I'll have my grands win\" 😭 #clix #fortnite #fncs",
+      "hashtags": "#clix #fortnite #fncs #clips #fyp",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-p-yoo", "start": 0.4, "end": 30.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.5, "lines": [["w", "\"YOU CAN HAVE YOUR"], ["y", "LITTLE SCRIM WIN\""]]},
+        {"from": 5.5, "to": 12.0, "lines": [["w", "\"I'LL HAVE MY"], ["y", "GRANDS WIN\""]]},
+        {"from": 12.0, "to": 19.0, "lines": [["w", "\"2022, 2023, 2024,"], ["y", "2025, 2026 — WHAT'S YOURS?\""]]},
+        {"from": 19.0, "to": 29.6, "lines": [["w", "\"IF YOU HAVE ALL THOSE WINS,"], ["y", "WHY CAN'T YOU KILL ME?\""]]}
+      ]
+    },
+    {
+      "out": "04-1v3",
+      "title": "Clix 1v3s Vino, Ajers and Royal",
+      "caption": "Clix 1v3's Vino, Ajers and Royal 😭 \"Twiz, post that\" #clix #fortnite #1v3",
+      "hashtags": "#clix #fortnite #1v3 #clips #fyp",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-p-1v3ctx", "start": 77.6, "end": 107.7}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 6.0, "lines": [["w", "\"TWIZ, POST THAT SHIT\""], ["y", "\"SAY 1v3 VINO, AJERS AND ROYAL\""]]},
+        {"from": 6.0, "to": 13.0, "lines": [["w", "\"WE ALREADY KNOW"], ["y", "VINO'S SO MAD\""]]},
+        {"from": 13.0, "to": 22.0, "lines": [["w", "\"HE CHUCKED HIMSELF"], ["y", "SIX TIMES\""]]},
+        {"from": 22.0, "to": 30.0, "lines": [["w", "\"I THOUGHT THEY WERE"], ["y", "BOTH ON YOU\""]]}
+      ]
+    },
+    {
+      "out": "05-two-faced",
+      "title": "Clix: \"One Day He Likes Me, Then He Hates Me\"",
+      "caption": "Clix calls out two-faced teammates 😭 #clix #fortnite #drama",
+      "hashtags": "#clix #fortnite #drama #clips #fyp",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-p-susctx", "start": 64.3, "end": 86.4}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.0, "lines": [["w", "\"ONE DAY I SEE A CLIP:"], ["y", "\"I LOVE WHAT CLIX IS DOING\""]]},
+        {"from": 4.0, "to": 11.0, "lines": [["w", "\"NEXT CLIP: HE'S ONE OF"], ["y", "MY WORST TEAMMATES EVER\""]]},
+        {"from": 11.0, "to": 22.1, "lines": [["w", "\"ONE TIME HE LIKES ME,"], ["y", "THEN HE HATES ME\""]]}
+      ]
+    },
+    {
+      "out": "06-drop-warning",
+      "title": "Clix Warns Teammate: \"He's Gonna Drop You\"",
+      "caption": "Clix warns his teammate he's about to get dropped 😭 #clix #fortnite #fncs",
+      "hashtags": "#clix #fortnite #fncs #drama #clips",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-p-susctx", "start": 195.9, "end": 221.3}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.0, "lines": [["w", "\"YOU GOTTA START"], ["y", "GRINDING, BRO\""]]},
+        {"from": 5.0, "to": 12.0, "lines": [["w", "\"HE'S PROBABLY GONNA"], ["y", "DROP YOU\""]]},
+        {"from": 12.0, "to": 19.0, "lines": [["w", "\"YOU'RE NOT TAKING THIS"], ["y", "AS A VACATION\""]]},
+        {"from": 19.0, "to": 25.4, "lines": [["w", "\"I FEEL LIKE YOU'RE"], ["y", "DOING IT FOR HIS MONEY\""]]}
+      ]
+    },
+    {
+      "out": "07-visa-20k",
+      "title": "Clix: \"They Went $20K Out of Pocket For Your Visa\"",
+      "caption": "\"They went 20K out of pocket for your visa\" 😭 #clix #fortnite #visa",
+      "hashtags": "#clix #fortnite #drama #clips #fyp",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-p-susctx", "start": 380.0, "end": 399.2}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.5, "lines": [["w", "\"VISAS USUALLY TAKE"], ["y", "LIKE A YEAR\""]]},
+        {"from": 4.5, "to": 10.5, "lines": [["w", "\"THERE'S A PREMIUM ONE"], ["y", "YOU PAY FOR\""]]},
+        {"from": 10.5, "to": 19.2, "lines": [["w", "\"THEY WENT 20K OUT OF POCKET"], ["y", "TO GET YOU IN A MONTH\""]]}
+      ]
+    },
+    {
+      "out": "08-respect",
+      "title": "Clix Tells \"Ego Child\" to Show Some Respect",
+      "caption": "Clix tells the \"ego child\" to show some respect 😭 #clix #fortnite #drama",
+      "hashtags": "#clix #fortnite #drama #clips #fyp",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-p-vs", "start": 0.0, "end": 29.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.0, "lines": [["w", "\"I DID EVERYTHING,"], ["y", "YOU DIDN'T DO ANYTHING\""]]},
+        {"from": 5.0, "to": 11.0, "lines": [["w", "\"THE EGO CHILD\""], ["y", "THAT'S WHAT I'M SAYING\""]]},
+        {"from": 11.0, "to": 18.0, "lines": [["w", "\"I FEEL LIKE IT NEEDS"], ["y", "TO BE MORE RESPECT\""]]},
+        {"from": 18.0, "to": 29.0, "lines": [["w", "\"I CAN'T RESPECT YOU"], ["y", "IF YOU'RE LIKE THAT\""]]}
+      ]
+    },
+    {
+      "out": "09-morning-question",
+      "title": "Clix Asks Chat If Women Get Morning Wood",
+      "caption": "Clix asks chat the question nobody wanted 😭 #clix #fortnite #funny",
+      "hashtags": "#clix #fortnite #funny #fyp #clips",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-p-early", "start": 0.0, "end": 29.2}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.0, "lines": [["w", "CLIX ASKS CHAT:"], ["y", "DO YOU GET MORNING WOOD?"]]},
+        {"from": 5.0, "to": 13.0, "lines": [["w", "\"WAIT, DO LADIES"], ["y", "GET MORNING WOOD?\""]]},
+        {"from": 13.0, "to": 21.0, "lines": [["w", "\"IS IT JUST WHEN"], ["y", "YOU NEED TO PEE?\""]]},
+        {"from": 21.0, "to": 29.2, "lines": [["w", "\"I DON'T KNOW WHAT"], ["y", "THE F*** I'M SAYING\""]]}
+      ]
+    }
+  ]
 }
