@@ -1,0 +1,4 @@
+src/
+tmp/
+__pycache__/
+.venv/

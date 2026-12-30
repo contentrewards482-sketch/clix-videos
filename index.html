@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clix clips — Prime grind (30 Dec)</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; padding:24px 16px 48px; background:#0c0c10; color:#f2f2f5;
+         font: 15px/1.45 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  p.sub { margin:0 0 24px; color:#9a9aa8; font-size:13px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:22px; }
+  .card { background:#15151c; border:1px solid #262632; border-radius:16px; overflow:hidden; display:flex; flex-direction:column; }
+  video { width:100%; aspect-ratio:9/16; background:#000; display:block; }
+  .meta { padding:12px 14px 16px; display:flex; flex-direction:column; gap:8px; }
+  .hook { font-weight:800; letter-spacing:.02em; font-size:15px; }
+  .cap { color:#d6d6de; font-size:13px; }
+  .tags { color:#7f7f93; font-size:12px; }
+  .row { display:flex; gap:8px; margin-top:4px; }
+  .row + .row { margin-top:0; }
+  button, a.btn { flex:1; border:0; border-radius:10px; padding:11px 10px; font:600 13px/1 inherit;
+                 background:#2a2a38; color:#f2f2f5; text-align:center; text-decoration:none; cursor:pointer; }
+  a.btn.primary, button.primary { background:#f2f2f5; color:#111; }
+  .empty { color:#8a8a99; }
+  .vwrap { position:relative; }
+  .vtitle { position:absolute; left:8px; right:8px; top:8px; padding:7px 9px; border-radius:10px;
+            background:rgba(0,0,0,.55); font-weight:800; font-size:13px; line-height:1.25; color:#fff;
+            text-shadow:0 1px 6px rgba(0,0,0,.9); pointer-events:none; }
+  .vtag { position:absolute; left:8px; bottom:8px; padding:4px 7px; border-radius:8px; font:700 10px/1 -apple-system;
+          background:rgba(0,0,0,.6); color:#ffd93b; }
+</style>
+</head>
+<body>
+<h1>Clix clips</h1>
+<p class="sub">Prime grind stream (30 Dec) · vertical 1080×1920 · big text beats, flashes, bass + whoosh SFX<br>
+Tap the save button → then <b>Save Videos</b> (or <b>Save to Photos</b>).<br>
+Or tap a single clip's <b>Save to Photos</b>. No share sheet? Tap <b>Open MP4</b>, then long-press the video.</p>
+<p style="margin:0 0 20px"><button id="saveAll" class="primary" style="width:100%;padding:14px;font-size:15px">Save all to Photos</button></p>
+<div id="grid" class="grid"><p class="empty">Loading manifest…</p></div>
+<script>
+const toFile = async (file) => {
+  const r = await fetch(file);
+  if (!r.ok) throw new Error('Video unavailable');
+  return new File([await r.blob()], file.split('/').pop(), { type: 'video/mp4' });
+};
+const openDirect = (file) => {
+  const a = document.createElement('a');
+  a.href = file; a.target = '_blank'; a.rel = 'noopener';
+  document.body.appendChild(a); a.click(); a.remove();
+};
+</script>
+<script>
+(async () => {
+  const grid = document.getElementById('grid');
+  try {
+    const res = await fetch('preview/manifest.json', { cache: 'no-store' });
+    const items = await res.json();
+    if (!items.length) { grid.innerHTML = '<p class="empty">No clips rendered yet.</p>'; return; }
+    grid.innerHTML = '';
+    const saveAll = document.getElementById('saveAll');
+    const drafts = new Set([]);
+    const picks = items.filter(c => !drafts.has(c.out));
+    picks.forEach(c => items.splice(items.indexOf(c), 1));
+    items.unshift(...picks);
+    const ready = new Map();
+    const label = `Save ${picks.length} clips to Photos (skips drafts)`;
+    saveAll.disabled = true;
+    saveAll.textContent = 'Preparing videos…';
+    saveAll.onclick = async () => {
+      try {
+        const files = picks.map(c => ready.get(c.file)).filter(Boolean);
+        if (files.length === picks.length && navigator.canShare?.({ files })) {
+          await navigator.share({ files });
+        } else {
+          saveAll.textContent = 'Use Save to Photos on individual clips';
+        }
+      } catch (e) {
+        if (e.name !== 'AbortError') saveAll.textContent = 'Use Save to Photos on individual clips';
+      }
+    };
+    for (const c of items) {
+      const el = document.createElement('div');
+      el.className = 'card';
+      const wrap = document.createElement('div');
+      wrap.className = 'vwrap';
+      const v = document.createElement('video');
+      v.src = c.file; v.controls = true; v.playsInline = true; v.preload = 'metadata';
+      v.poster = c.thumb;
+      wrap.appendChild(v);
+      const titleOverlay = document.createElement('div');
+      titleOverlay.className = 'vtitle';
+      titleOverlay.textContent = c.title;
+      wrap.appendChild(titleOverlay);
+      const fxTag = document.createElement('div');
+      fxTag.className = 'vtag';
+      fxTag.textContent = 'HOOK 0:00 · big text beats · bass + whoosh SFX';
+      wrap.appendChild(fxTag);
+      el.appendChild(wrap);
+
+      // warm the file so the share sheet opens instantly on tap
+      const name = c.file.split('/').pop();
+      const blobReady = toFile(c.file).then(file => {
+        ready.set(c.file, file);
+        if (picks.every(p => ready.has(p.file))) {
+          saveAll.textContent = label;
+          saveAll.disabled = false;
+        }
+        return file;
+      }).catch(() => null);
+
+      const meta = document.createElement('div');
+      meta.className = 'meta';
+      meta.innerHTML = `<div class="hook"></div><div class="cap"></div><div class="tags"></div>`;
+      meta.querySelector('.hook').textContent = (drafts.has(c.out) ? 'DRAFT · check captions — ' : '') + c.title;
+      meta.querySelector('.cap').textContent = c.caption.split('#')[0].trim();
+      meta.querySelector('.tags').textContent = c.hashtags;
+
+      const row = document.createElement('div');
+      row.className = 'row';
+      const share = document.createElement('button');
+      share.className = 'primary';
+      share.textContent = 'Save to Photos';
+      share.onclick = async () => {
+        const file = await blobReady;
+        if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+          try {
+            await navigator.share({ files: [file], title: c.title });
+            return;
+          } catch (e) {
+            if (e && e.name === 'AbortError') return;
+          }
+        }
+        // fallback: open the mp4 itself so iOS can offer Save Video
+        openDirect(c.file);
+      };
+      const dl = document.createElement('a');
+      dl.className = 'btn';
+      dl.href = c.file; dl.download = name; dl.target = '_blank'; dl.rel = 'noopener';
+      dl.textContent = 'Open MP4';
+      row.append(share, dl);
+
+      const row2 = document.createElement('div');
+      row2.className = 'row';
+      const copy = document.createElement('button');
+      copy.textContent = 'Copy caption';
+      copy.onclick = () => {
+        const text = [c.caption, c.hashtags].filter(Boolean).join(' ');
+        navigator.clipboard?.writeText(text);
+        copy.textContent = 'Copied';
+        setTimeout(() => (copy.textContent = 'Copy caption'), 1400);
+      };
+      row2.append(copy);
+
+      meta.append(row, row2);
+      el.appendChild(meta);
+      grid.appendChild(el);
+    }
+  } catch (err) {
+    grid.innerHTML = '<p class="empty">No clips rendered yet. Run the build once.</p>';
+  }
+})();
+</script>
+</body>
+</html>
