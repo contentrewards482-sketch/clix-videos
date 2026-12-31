@@ -176,7 +176,7 @@ YCbCr Matrix: TV.709
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Big,{big},108,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,9,2,5,0,0,0,1
 Style: Flash,{cap},20,&H00FFFFFF,&H00FFFFFF,&H000000FF,&H000000FF,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
-Style: Story,{cap},52,&H00FFFFFF,&H00FFFFFF,&H64000000,&H00000000,-1,0,0,0,100,100,0,0,3,10,0,2,60,60,60,1
+Style: Story,{cap},64,&H00C82878,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,3,20,0,8,40,40,40,1
 Style: Cap,{cap},60,&H0000E5FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,9,3,2,60,60,400,1
 
 [Events]
@@ -229,10 +229,10 @@ def build_ass(clip, total, words_by_seg):
             )
 
     if clip.get("story"):
-        st = wrap_text(esc(str(clip.get("story")).upper()), 26)[:2]
+        st = wrap_text(esc(str(clip.get("story"))), 21)[:2]
         lines.append(
             f"Dialogue: 3,{ts(0)},{ts(total)},Story,,0,0,0,,"
-            r"{\an2\pos(540,1505)}" + r"\N".join(st)
+            r"{\an8\pos(540,70)}" + r"\N".join(st)
         )
 
     if clip.get("captions", False):
@@ -268,7 +268,7 @@ def srt_for(words_by_seg):
     return "\n".join(out)
 
 
-def video_graph(layout, cx, w, h):
+def video_graph(layout, cx, w, h, cam_y=64):
     if layout == "crop":
         cw = int(h * 9 / 16 / 2) * 2
         x = int((w - cw) * cx)
@@ -289,7 +289,7 @@ def video_graph(layout, cx, w, h):
             "[cam]crop=476:282:4:252,scale=560:-2:flags=lanczos,"
             "drawbox=x=0:y=0:w=iw:h=ih:t=6:color=0xFFFFFF@0.92[camout];"
             "[bgb][fgs]overlay=(W-w)/2:(H-h)/2[base];"
-            "[base][camout]overlay=28:64,setsar=1,fps=30,format=yuv420p[v]"
+            f"[base][camout]overlay=28:{int(cam_y)},setsar=1,fps=30,format=yuv420p[v]"
         )
     if layout == "fill45":
         return (
@@ -394,7 +394,8 @@ def render_clip(clip):
         cursor += dur
 
         sw, sh = probe_size(src)
-        graph = video_graph(clip.get("layout", "crop"), float(clip.get("cx", 0.5)), sw, sh)
+        cam_y = 250 if clip.get("story") else 64
+        graph = video_graph(clip.get("layout", "crop"), float(clip.get("cx", 0.5)), sw, sh, cam_y)
         af = ("volume=0.16,aresample=48000" if seg.get("duck")
               else "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000")
         part = TMP / f"{name}-{i}.mp4"
