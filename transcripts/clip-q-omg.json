@@ -1,0 +1,124 @@
+[
+ {
+  "start": 0.98,
+  "end": 29.78,
+  "text": "Game winner! Game winner, let's go! Ugh! Ugh! Ugh! Ugh! Ugh! Ugh! Ugh! Ugh!",
+  "words": [
+   {
+    "start": 0.98,
+    "end": 1.52,
+    "word": " Game",
+    "prob": 0.53
+   },
+   {
+    "start": 1.52,
+    "end": 1.96,
+    "word": " winner!",
+    "prob": 0.92
+   },
+   {
+    "start": 8.47,
+    "end": 9.35,
+    "word": " Game",
+    "prob": 0.73
+   },
+   {
+    "start": 9.35,
+    "end": 9.81,
+    "word": " winner,",
+    "prob": 0.9
+   },
+   {
+    "start": 10.15,
+    "end": 10.33,
+    "word": " let's",
+    "prob": 0.89
+   },
+   {
+    "start": 10.33,
+    "end": 10.53,
+    "word": " go!",
+    "prob": 0.99
+   },
+   {
+    "start": 11.25,
+    "end": 11.25,
+    "word": " Ugh!",
+    "prob": 0.28
+   },
+   {
+    "start": 25.37,
+    "end": 25.61,
+    "word": " Ugh!",
+    "prob": 0.65
+   },
+   {
+    "start": 26.67,
+    "end": 26.67,
+    "word": " Ugh!",
+    "prob": 0.82
+   },
+   {
+    "start": 26.81,
+    "end": 26.81,
+    "word": " Ugh!",
+    "prob": 0.76
+   },
+   {
+    "start": 29.32,
+    "end": 29.32,
+    "word": " Ugh!",
+    "prob": 0.76
+   },
+   {
+    "start": 29.32,
+    "end": 29.32,
+    "word": " Ugh!",
+    "prob": 0.76
+   },
+   {
+    "start": 29.32,
+    "end": 29.32,
+    "word": " Ugh!",
+    "prob": 0.77
+   },
+   {
+    "start": 29.54,
+    "end": 29.78,
+    "word": " Ugh!",
+    "prob": 0.82
+   }
+  ]
+ },
+ {
+  "start": 29.78,
+  "end": 29.98,
+  "text": "Ugh! Ugh! Ugh! Ugh!",
+  "words": [
+   {
+    "start": 29.78,
+    "end": 29.86,
+    "word": " Ugh!",
+    "prob": 0.05
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " Ugh!",
+    "prob": 0.5
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " Ugh!",
+    "prob": 0.82
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " Ugh!",
+    "prob": 0.88
+   }
+  ]
+ }
+]

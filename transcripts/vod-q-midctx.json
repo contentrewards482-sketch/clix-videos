@@ -1,0 +1,3690 @@
+[
+ {
+  "start": 2.36,
+  "end": 10.7,
+  "text": "you're not even close to parable as you just compared with shark, you'd rather be poi, or shark, would you rather beat poi, or shark?",
+  "words": [
+   {
+    "start": 2.36,
+    "end": 2.72,
+    "word": " you're",
+    "prob": 0.11
+   },
+   {
+    "start": 2.72,
+    "end": 3.08,
+    "word": " not",
+    "prob": 0.11
+   },
+   {
+    "start": 3.08,
+    "end": 3.08,
+    "word": " even",
+    "prob": 0.77
+   },
+   {
+    "start": 3.08,
+    "end": 3.88,
+    "word": " close",
+    "prob": 0.88
+   },
+   {
+    "start": 3.88,
+    "end": 4.14,
+    "word": " to",
+    "prob": 0.5
+   },
+   {
+    "start": 4.14,
+    "end": 4.76,
+    "word": " parable",
+    "prob": 0.67
+   },
+   {
+    "start": 4.76,
+    "end": 4.98,
+    "word": " as",
+    "prob": 0.26
+   },
+   {
+    "start": 4.98,
+    "end": 5.84,
+    "word": " you",
+    "prob": 0.22
+   },
+   {
+    "start": 5.84,
+    "end": 6.16,
+    "word": " just",
+    "prob": 0.71
+   },
+   {
+    "start": 6.16,
+    "end": 6.44,
+    "word": " compared",
+    "prob": 0.75
+   },
+   {
+    "start": 6.44,
+    "end": 7.22,
+    "word": " with",
+    "prob": 0.02
+   },
+   {
+    "start": 7.22,
+    "end": 7.42,
+    "word": " shark,",
+    "prob": 0.0
+   },
+   {
+    "start": 7.42,
+    "end": 7.42,
+    "word": " you'd",
+    "prob": 0.17
+   },
+   {
+    "start": 7.42,
+    "end": 7.56,
+    "word": " rather",
+    "prob": 0.97
+   },
+   {
+    "start": 7.56,
+    "end": 7.72,
+    "word": " be",
+    "prob": 0.83
+   },
+   {
+    "start": 7.72,
+    "end": 7.94,
+    "word": " poi,",
+    "prob": 0.28
+   },
+   {
+    "start": 8.02,
+    "end": 8.04,
+    "word": " or",
+    "prob": 0.7
+   },
+   {
+    "start": 8.04,
+    "end": 8.22,
+    "word": " shark,",
+    "prob": 0.76
+   },
+   {
+    "start": 8.9,
+    "end": 9.0,
+    "word": " would",
+    "prob": 0.03
+   },
+   {
+    "start": 9.0,
+    "end": 9.4,
+    "word": " you",
+    "prob": 0.75
+   },
+   {
+    "start": 9.4,
+    "end": 9.68,
+    "word": " rather",
+    "prob": 0.96
+   },
+   {
+    "start": 9.68,
+    "end": 10.08,
+    "word": " beat",
+    "prob": 0.45
+   },
+   {
+    "start": 10.08,
+    "end": 10.22,
+    "word": " poi,",
+    "prob": 0.53
+   },
+   {
+    "start": 10.44,
+    "end": 10.52,
+    "word": " or",
+    "prob": 0.92
+   },
+   {
+    "start": 10.52,
+    "end": 10.7,
+    "word": " shark?",
+    "prob": 0.94
+   }
+  ]
+ },
+ {
+  "start": 11.18,
+  "end": 11.94,
+  "text": "Would you rather be poi or shark?",
+  "words": [
+   {
+    "start": 11.18,
+    "end": 11.3,
+    "word": " Would",
+    "prob": 0.02
+   },
+   {
+    "start": 11.3,
+    "end": 11.4,
+    "word": " you",
+    "prob": 0.81
+   },
+   {
+    "start": 11.4,
+    "end": 11.48,
+    "word": " rather",
+    "prob": 0.99
+   },
+   {
+    "start": 11.48,
+    "end": 11.76,
+    "word": " be",
+    "prob": 0.42
+   },
+   {
+    "start": 11.76,
+    "end": 11.94,
+    "word": " poi",
+    "prob": 0.57
+   },
+   {
+    "start": 11.94,
+    "end": 11.94,
+    "word": " or",
+    "prob": 0.22
+   },
+   {
+    "start": 11.94,
+    "end": 11.94,
+    "word": " shark?",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "start": 11.94,
+  "end": 12.82,
+  "text": "Would you rather beat poi or shark?",
+  "words": [
+   {
+    "start": 11.94,
+    "end": 11.94,
+    "word": " Would",
+    "prob": 0.01
+   },
+   {
+    "start": 11.94,
+    "end": 11.94,
+    "word": " you",
+    "prob": 0.88
+   },
+   {
+    "start": 11.94,
+    "end": 11.94,
+    "word": " rather",
+    "prob": 0.99
+   },
+   {
+    "start": 11.94,
+    "end": 11.94,
+    "word": " beat",
+    "prob": 0.28
+   },
+   {
+    "start": 11.94,
+    "end": 12.24,
+    "word": " poi",
+    "prob": 0.8
+   },
+   {
+    "start": 12.24,
+    "end": 12.6,
+    "word": " or",
+    "prob": 0.49
+   },
+   {
+    "start": 12.6,
+    "end": 12.82,
+    "word": " shark?",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 13.46,
+  "end": 14.14,
+  "text": "Uh, being a shark.",
+  "words": [
+   {
+    "start": 13.46,
+    "end": 13.72,
+    "word": " Uh,",
+    "prob": 0.06
+   },
+   {
+    "start": 13.8,
+    "end": 13.9,
+    "word": " being",
+    "prob": 0.26
+   },
+   {
+    "start": 13.9,
+    "end": 14.0,
+    "word": " a",
+    "prob": 0.14
+   },
+   {
+    "start": 14.0,
+    "end": 14.14,
+    "word": " shark.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 15.46,
+  "end": 17.06,
+  "text": "Like shark's not that much better than poi.",
+  "words": [
+   {
+    "start": 15.46,
+    "end": 15.82,
+    "word": " Like",
+    "prob": 0.67
+   },
+   {
+    "start": 15.82,
+    "end": 16.18,
+    "word": " shark's",
+    "prob": 0.5
+   },
+   {
+    "start": 16.18,
+    "end": 16.34,
+    "word": " not",
+    "prob": 0.99
+   },
+   {
+    "start": 16.34,
+    "end": 16.42,
+    "word": " that",
+    "prob": 0.99
+   },
+   {
+    "start": 16.42,
+    "end": 16.6,
+    "word": " much",
+    "prob": 1.0
+   },
+   {
+    "start": 16.6,
+    "end": 16.78,
+    "word": " better",
+    "prob": 1.0
+   },
+   {
+    "start": 16.78,
+    "end": 16.94,
+    "word": " than",
+    "prob": 0.96
+   },
+   {
+    "start": 16.94,
+    "end": 17.06,
+    "word": " poi.",
+    "prob": 0.66
+   }
+  ]
+ },
+ {
+  "start": 17.14,
+  "end": 18.94,
+  "text": "Thank you, thank you.",
+  "words": [
+   {
+    "start": 17.14,
+    "end": 17.26,
+    "word": " Thank",
+    "prob": 0.91
+   },
+   {
+    "start": 17.26,
+    "end": 17.46,
+    "word": " you,",
+    "prob": 0.99
+   },
+   {
+    "start": 17.88,
+    "end": 18.32,
+    "word": " thank",
+    "prob": 0.94
+   },
+   {
+    "start": 18.32,
+    "end": 18.94,
+    "word": " you.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 19.96,
+  "end": 21.78,
+  "text": "Poi, I was like the second best player in the world right now.",
+  "words": [
+   {
+    "start": 19.96,
+    "end": 20.32,
+    "word": " Poi,",
+    "prob": 0.37
+   },
+   {
+    "start": 20.4,
+    "end": 20.44,
+    "word": " I",
+    "prob": 0.58
+   },
+   {
+    "start": 20.44,
+    "end": 20.44,
+    "word": " was",
+    "prob": 0.78
+   },
+   {
+    "start": 20.44,
+    "end": 20.52,
+    "word": " like",
+    "prob": 0.86
+   },
+   {
+    "start": 20.52,
+    "end": 20.62,
+    "word": " the",
+    "prob": 0.84
+   },
+   {
+    "start": 20.62,
+    "end": 20.82,
+    "word": " second",
+    "prob": 0.9
+   },
+   {
+    "start": 20.82,
+    "end": 21.0,
+    "word": " best",
+    "prob": 0.96
+   },
+   {
+    "start": 21.0,
+    "end": 21.12,
+    "word": " player",
+    "prob": 0.99
+   },
+   {
+    "start": 21.12,
+    "end": 21.22,
+    "word": " in",
+    "prob": 0.97
+   },
+   {
+    "start": 21.22,
+    "end": 21.28,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 21.28,
+    "end": 21.42,
+    "word": " world",
+    "prob": 0.99
+   },
+   {
+    "start": 21.42,
+    "end": 21.52,
+    "word": " right",
+    "prob": 0.37
+   },
+   {
+    "start": 21.52,
+    "end": 21.78,
+    "word": " now.",
+    "prob": 0.96
+   }
+  ]
+ },
+ {
+  "start": 23.2,
+  "end": 23.64,
+  "text": "Who's first?",
+  "words": [
+   {
+    "start": 23.2,
+    "end": 23.56,
+    "word": " Who's",
+    "prob": 0.9
+   },
+   {
+    "start": 23.56,
+    "end": 23.64,
+    "word": " first?",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "start": 24.38,
+  "end": 24.82,
+  "text": "I'll say you.",
+  "words": [
+   {
+    "start": 24.38,
+    "end": 24.48,
+    "word": " I'll",
+    "prob": 0.89
+   },
+   {
+    "start": 24.48,
+    "end": 24.62,
+    "word": " say",
+    "prob": 0.49
+   },
+   {
+    "start": 24.62,
+    "end": 24.82,
+    "word": " you.",
+    "prob": 0.55
+   }
+  ]
+ },
+ {
+  "start": 25.6,
+  "end": 25.96,
+  "text": "Dark.",
+  "words": [
+   {
+    "start": 25.6,
+    "end": 25.96,
+    "word": " Dark.",
+    "prob": 0.63
+   }
+  ]
+ },
+ {
+  "start": 28.01,
+  "end": 29.05,
+  "text": "Oh my god, thank god, bro.",
+  "words": [
+   {
+    "start": 28.01,
+    "end": 28.11,
+    "word": " Oh",
+    "prob": 0.97
+   },
+   {
+    "start": 28.11,
+    "end": 28.23,
+    "word": " my",
+    "prob": 0.84
+   },
+   {
+    "start": 28.23,
+    "end": 28.41,
+    "word": " god,",
+    "prob": 0.56
+   },
+   {
+    "start": 28.53,
+    "end": 28.63,
+    "word": " thank",
+    "prob": 0.97
+   },
+   {
+    "start": 28.63,
+    "end": 28.87,
+    "word": " god,",
+    "prob": 0.2
+   },
+   {
+    "start": 29.05,
+    "end": 29.05,
+    "word": " bro.",
+    "prob": 0.67
+   }
+  ]
+ },
+ {
+  "start": 29.29,
+  "end": 30.39,
+  "text": "I'm not really starting to lose you for a bit.",
+  "words": [
+   {
+    "start": 29.29,
+    "end": 29.37,
+    "word": " I'm",
+    "prob": 0.59
+   },
+   {
+    "start": 29.37,
+    "end": 29.43,
+    "word": " not",
+    "prob": 0.9
+   },
+   {
+    "start": 29.43,
+    "end": 29.53,
+    "word": " really",
+    "prob": 0.51
+   },
+   {
+    "start": 29.53,
+    "end": 29.69,
+    "word": " starting",
+    "prob": 0.96
+   },
+   {
+    "start": 29.69,
+    "end": 29.83,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 29.83,
+    "end": 29.97,
+    "word": " lose",
+    "prob": 0.99
+   },
+   {
+    "start": 29.97,
+    "end": 30.03,
+    "word": " you",
+    "prob": 0.96
+   },
+   {
+    "start": 30.03,
+    "end": 30.19,
+    "word": " for",
+    "prob": 0.99
+   },
+   {
+    "start": 30.19,
+    "end": 30.23,
+    "word": " a",
+    "prob": 1.0
+   },
+   {
+    "start": 30.23,
+    "end": 30.39,
+    "word": " bit.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 31.07,
+  "end": 32.71,
+  "text": "I'm top five for sure.",
+  "words": [
+   {
+    "start": 31.07,
+    "end": 31.43,
+    "word": " I'm",
+    "prob": 0.81
+   },
+   {
+    "start": 31.43,
+    "end": 31.77,
+    "word": " top",
+    "prob": 0.7
+   },
+   {
+    "start": 31.77,
+    "end": 32.09,
+    "word": " five",
+    "prob": 0.6
+   },
+   {
+    "start": 32.09,
+    "end": 32.27,
+    "word": " for",
+    "prob": 0.34
+   },
+   {
+    "start": 32.27,
+    "end": 32.71,
+    "word": " sure.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 33.69,
+  "end": 38.05,
+  "text": "These are my playstyle rise, I'm not the quickest, I'm not the fastest, I'm not the swiftiest.",
+  "words": [
+   {
+    "start": 33.69,
+    "end": 34.05,
+    "word": " These",
+    "prob": 0.17
+   },
+   {
+    "start": 34.05,
+    "end": 34.15,
+    "word": " are",
+    "prob": 0.68
+   },
+   {
+    "start": 34.15,
+    "end": 34.31,
+    "word": " my",
+    "prob": 0.95
+   },
+   {
+    "start": 34.31,
+    "end": 34.69,
+    "word": " playstyle",
+    "prob": 0.44
+   },
+   {
+    "start": 34.69,
+    "end": 34.95,
+    "word": " rise,",
+    "prob": 0.88
+   },
+   {
+    "start": 35.05,
+    "end": 35.15,
+    "word": " I'm",
+    "prob": 0.87
+   },
+   {
+    "start": 35.15,
+    "end": 35.25,
+    "word": " not",
+    "prob": 0.88
+   },
+   {
+    "start": 35.25,
+    "end": 35.33,
+    "word": " the",
+    "prob": 0.97
+   },
+   {
+    "start": 35.33,
+    "end": 35.65,
+    "word": " quickest,",
+    "prob": 1.0
+   },
+   {
+    "start": 36.13,
+    "end": 36.55,
+    "word": " I'm",
+    "prob": 0.63
+   },
+   {
+    "start": 36.55,
+    "end": 36.67,
+    "word": " not",
+    "prob": 0.98
+   },
+   {
+    "start": 36.67,
+    "end": 36.77,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 36.77,
+    "end": 37.13,
+    "word": " fastest,",
+    "prob": 0.99
+   },
+   {
+    "start": 37.39,
+    "end": 37.93,
+    "word": " I'm",
+    "prob": 0.83
+   },
+   {
+    "start": 37.93,
+    "end": 37.99,
+    "word": " not",
+    "prob": 0.95
+   },
+   {
+    "start": 37.99,
+    "end": 38.05,
+    "word": " the",
+    "prob": 0.95
+   },
+   {
+    "start": 38.05,
+    "end": 38.05,
+    "word": " swiftiest.",
+    "prob": 0.4
+   }
+  ]
+ },
+ {
+  "start": 38.05,
+  "end": 38.55,
+  "text": "Are you still in my mind?",
+  "words": [
+   {
+    "start": 38.05,
+    "end": 38.05,
+    "word": " Are",
+    "prob": 0.03
+   },
+   {
+    "start": 38.05,
+    "end": 38.05,
+    "word": " you",
+    "prob": 0.98
+   },
+   {
+    "start": 38.05,
+    "end": 38.17,
+    "word": " still",
+    "prob": 0.44
+   },
+   {
+    "start": 38.17,
+    "end": 38.27,
+    "word": " in",
+    "prob": 0.81
+   },
+   {
+    "start": 38.27,
+    "end": 38.33,
+    "word": " my",
+    "prob": 0.97
+   },
+   {
+    "start": 38.33,
+    "end": 38.55,
+    "word": " mind?",
+    "prob": 0.39
+   }
+  ]
+ },
+ {
+  "start": 39.11,
+  "end": 40.01,
+  "text": "I'm still in my mind.",
+  "words": [
+   {
+    "start": 39.11,
+    "end": 39.47,
+    "word": " I'm",
+    "prob": 0.48
+   },
+   {
+    "start": 39.47,
+    "end": 39.57,
+    "word": " still",
+    "prob": 0.75
+   },
+   {
+    "start": 39.57,
+    "end": 39.69,
+    "word": " in",
+    "prob": 0.97
+   },
+   {
+    "start": 39.69,
+    "end": 39.79,
+    "word": " my",
+    "prob": 1.0
+   },
+   {
+    "start": 39.79,
+    "end": 40.01,
+    "word": " mind.",
+    "prob": 0.96
+   }
+  ]
+ },
+ {
+  "start": 40.33,
+  "end": 40.51,
+  "text": "I'm still in my mind.",
+  "words": [
+   {
+    "start": 40.33,
+    "end": 40.51,
+    "word": " I'm",
+    "prob": 0.34
+   },
+   {
+    "start": 40.51,
+    "end": 40.51,
+    "word": " still",
+    "prob": 0.69
+   },
+   {
+    "start": 40.51,
+    "end": 40.51,
+    "word": " in",
+    "prob": 0.97
+   },
+   {
+    "start": 40.51,
+    "end": 40.51,
+    "word": " my",
+    "prob": 0.99
+   },
+   {
+    "start": 40.51,
+    "end": 40.51,
+    "word": " mind.",
+    "prob": 0.88
+   }
+  ]
+ },
+ {
+  "start": 40.51,
+  "end": 41.35,
+  "text": "They're still in my playstyle.",
+  "words": [
+   {
+    "start": 40.51,
+    "end": 40.69,
+    "word": " They're",
+    "prob": 0.37
+   },
+   {
+    "start": 40.69,
+    "end": 40.69,
+    "word": " still",
+    "prob": 0.67
+   },
+   {
+    "start": 40.69,
+    "end": 40.69,
+    "word": " in",
+    "prob": 0.96
+   },
+   {
+    "start": 40.69,
+    "end": 40.77,
+    "word": " my",
+    "prob": 0.99
+   },
+   {
+    "start": 40.77,
+    "end": 41.35,
+    "word": " playstyle.",
+    "prob": 0.58
+   }
+  ]
+ },
+ {
+  "start": 41.89,
+  "end": 43.29,
+  "text": "That's actually my high school grad quote.",
+  "words": [
+   {
+    "start": 41.89,
+    "end": 41.95,
+    "word": " That's",
+    "prob": 0.57
+   },
+   {
+    "start": 41.95,
+    "end": 42.35,
+    "word": " actually",
+    "prob": 0.92
+   },
+   {
+    "start": 42.35,
+    "end": 42.51,
+    "word": " my",
+    "prob": 0.98
+   },
+   {
+    "start": 42.51,
+    "end": 42.63,
+    "word": " high",
+    "prob": 0.99
+   },
+   {
+    "start": 42.63,
+    "end": 42.81,
+    "word": " school",
+    "prob": 0.96
+   },
+   {
+    "start": 42.81,
+    "end": 43.01,
+    "word": " grad",
+    "prob": 0.6
+   },
+   {
+    "start": 43.01,
+    "end": 43.29,
+    "word": " quote.",
+    "prob": 0.33
+   }
+  ]
+ },
+ {
+  "start": 44.79,
+  "end": 45.61,
+  "text": "We actually are gone.",
+  "words": [
+   {
+    "start": 44.79,
+    "end": 45.15,
+    "word": " We",
+    "prob": 0.41
+   },
+   {
+    "start": 45.15,
+    "end": 45.29,
+    "word": " actually",
+    "prob": 0.86
+   },
+   {
+    "start": 45.29,
+    "end": 45.49,
+    "word": " are",
+    "prob": 0.35
+   },
+   {
+    "start": 45.49,
+    "end": 45.61,
+    "word": " gone.",
+    "prob": 0.17
+   }
+  ]
+ },
+ {
+  "start": 46.13,
+  "end": 48.23,
+  "text": "No, that's great.",
+  "words": [
+   {
+    "start": 46.13,
+    "end": 46.49,
+    "word": " No,",
+    "prob": 0.17
+   },
+   {
+    "start": 46.67,
+    "end": 46.91,
+    "word": " that's",
+    "prob": 0.99
+   },
+   {
+    "start": 46.91,
+    "end": 48.23,
+    "word": " great.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 48.61,
+  "end": 49.23,
+  "text": "Thanks for letting me know.",
+  "words": [
+   {
+    "start": 48.61,
+    "end": 48.71,
+    "word": " Thanks",
+    "prob": 0.94
+   },
+   {
+    "start": 48.71,
+    "end": 48.85,
+    "word": " for",
+    "prob": 1.0
+   },
+   {
+    "start": 48.85,
+    "end": 48.95,
+    "word": " letting",
+    "prob": 0.99
+   },
+   {
+    "start": 48.95,
+    "end": 49.07,
+    "word": " me",
+    "prob": 1.0
+   },
+   {
+    "start": 49.07,
+    "end": 49.23,
+    "word": " know.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 49.87,
+  "end": 51.41,
+  "text": "I just said it literally 20 minutes ago.",
+  "words": [
+   {
+    "start": 49.87,
+    "end": 50.09,
+    "word": " I",
+    "prob": 0.86
+   },
+   {
+    "start": 50.09,
+    "end": 50.21,
+    "word": " just",
+    "prob": 0.53
+   },
+   {
+    "start": 50.21,
+    "end": 50.37,
+    "word": " said",
+    "prob": 0.94
+   },
+   {
+    "start": 50.37,
+    "end": 50.47,
+    "word": " it",
+    "prob": 0.91
+   },
+   {
+    "start": 50.47,
+    "end": 50.75,
+    "word": " literally",
+    "prob": 0.94
+   },
+   {
+    "start": 50.75,
+    "end": 50.95,
+    "word": " 20",
+    "prob": 0.57
+   },
+   {
+    "start": 50.95,
+    "end": 51.21,
+    "word": " minutes",
+    "prob": 0.97
+   },
+   {
+    "start": 51.21,
+    "end": 51.41,
+    "word": " ago.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 53.46,
+  "end": 54.06,
+  "text": "I don't have calc.",
+  "words": [
+   {
+    "start": 53.46,
+    "end": 53.82,
+    "word": " I",
+    "prob": 0.85
+   },
+   {
+    "start": 53.82,
+    "end": 53.9,
+    "word": " don't",
+    "prob": 0.93
+   },
+   {
+    "start": 53.9,
+    "end": 54.0,
+    "word": " have",
+    "prob": 0.38
+   },
+   {
+    "start": 54.0,
+    "end": 54.06,
+    "word": " calc.",
+    "prob": 0.14
+   }
+  ]
+ },
+ {
+  "start": 55.34,
+  "end": 56.92,
+  "text": "Oh god, calc, bro, just have fun.",
+  "words": [
+   {
+    "start": 55.34,
+    "end": 55.7,
+    "word": " Oh",
+    "prob": 0.41
+   },
+   {
+    "start": 55.7,
+    "end": 56.06,
+    "word": " god,",
+    "prob": 0.32
+   },
+   {
+    "start": 56.18,
+    "end": 56.4,
+    "word": " calc,",
+    "prob": 0.6
+   },
+   {
+    "start": 56.46,
+    "end": 56.54,
+    "word": " bro,",
+    "prob": 0.47
+   },
+   {
+    "start": 56.6,
+    "end": 56.66,
+    "word": " just",
+    "prob": 0.22
+   },
+   {
+    "start": 56.66,
+    "end": 56.74,
+    "word": " have",
+    "prob": 0.83
+   },
+   {
+    "start": 56.74,
+    "end": 56.92,
+    "word": " fun.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 57.46,
+  "end": 59.56,
+  "text": "Brother, take advantage of Arkansas play, so they know he's vulnerable.",
+  "words": [
+   {
+    "start": 57.46,
+    "end": 57.56,
+    "word": " Brother,",
+    "prob": 0.26
+   },
+   {
+    "start": 57.6,
+    "end": 57.82,
+    "word": " take",
+    "prob": 0.29
+   },
+   {
+    "start": 57.82,
+    "end": 57.94,
+    "word": " advantage",
+    "prob": 0.87
+   },
+   {
+    "start": 57.94,
+    "end": 58.28,
+    "word": " of",
+    "prob": 0.99
+   },
+   {
+    "start": 58.28,
+    "end": 58.4,
+    "word": " Arkansas",
+    "prob": 0.97
+   },
+   {
+    "start": 58.4,
+    "end": 58.92,
+    "word": " play,",
+    "prob": 0.64
+   },
+   {
+    "start": 59.08,
+    "end": 59.1,
+    "word": " so",
+    "prob": 0.82
+   },
+   {
+    "start": 59.1,
+    "end": 59.18,
+    "word": " they",
+    "prob": 0.9
+   },
+   {
+    "start": 59.18,
+    "end": 59.28,
+    "word": " know",
+    "prob": 0.96
+   },
+   {
+    "start": 59.28,
+    "end": 59.44,
+    "word": " he's",
+    "prob": 0.96
+   },
+   {
+    "start": 59.44,
+    "end": 59.56,
+    "word": " vulnerable.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 60.18,
+  "end": 61.04,
+  "text": "Oh, yeah.",
+  "words": [
+   {
+    "start": 60.18,
+    "end": 60.5,
+    "word": " Oh,",
+    "prob": 0.09
+   },
+   {
+    "start": 60.82,
+    "end": 61.04,
+    "word": " yeah.",
+    "prob": 0.94
+   }
+  ]
+ },
+ {
+  "start": 71.94,
+  "end": 73.22,
+  "text": "I'm open for the clothes for us, Bob.",
+  "words": [
+   {
+    "start": 71.94,
+    "end": 72.26,
+    "word": " I'm",
+    "prob": 0.76
+   },
+   {
+    "start": 72.26,
+    "end": 72.3,
+    "word": " open",
+    "prob": 0.13
+   },
+   {
+    "start": 72.3,
+    "end": 72.48,
+    "word": " for",
+    "prob": 0.88
+   },
+   {
+    "start": 72.48,
+    "end": 72.52,
+    "word": " the",
+    "prob": 0.85
+   },
+   {
+    "start": 72.52,
+    "end": 72.72,
+    "word": " clothes",
+    "prob": 0.36
+   },
+   {
+    "start": 72.72,
+    "end": 72.92,
+    "word": " for",
+    "prob": 0.61
+   },
+   {
+    "start": 72.92,
+    "end": 73.08,
+    "word": " us,",
+    "prob": 0.12
+   },
+   {
+    "start": 73.1,
+    "end": 73.22,
+    "word": " Bob.",
+    "prob": 0.88
+   }
+  ]
+ },
+ {
+  "start": 74.26,
+  "end": 75.22,
+  "text": "I'm going to go underneath.",
+  "words": [
+   {
+    "start": 74.26,
+    "end": 74.58,
+    "word": " I'm",
+    "prob": 0.72
+   },
+   {
+    "start": 74.58,
+    "end": 74.66,
+    "word": " going",
+    "prob": 0.23
+   },
+   {
+    "start": 74.66,
+    "end": 74.76,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 74.76,
+    "end": 74.88,
+    "word": " go",
+    "prob": 0.96
+   },
+   {
+    "start": 74.88,
+    "end": 75.22,
+    "word": " underneath.",
+    "prob": 0.9
+   }
+  ]
+ },
+ {
+  "start": 75.38,
+  "end": 75.78,
+  "text": "Go, bros.",
+  "words": [
+   {
+    "start": 75.38,
+    "end": 75.42,
+    "word": " Go,",
+    "prob": 0.22
+   },
+   {
+    "start": 75.52,
+    "end": 75.78,
+    "word": " bros.",
+    "prob": 0.6
+   }
+  ]
+ },
+ {
+  "start": 77.34,
+  "end": 78.02,
+  "text": "Hey, it's gone.",
+  "words": [
+   {
+    "start": 77.34,
+    "end": 77.66,
+    "word": " Hey,",
+    "prob": 0.07
+   },
+   {
+    "start": 77.72,
+    "end": 77.84,
+    "word": " it's",
+    "prob": 0.62
+   },
+   {
+    "start": 77.84,
+    "end": 78.02,
+    "word": " gone.",
+    "prob": 0.64
+   }
+  ]
+ },
+ {
+  "start": 79.22,
+  "end": 79.84,
+  "text": "How do you go down?",
+  "words": [
+   {
+    "start": 79.22,
+    "end": 79.54,
+    "word": " How",
+    "prob": 0.45
+   },
+   {
+    "start": 79.54,
+    "end": 79.6,
+    "word": " do",
+    "prob": 0.35
+   },
+   {
+    "start": 79.6,
+    "end": 79.68,
+    "word": " you",
+    "prob": 0.95
+   },
+   {
+    "start": 79.68,
+    "end": 79.74,
+    "word": " go",
+    "prob": 0.63
+   },
+   {
+    "start": 79.74,
+    "end": 79.84,
+    "word": " down?",
+    "prob": 0.86
+   }
+  ]
+ },
+ {
+  "start": 80.14,
+  "end": 80.5,
+  "text": "I did.",
+  "words": [
+   {
+    "start": 80.14,
+    "end": 80.34,
+    "word": " I",
+    "prob": 0.85
+   },
+   {
+    "start": 80.34,
+    "end": 80.5,
+    "word": " did.",
+    "prob": 0.81
+   }
+  ]
+ },
+ {
+  "start": 81.5,
+  "end": 82.54,
+  "text": "I got it still a while ago.",
+  "words": [
+   {
+    "start": 81.5,
+    "end": 81.56,
+    "word": " I",
+    "prob": 0.92
+   },
+   {
+    "start": 81.56,
+    "end": 81.7,
+    "word": " got",
+    "prob": 0.92
+   },
+   {
+    "start": 81.7,
+    "end": 81.84,
+    "word": " it",
+    "prob": 0.71
+   },
+   {
+    "start": 81.84,
+    "end": 82.06,
+    "word": " still",
+    "prob": 0.44
+   },
+   {
+    "start": 82.06,
+    "end": 82.18,
+    "word": " a",
+    "prob": 0.4
+   },
+   {
+    "start": 82.18,
+    "end": 82.4,
+    "word": " while",
+    "prob": 0.5
+   },
+   {
+    "start": 82.4,
+    "end": 82.54,
+    "word": " ago.",
+    "prob": 0.58
+   }
+  ]
+ },
+ {
+  "start": 82.68,
+  "end": 82.9,
+  "text": "I got it.",
+  "words": [
+   {
+    "start": 82.68,
+    "end": 82.68,
+    "word": " I",
+    "prob": 0.23
+   },
+   {
+    "start": 82.68,
+    "end": 82.76,
+    "word": " got",
+    "prob": 0.54
+   },
+   {
+    "start": 82.76,
+    "end": 82.9,
+    "word": " it.",
+    "prob": 0.74
+   }
+  ]
+ },
+ {
+  "start": 83.7,
+  "end": 84.16,
+  "text": "I got it.",
+  "words": [
+   {
+    "start": 83.7,
+    "end": 84.02,
+    "word": " I",
+    "prob": 0.11
+   },
+   {
+    "start": 84.02,
+    "end": 84.06,
+    "word": " got",
+    "prob": 0.72
+   },
+   {
+    "start": 84.06,
+    "end": 84.16,
+    "word": " it.",
+    "prob": 0.45
+   }
+  ]
+ },
+ {
+  "start": 84.42,
+  "end": 84.54,
+  "text": "Come on.",
+  "words": [
+   {
+    "start": 84.42,
+    "end": 84.42,
+    "word": " Come",
+    "prob": 0.26
+   },
+   {
+    "start": 84.42,
+    "end": 84.54,
+    "word": " on.",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 84.7,
+  "end": 86.64,
+  "text": "I got another fly, I think.",
+  "words": [
+   {
+    "start": 84.7,
+    "end": 84.8,
+    "word": " I",
+    "prob": 0.31
+   },
+   {
+    "start": 84.8,
+    "end": 85.9,
+    "word": " got",
+    "prob": 0.87
+   },
+   {
+    "start": 85.9,
+    "end": 86.24,
+    "word": " another",
+    "prob": 0.24
+   },
+   {
+    "start": 86.24,
+    "end": 86.42,
+    "word": " fly,",
+    "prob": 0.7
+   },
+   {
+    "start": 86.54,
+    "end": 86.54,
+    "word": " I",
+    "prob": 0.58
+   },
+   {
+    "start": 86.54,
+    "end": 86.64,
+    "word": " think.",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 86.96,
+  "end": 87.54,
+  "text": "I'm going to go, bros.",
+  "words": [
+   {
+    "start": 86.96,
+    "end": 87.08,
+    "word": " I'm",
+    "prob": 0.81
+   },
+   {
+    "start": 87.08,
+    "end": 87.16,
+    "word": " going",
+    "prob": 0.41
+   },
+   {
+    "start": 87.16,
+    "end": 87.22,
+    "word": " to",
+    "prob": 0.94
+   },
+   {
+    "start": 87.22,
+    "end": 87.26,
+    "word": " go,",
+    "prob": 0.99
+   },
+   {
+    "start": 87.36,
+    "end": 87.54,
+    "word": " bros.",
+    "prob": 0.89
+   }
+  ]
+ },
+ {
+  "start": 88.16,
+  "end": 89.68,
+  "text": "I died, but we're here to shock him.",
+  "words": [
+   {
+    "start": 88.16,
+    "end": 88.36,
+    "word": " I",
+    "prob": 0.94
+   },
+   {
+    "start": 88.36,
+    "end": 88.52,
+    "word": " died,",
+    "prob": 0.74
+   },
+   {
+    "start": 88.52,
+    "end": 88.78,
+    "word": " but",
+    "prob": 0.98
+   },
+   {
+    "start": 88.78,
+    "end": 89.14,
+    "word": " we're",
+    "prob": 0.24
+   },
+   {
+    "start": 89.14,
+    "end": 89.24,
+    "word": " here",
+    "prob": 0.79
+   },
+   {
+    "start": 89.24,
+    "end": 89.36,
+    "word": " to",
+    "prob": 0.84
+   },
+   {
+    "start": 89.36,
+    "end": 89.52,
+    "word": " shock",
+    "prob": 0.86
+   },
+   {
+    "start": 89.52,
+    "end": 89.68,
+    "word": " him.",
+    "prob": 0.47
+   }
+  ]
+ },
+ {
+  "start": 90.36,
+  "end": 90.86,
+  "text": "How many bros, please?",
+  "words": [
+   {
+    "start": 90.36,
+    "end": 90.4,
+    "word": " How",
+    "prob": 0.89
+   },
+   {
+    "start": 90.4,
+    "end": 90.52,
+    "word": " many",
+    "prob": 0.99
+   },
+   {
+    "start": 90.52,
+    "end": 90.76,
+    "word": " bros,",
+    "prob": 0.81
+   },
+   {
+    "start": 90.78,
+    "end": 90.86,
+    "word": " please?",
+    "prob": 0.34
+   }
+  ]
+ },
+ {
+  "start": 91.2,
+  "end": 91.36,
+  "text": "Oh, thunder.",
+  "words": [
+   {
+    "start": 91.2,
+    "end": 91.2,
+    "word": " Oh,",
+    "prob": 0.14
+   },
+   {
+    "start": 91.34,
+    "end": 91.36,
+    "word": " thunder.",
+    "prob": 0.33
+   }
+  ]
+ },
+ {
+  "start": 92.16,
+  "end": 92.86,
+  "text": "How many bros, please?",
+  "words": [
+   {
+    "start": 92.16,
+    "end": 92.46,
+    "word": " How",
+    "prob": 0.58
+   },
+   {
+    "start": 92.46,
+    "end": 92.62,
+    "word": " many",
+    "prob": 0.3
+   },
+   {
+    "start": 92.62,
+    "end": 92.86,
+    "word": " bros,",
+    "prob": 0.84
+   },
+   {
+    "start": 92.86,
+    "end": 92.86,
+    "word": " please?",
+    "prob": 0.4
+   }
+  ]
+ },
+ {
+  "start": 92.86,
+  "end": 92.96,
+  "text": "How many bros?",
+  "words": [
+   {
+    "start": 92.86,
+    "end": 92.86,
+    "word": " How",
+    "prob": 0.25
+   },
+   {
+    "start": 92.86,
+    "end": 92.86,
+    "word": " many",
+    "prob": 0.67
+   },
+   {
+    "start": 92.86,
+    "end": 92.96,
+    "word": " bros?",
+    "prob": 0.94
+   }
+  ]
+ },
+ {
+  "start": 92.98,
+  "end": 93.02,
+  "text": "How many bros, please?",
+  "words": [
+   {
+    "start": 92.98,
+    "end": 92.98,
+    "word": " How",
+    "prob": 0.38
+   },
+   {
+    "start": 92.98,
+    "end": 92.98,
+    "word": " many",
+    "prob": 0.89
+   },
+   {
+    "start": 92.98,
+    "end": 92.98,
+    "word": " bros,",
+    "prob": 0.78
+   },
+   {
+    "start": 93.02,
+    "end": 93.02,
+    "word": " please?",
+    "prob": 0.4
+   }
+  ]
+ },
+ {
+  "start": 93.78,
+  "end": 96.4,
+  "text": "How many bros?",
+  "words": [
+   {
+    "start": 93.78,
+    "end": 94.1,
+    "word": " How",
+    "prob": 0.47
+   },
+   {
+    "start": 94.1,
+    "end": 94.32,
+    "word": " many",
+    "prob": 0.93
+   },
+   {
+    "start": 94.32,
+    "end": 96.4,
+    "word": " bros?",
+    "prob": 0.89
+   }
+  ]
+ },
+ {
+  "start": 97.72,
+  "end": 98.38,
+  "text": "How many bros, please?",
+  "words": [
+   {
+    "start": 97.72,
+    "end": 97.72,
+    "word": " How",
+    "prob": 0.25
+   },
+   {
+    "start": 97.72,
+    "end": 97.78,
+    "word": " many",
+    "prob": 0.95
+   },
+   {
+    "start": 97.78,
+    "end": 98.38,
+    "word": " bros,",
+    "prob": 0.92
+   },
+   {
+    "start": 98.38,
+    "end": 98.38,
+    "word": " please?",
+    "prob": 0.72
+   }
+  ]
+ },
+ {
+  "start": 98.38,
+  "end": 98.56,
+  "text": "Come here.",
+  "words": [
+   {
+    "start": 98.38,
+    "end": 98.48,
+    "word": " Come",
+    "prob": 0.09
+   },
+   {
+    "start": 98.48,
+    "end": 98.56,
+    "word": " here.",
+    "prob": 0.58
+   }
+  ]
+ },
+ {
+  "start": 98.66,
+  "end": 99.28,
+  "text": "I'm going to follow.",
+  "words": [
+   {
+    "start": 98.66,
+    "end": 98.7,
+    "word": " I'm",
+    "prob": 0.37
+   },
+   {
+    "start": 98.7,
+    "end": 98.8,
+    "word": " going",
+    "prob": 0.19
+   },
+   {
+    "start": 98.8,
+    "end": 98.86,
+    "word": " to",
+    "prob": 0.72
+   },
+   {
+    "start": 98.86,
+    "end": 99.28,
+    "word": " follow.",
+    "prob": 0.37
+   }
+  ]
+ },
+ {
+  "start": 100.34,
+  "end": 100.78,
+  "text": "Hey, come on.",
+  "words": [
+   {
+    "start": 100.34,
+    "end": 100.58,
+    "word": " Hey,",
+    "prob": 0.07
+   },
+   {
+    "start": 100.64,
+    "end": 100.68,
+    "word": " come",
+    "prob": 0.89
+   },
+   {
+    "start": 100.68,
+    "end": 100.78,
+    "word": " on.",
+    "prob": 0.76
+   }
+  ]
+ },
+ {
+  "start": 101.04,
+  "end": 102.02,
+  "text": "When can we come back, bro?",
+  "words": [
+   {
+    "start": 101.04,
+    "end": 101.14,
+    "word": " When",
+    "prob": 0.23
+   },
+   {
+    "start": 101.14,
+    "end": 101.24,
+    "word": " can",
+    "prob": 0.35
+   },
+   {
+    "start": 101.24,
+    "end": 101.36,
+    "word": " we",
+    "prob": 0.82
+   },
+   {
+    "start": 101.36,
+    "end": 101.5,
+    "word": " come",
+    "prob": 0.53
+   },
+   {
+    "start": 101.5,
+    "end": 101.7,
+    "word": " back,",
+    "prob": 0.72
+   },
+   {
+    "start": 101.74,
+    "end": 102.02,
+    "word": " bro?",
+    "prob": 0.92
+   }
+  ]
+ },
+ {
+  "start": 102.34,
+  "end": 102.74,
+  "text": "I've got it.",
+  "words": [
+   {
+    "start": 102.34,
+    "end": 102.46,
+    "word": " I've",
+    "prob": 0.24
+   },
+   {
+    "start": 102.46,
+    "end": 102.64,
+    "word": " got",
+    "prob": 0.94
+   },
+   {
+    "start": 102.64,
+    "end": 102.74,
+    "word": " it.",
+    "prob": 0.05
+   }
+  ]
+ },
+ {
+  "start": 103.18,
+  "end": 103.76,
+  "text": "I've got something up.",
+  "words": [
+   {
+    "start": 103.18,
+    "end": 103.42,
+    "word": " I've",
+    "prob": 0.34
+   },
+   {
+    "start": 103.42,
+    "end": 103.48,
+    "word": " got",
+    "prob": 0.99
+   },
+   {
+    "start": 103.48,
+    "end": 103.6,
+    "word": " something",
+    "prob": 0.1
+   },
+   {
+    "start": 103.6,
+    "end": 103.76,
+    "word": " up.",
+    "prob": 0.7
+   }
+  ]
+ },
+ {
+  "start": 106.21,
+  "end": 106.55,
+  "text": "I'm Bob.",
+  "words": [
+   {
+    "start": 106.21,
+    "end": 106.45,
+    "word": " I'm",
+    "prob": 0.59
+   },
+   {
+    "start": 106.45,
+    "end": 106.55,
+    "word": " Bob.",
+    "prob": 0.2
+   }
+  ]
+ },
+ {
+  "start": 106.75,
+  "end": 107.23,
+  "text": "Oh, you're on drugs.",
+  "words": [
+   {
+    "start": 106.75,
+    "end": 106.93,
+    "word": " Oh,",
+    "prob": 0.38
+   },
+   {
+    "start": 106.95,
+    "end": 107.03,
+    "word": " you're",
+    "prob": 0.91
+   },
+   {
+    "start": 107.03,
+    "end": 107.11,
+    "word": " on",
+    "prob": 0.5
+   },
+   {
+    "start": 107.11,
+    "end": 107.23,
+    "word": " drugs.",
+    "prob": 0.91
+   }
+  ]
+ },
+ {
+  "start": 107.79,
+  "end": 108.09,
+  "text": "Where's he?",
+  "words": [
+   {
+    "start": 107.79,
+    "end": 108.03,
+    "word": " Where's",
+    "prob": 0.63
+   },
+   {
+    "start": 108.03,
+    "end": 108.09,
+    "word": " he?",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 108.47,
+  "end": 108.65,
+  "text": "What do you mean?",
+  "words": [
+   {
+    "start": 108.47,
+    "end": 108.49,
+    "word": " What",
+    "prob": 0.67
+   },
+   {
+    "start": 108.49,
+    "end": 108.49,
+    "word": " do",
+    "prob": 0.37
+   },
+   {
+    "start": 108.49,
+    "end": 108.61,
+    "word": " you",
+    "prob": 0.53
+   },
+   {
+    "start": 108.61,
+    "end": 108.65,
+    "word": " mean?",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 110.21,
+  "end": 110.77,
+  "text": "He's gone to the vent.",
+  "words": [
+   {
+    "start": 110.21,
+    "end": 110.45,
+    "word": " He's",
+    "prob": 0.57
+   },
+   {
+    "start": 110.45,
+    "end": 110.51,
+    "word": " gone",
+    "prob": 0.25
+   },
+   {
+    "start": 110.51,
+    "end": 110.63,
+    "word": " to",
+    "prob": 0.77
+   },
+   {
+    "start": 110.63,
+    "end": 110.69,
+    "word": " the",
+    "prob": 0.96
+   },
+   {
+    "start": 110.69,
+    "end": 110.77,
+    "word": " vent.",
+    "prob": 0.59
+   }
+  ]
+ },
+ {
+  "start": 110.83,
+  "end": 111.23,
+  "text": "He's gone to the vent.",
+  "words": [
+   {
+    "start": 110.83,
+    "end": 110.91,
+    "word": " He's",
+    "prob": 0.85
+   },
+   {
+    "start": 110.91,
+    "end": 110.99,
+    "word": " gone",
+    "prob": 0.95
+   },
+   {
+    "start": 110.99,
+    "end": 111.07,
+    "word": " to",
+    "prob": 0.97
+   },
+   {
+    "start": 111.07,
+    "end": 111.15,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 111.15,
+    "end": 111.23,
+    "word": " vent.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 111.29,
+  "end": 111.67,
+  "text": "He's gone to the vent.",
+  "words": [
+   {
+    "start": 111.29,
+    "end": 111.29,
+    "word": " He's",
+    "prob": 0.7
+   },
+   {
+    "start": 111.29,
+    "end": 111.39,
+    "word": " gone",
+    "prob": 0.95
+   },
+   {
+    "start": 111.39,
+    "end": 111.51,
+    "word": " to",
+    "prob": 0.98
+   },
+   {
+    "start": 111.51,
+    "end": 111.57,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 111.57,
+    "end": 111.67,
+    "word": " vent.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 112.11,
+  "end": 112.77,
+  "text": "Go to the vent.",
+  "words": [
+   {
+    "start": 112.11,
+    "end": 112.35,
+    "word": " Go",
+    "prob": 0.17
+   },
+   {
+    "start": 112.35,
+    "end": 112.59,
+    "word": " to",
+    "prob": 0.98
+   },
+   {
+    "start": 112.59,
+    "end": 112.65,
+    "word": " the",
+    "prob": 0.97
+   },
+   {
+    "start": 112.65,
+    "end": 112.77,
+    "word": " vent.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 114.09,
+  "end": 114.69,
+  "text": "I swear he died.",
+  "words": [
+   {
+    "start": 114.09,
+    "end": 114.33,
+    "word": " I",
+    "prob": 0.48
+   },
+   {
+    "start": 114.33,
+    "end": 114.49,
+    "word": " swear",
+    "prob": 0.43
+   },
+   {
+    "start": 114.49,
+    "end": 114.69,
+    "word": " he",
+    "prob": 0.65
+   },
+   {
+    "start": 114.69,
+    "end": 114.69,
+    "word": " died.",
+    "prob": 0.2
+   }
+  ]
+ },
+ {
+  "start": 114.83,
+  "end": 116.69,
+  "text": "Oh, he clicks to the rice.",
+  "words": [
+   {
+    "start": 114.83,
+    "end": 114.91,
+    "word": " Oh,",
+    "prob": 0.03
+   },
+   {
+    "start": 116.01,
+    "end": 116.13,
+    "word": " he",
+    "prob": 0.55
+   },
+   {
+    "start": 116.13,
+    "end": 116.29,
+    "word": " clicks",
+    "prob": 0.51
+   },
+   {
+    "start": 116.29,
+    "end": 116.45,
+    "word": " to",
+    "prob": 0.42
+   },
+   {
+    "start": 116.45,
+    "end": 116.51,
+    "word": " the",
+    "prob": 0.83
+   },
+   {
+    "start": 116.51,
+    "end": 116.69,
+    "word": " rice.",
+    "prob": 0.23
+   }
+  ]
+ },
+ {
+  "start": 118.65,
+  "end": 118.89,
+  "text": "Don't?",
+  "words": [
+   {
+    "start": 118.65,
+    "end": 118.89,
+    "word": " Don't?",
+    "prob": 0.53
+   }
+  ]
+ },
+ {
+  "start": 119.07,
+  "end": 119.19,
+  "text": "Yeah.",
+  "words": [
+   {
+    "start": 119.07,
+    "end": 119.19,
+    "word": " Yeah.",
+    "prob": 0.59
+   }
+  ]
+ },
+ {
+  "start": 119.37,
+  "end": 119.85,
+  "text": "I can't let it stay.",
+  "words": [
+   {
+    "start": 119.37,
+    "end": 119.39,
+    "word": " I",
+    "prob": 0.51
+   },
+   {
+    "start": 119.39,
+    "end": 119.63,
+    "word": " can't",
+    "prob": 0.87
+   },
+   {
+    "start": 119.63,
+    "end": 119.63,
+    "word": " let",
+    "prob": 0.4
+   },
+   {
+    "start": 119.63,
+    "end": 119.69,
+    "word": " it",
+    "prob": 0.39
+   },
+   {
+    "start": 119.69,
+    "end": 119.85,
+    "word": " stay.",
+    "prob": 0.64
+   }
+  ]
+ },
+ {
+  "start": 121.13,
+  "end": 121.81,
+  "text": "You got the last one?",
+  "words": [
+   {
+    "start": 121.13,
+    "end": 121.37,
+    "word": " You",
+    "prob": 0.09
+   },
+   {
+    "start": 121.37,
+    "end": 121.49,
+    "word": " got",
+    "prob": 0.72
+   },
+   {
+    "start": 121.49,
+    "end": 121.57,
+    "word": " the",
+    "prob": 0.92
+   },
+   {
+    "start": 121.57,
+    "end": 121.67,
+    "word": " last",
+    "prob": 1.0
+   },
+   {
+    "start": 121.67,
+    "end": 121.81,
+    "word": " one?",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 122.13,
+  "end": 122.63,
+  "text": "No, don't miss.",
+  "words": [
+   {
+    "start": 122.13,
+    "end": 122.31,
+    "word": " No,",
+    "prob": 0.3
+   },
+   {
+    "start": 122.41,
+    "end": 122.49,
+    "word": " don't",
+    "prob": 0.64
+   },
+   {
+    "start": 122.49,
+    "end": 122.63,
+    "word": " miss.",
+    "prob": 0.18
+   }
+  ]
+ },
+ {
+  "start": 122.81,
+  "end": 122.91,
+  "text": "Yeah.",
+  "words": [
+   {
+    "start": 122.81,
+    "end": 122.91,
+    "word": " Yeah.",
+    "prob": 0.15
+   }
+  ]
+ },
+ {
+  "start": 124.43,
+  "end": 124.83,
+  "text": "What is he?",
+  "words": [
+   {
+    "start": 124.43,
+    "end": 124.67,
+    "word": " What",
+    "prob": 0.44
+   },
+   {
+    "start": 124.67,
+    "end": 124.73,
+    "word": " is",
+    "prob": 0.77
+   },
+   {
+    "start": 124.73,
+    "end": 124.83,
+    "word": " he?",
+    "prob": 0.86
+   }
+  ]
+ },
+ {
+  "start": 125.03,
+  "end": 125.93,
+  "text": "He's trying to take advantage of me.",
+  "words": [
+   {
+    "start": 125.03,
+    "end": 125.21,
+    "word": " He's",
+    "prob": 0.76
+   },
+   {
+    "start": 125.21,
+    "end": 125.25,
+    "word": " trying",
+    "prob": 0.97
+   },
+   {
+    "start": 125.25,
+    "end": 125.35,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 125.35,
+    "end": 125.47,
+    "word": " take",
+    "prob": 0.95
+   },
+   {
+    "start": 125.47,
+    "end": 125.63,
+    "word": " advantage",
+    "prob": 1.0
+   },
+   {
+    "start": 125.63,
+    "end": 125.83,
+    "word": " of",
+    "prob": 0.95
+   },
+   {
+    "start": 125.83,
+    "end": 125.93,
+    "word": " me.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 126.55,
+  "end": 127.11,
+  "text": "I don't want to let him.",
+  "words": [
+   {
+    "start": 126.55,
+    "end": 126.71,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 126.71,
+    "end": 126.77,
+    "word": " don't",
+    "prob": 0.99
+   },
+   {
+    "start": 126.77,
+    "end": 126.87,
+    "word": " want",
+    "prob": 0.93
+   },
+   {
+    "start": 126.87,
+    "end": 126.93,
+    "word": " to",
+    "prob": 0.91
+   },
+   {
+    "start": 126.93,
+    "end": 127.01,
+    "word": " let",
+    "prob": 0.99
+   },
+   {
+    "start": 127.01,
+    "end": 127.11,
+    "word": " him.",
+    "prob": 0.95
+   }
+  ]
+ },
+ {
+  "start": 127.29,
+  "end": 127.97,
+  "text": "I want him to do that.",
+  "words": [
+   {
+    "start": 127.29,
+    "end": 127.47,
+    "word": " I",
+    "prob": 0.51
+   },
+   {
+    "start": 127.47,
+    "end": 127.55,
+    "word": " want",
+    "prob": 0.44
+   },
+   {
+    "start": 127.55,
+    "end": 127.63,
+    "word": " him",
+    "prob": 0.84
+   },
+   {
+    "start": 127.63,
+    "end": 127.73,
+    "word": " to",
+    "prob": 0.98
+   },
+   {
+    "start": 127.73,
+    "end": 127.81,
+    "word": " do",
+    "prob": 0.76
+   },
+   {
+    "start": 127.81,
+    "end": 127.97,
+    "word": " that.",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "start": 128.17,
+  "end": 128.65,
+  "text": "He's going to have to TP.",
+  "words": [
+   {
+    "start": 128.17,
+    "end": 128.31,
+    "word": " He's",
+    "prob": 0.58
+   },
+   {
+    "start": 128.31,
+    "end": 128.37,
+    "word": " going",
+    "prob": 0.57
+   },
+   {
+    "start": 128.37,
+    "end": 128.39,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 128.39,
+    "end": 128.43,
+    "word": " have",
+    "prob": 0.97
+   },
+   {
+    "start": 128.43,
+    "end": 128.53,
+    "word": " to",
+    "prob": 0.52
+   },
+   {
+    "start": 128.53,
+    "end": 128.65,
+    "word": " TP.",
+    "prob": 0.42
+   }
+  ]
+ },
+ {
+  "start": 128.65,
+  "end": 130.45,
+  "text": "Get to boot.",
+  "words": [
+   {
+    "start": 128.65,
+    "end": 128.73,
+    "word": " Get",
+    "prob": 0.0
+   },
+   {
+    "start": 128.73,
+    "end": 129.09,
+    "word": " to",
+    "prob": 0.04
+   },
+   {
+    "start": 129.09,
+    "end": 130.45,
+    "word": " boot.",
+    "prob": 0.05
+   }
+  ]
+ },
+ {
+  "start": 130.55,
+  "end": 131.31,
+  "text": "Ah, out of dark.",
+  "words": [
+   {
+    "start": 130.55,
+    "end": 130.71,
+    "word": " Ah,",
+    "prob": 0.28
+   },
+   {
+    "start": 130.83,
+    "end": 131.01,
+    "word": " out",
+    "prob": 0.45
+   },
+   {
+    "start": 131.01,
+    "end": 131.07,
+    "word": " of",
+    "prob": 0.61
+   },
+   {
+    "start": 131.07,
+    "end": 131.31,
+    "word": " dark.",
+    "prob": 0.77
+   }
+  ]
+ },
+ {
+  "start": 132.29,
+  "end": 133.23,
+  "text": "Bro, we're actually insane.",
+  "words": [
+   {
+    "start": 132.29,
+    "end": 132.65,
+    "word": " Bro,",
+    "prob": 0.06
+   },
+   {
+    "start": 132.73,
+    "end": 132.97,
+    "word": " we're",
+    "prob": 0.79
+   },
+   {
+    "start": 132.97,
+    "end": 133.11,
+    "word": " actually",
+    "prob": 0.97
+   },
+   {
+    "start": 133.11,
+    "end": 133.23,
+    "word": " insane.",
+    "prob": 0.86
+   }
+  ]
+ },
+ {
+  "start": 133.81,
+  "end": 136.21,
+  "text": "Bro, this guy killed me.",
+  "words": [
+   {
+    "start": 133.81,
+    "end": 133.81,
+    "word": " Bro,",
+    "prob": 0.79
+   },
+   {
+    "start": 135.69,
+    "end": 135.79,
+    "word": " this",
+    "prob": 0.84
+   },
+   {
+    "start": 135.79,
+    "end": 135.87,
+    "word": " guy",
+    "prob": 0.98
+   },
+   {
+    "start": 135.87,
+    "end": 136.09,
+    "word": " killed",
+    "prob": 0.59
+   },
+   {
+    "start": 136.09,
+    "end": 136.21,
+    "word": " me.",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 136.77,
+  "end": 138.11,
+  "text": "He did, like, dad to fall in the sun.",
+  "words": [
+   {
+    "start": 136.77,
+    "end": 136.77,
+    "word": " He",
+    "prob": 0.27
+   },
+   {
+    "start": 136.77,
+    "end": 136.91,
+    "word": " did,",
+    "prob": 0.86
+   },
+   {
+    "start": 136.95,
+    "end": 137.05,
+    "word": " like,",
+    "prob": 0.86
+   },
+   {
+    "start": 137.21,
+    "end": 137.43,
+    "word": " dad",
+    "prob": 0.71
+   },
+   {
+    "start": 137.43,
+    "end": 137.61,
+    "word": " to",
+    "prob": 0.8
+   },
+   {
+    "start": 137.61,
+    "end": 137.79,
+    "word": " fall",
+    "prob": 0.98
+   },
+   {
+    "start": 137.79,
+    "end": 137.97,
+    "word": " in",
+    "prob": 0.54
+   },
+   {
+    "start": 137.97,
+    "end": 138.09,
+    "word": " the",
+    "prob": 0.86
+   },
+   {
+    "start": 138.09,
+    "end": 138.11,
+    "word": " sun.",
+    "prob": 0.07
+   }
+  ]
+ },
+ {
+  "start": 138.17,
+  "end": 138.47,
+  "text": "Who is this?",
+  "words": [
+   {
+    "start": 138.17,
+    "end": 138.17,
+    "word": " Who",
+    "prob": 0.43
+   },
+   {
+    "start": 138.17,
+    "end": 138.27,
+    "word": " is",
+    "prob": 0.92
+   },
+   {
+    "start": 138.27,
+    "end": 138.47,
+    "word": " this?",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 139.63,
+  "end": 139.99,
+  "text": "Void.",
+  "words": [
+   {
+    "start": 139.63,
+    "end": 139.99,
+    "word": " Void.",
+    "prob": 0.37
+   }
+  ]
+ },
+ {
+  "start": 141.31,
+  "end": 141.59,
+  "text": "Sure.",
+  "words": [
+   {
+    "start": 141.31,
+    "end": 141.59,
+    "word": " Sure.",
+    "prob": 0.19
+   }
+  ]
+ },
+ {
+  "start": 142.55,
+  "end": 144.15,
+  "text": "How do you guys get set on by it?",
+  "words": [
+   {
+    "start": 142.55,
+    "end": 142.61,
+    "word": " How",
+    "prob": 0.48
+   },
+   {
+    "start": 142.61,
+    "end": 142.69,
+    "word": " do",
+    "prob": 0.93
+   },
+   {
+    "start": 142.69,
+    "end": 142.89,
+    "word": " you",
+    "prob": 0.95
+   },
+   {
+    "start": 142.89,
+    "end": 143.33,
+    "word": " guys",
+    "prob": 0.97
+   },
+   {
+    "start": 143.33,
+    "end": 143.43,
+    "word": " get",
+    "prob": 0.76
+   },
+   {
+    "start": 143.43,
+    "end": 143.57,
+    "word": " set",
+    "prob": 0.81
+   },
+   {
+    "start": 143.57,
+    "end": 143.75,
+    "word": " on",
+    "prob": 0.96
+   },
+   {
+    "start": 143.75,
+    "end": 143.95,
+    "word": " by",
+    "prob": 0.95
+   },
+   {
+    "start": 143.95,
+    "end": 144.15,
+    "word": " it?",
+    "prob": 0.77
+   }
+  ]
+ },
+ {
+  "start": 145.05,
+  "end": 145.95,
+  "text": "I can tell him clicks.",
+  "words": [
+   {
+    "start": 145.05,
+    "end": 145.05,
+    "word": " I",
+    "prob": 0.11
+   },
+   {
+    "start": 145.05,
+    "end": 145.47,
+    "word": " can",
+    "prob": 0.95
+   },
+   {
+    "start": 145.47,
+    "end": 145.61,
+    "word": " tell",
+    "prob": 0.88
+   },
+   {
+    "start": 145.61,
+    "end": 145.73,
+    "word": " him",
+    "prob": 0.52
+   },
+   {
+    "start": 145.73,
+    "end": 145.95,
+    "word": " clicks.",
+    "prob": 0.94
+   }
+  ]
+ },
+ {
+  "start": 147.29,
+  "end": 147.61,
+  "text": "And rise.",
+  "words": [
+   {
+    "start": 147.29,
+    "end": 147.31,
+    "word": " And",
+    "prob": 0.65
+   },
+   {
+    "start": 147.31,
+    "end": 147.61,
+    "word": " rise.",
+    "prob": 0.89
+   }
+  ]
+ },
+ {
+  "start": 148.01,
+  "end": 148.37,
+  "text": "And rapid.",
+  "words": [
+   {
+    "start": 148.01,
+    "end": 148.03,
+    "word": " And",
+    "prob": 0.86
+   },
+   {
+    "start": 148.03,
+    "end": 148.37,
+    "word": " rapid.",
+    "prob": 0.96
+   }
+  ]
+ },
+ {
+  "start": 148.95,
+  "end": 150.69,
+  "text": "That's an embarrassing prize.",
+  "words": [
+   {
+    "start": 148.95,
+    "end": 149.05,
+    "word": " That's",
+    "prob": 0.99
+   },
+   {
+    "start": 149.05,
+    "end": 149.09,
+    "word": " an",
+    "prob": 0.88
+   },
+   {
+    "start": 149.09,
+    "end": 149.51,
+    "word": " embarrassing",
+    "prob": 0.92
+   },
+   {
+    "start": 149.51,
+    "end": 150.69,
+    "word": " prize.",
+    "prob": 0.4
+   }
+  ]
+ },
+ {
+  "start": 152.13,
+  "end": 152.63,
+  "text": "I'm picking you on.",
+  "words": [
+   {
+    "start": 152.13,
+    "end": 152.23,
+    "word": " I'm",
+    "prob": 0.66
+   },
+   {
+    "start": 152.23,
+    "end": 152.39,
+    "word": " picking",
+    "prob": 0.82
+   },
+   {
+    "start": 152.39,
+    "end": 152.51,
+    "word": " you",
+    "prob": 0.96
+   },
+   {
+    "start": 152.51,
+    "end": 152.63,
+    "word": " on.",
+    "prob": 0.92
+   }
+  ]
+ },
+ {
+  "start": 153.85,
+  "end": 154.21,
+  "text": "17.",
+  "words": [
+   {
+    "start": 153.85,
+    "end": 154.21,
+    "word": " 17.",
+    "prob": 0.48
+   }
+  ]
+ },
+ {
+  "start": 155.85,
+  "end": 156.55,
+  "text": "Oh, what the fuck?",
+  "words": [
+   {
+    "start": 155.85,
+    "end": 156.07,
+    "word": " Oh,",
+    "prob": 0.6
+   },
+   {
+    "start": 156.17,
+    "end": 156.23,
+    "word": " what",
+    "prob": 0.97
+   },
+   {
+    "start": 156.23,
+    "end": 156.37,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 156.37,
+    "end": 156.55,
+    "word": " fuck?",
+    "prob": 0.93
+   }
+  ]
+ },
+ {
+  "start": 156.89,
+  "end": 157.15,
+  "text": "I don't know.",
+  "words": [
+   {
+    "start": 156.89,
+    "end": 156.95,
+    "word": " I",
+    "prob": 0.36
+   },
+   {
+    "start": 156.95,
+    "end": 157.09,
+    "word": " don't",
+    "prob": 0.75
+   },
+   {
+    "start": 157.09,
+    "end": 157.15,
+    "word": " know.",
+    "prob": 0.39
+   }
+  ]
+ },
+ {
+  "start": 158.33,
+  "end": 160.09,
+  "text": "I thought you were high, bro.",
+  "words": [
+   {
+    "start": 158.33,
+    "end": 158.81,
+    "word": " I",
+    "prob": 0.17
+   },
+   {
+    "start": 158.81,
+    "end": 159.01,
+    "word": " thought",
+    "prob": 0.51
+   },
+   {
+    "start": 159.01,
+    "end": 159.21,
+    "word": " you",
+    "prob": 0.81
+   },
+   {
+    "start": 159.21,
+    "end": 159.33,
+    "word": " were",
+    "prob": 0.5
+   },
+   {
+    "start": 159.33,
+    "end": 159.59,
+    "word": " high,",
+    "prob": 0.24
+   },
+   {
+    "start": 159.81,
+    "end": 160.09,
+    "word": " bro.",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "start": 161.31,
+  "end": 162.13,
+  "text": "Yo, that void?",
+  "words": [
+   {
+    "start": 161.31,
+    "end": 161.79,
+    "word": " Yo,",
+    "prob": 0.11
+   },
+   {
+    "start": 161.85,
+    "end": 161.89,
+    "word": " that",
+    "prob": 0.43
+   },
+   {
+    "start": 161.89,
+    "end": 162.13,
+    "word": " void?",
+    "prob": 0.39
+   }
+  ]
+ },
+ {
+  "start": 162.77,
+  "end": 163.55,
+  "text": "I did it.",
+  "words": [
+   {
+    "start": 162.77,
+    "end": 163.25,
+    "word": " I",
+    "prob": 0.31
+   },
+   {
+    "start": 163.25,
+    "end": 163.39,
+    "word": " did",
+    "prob": 0.23
+   },
+   {
+    "start": 163.39,
+    "end": 163.55,
+    "word": " it.",
+    "prob": 0.29
+   }
+  ]
+ },
+ {
+  "start": 164.99,
+  "end": 165.21,
+  "text": "Yeah.",
+  "words": [
+   {
+    "start": 164.99,
+    "end": 165.21,
+    "word": " Yeah.",
+    "prob": 0.12
+   }
+  ]
+ },
+ {
+  "start": 165.47,
+  "end": 167.11,
+  "text": "Yeah, I'm pretty crazy.",
+  "words": [
+   {
+    "start": 165.47,
+    "end": 165.47,
+    "word": " Yeah,",
+    "prob": 0.04
+   },
+   {
+    "start": 165.75,
+    "end": 165.75,
+    "word": " I'm",
+    "prob": 0.42
+   },
+   {
+    "start": 165.75,
+    "end": 166.61,
+    "word": " pretty",
+    "prob": 0.05
+   },
+   {
+    "start": 166.61,
+    "end": 167.11,
+    "word": " crazy.",
+    "prob": 0.3
+   }
+  ]
+ },
+ {
+  "start": 167.59,
+  "end": 168.39,
+  "text": "Oh, my god.",
+  "words": [
+   {
+    "start": 167.59,
+    "end": 168.05,
+    "word": " Oh,",
+    "prob": 0.18
+   },
+   {
+    "start": 168.11,
+    "end": 168.27,
+    "word": " my",
+    "prob": 0.51
+   },
+   {
+    "start": 168.27,
+    "end": 168.39,
+    "word": " god.",
+    "prob": 0.45
+   }
+  ]
+ },
+ {
+  "start": 168.59,
+  "end": 169.21,
+  "text": "I didn't fucking know.",
+  "words": [
+   {
+    "start": 168.59,
+    "end": 168.59,
+    "word": " I",
+    "prob": 0.47
+   },
+   {
+    "start": 168.59,
+    "end": 168.69,
+    "word": " didn't",
+    "prob": 0.93
+   },
+   {
+    "start": 168.69,
+    "end": 168.87,
+    "word": " fucking",
+    "prob": 0.91
+   },
+   {
+    "start": 168.87,
+    "end": 169.21,
+    "word": " know.",
+    "prob": 0.36
+   }
+  ]
+ },
+ {
+  "start": 170.27,
+  "end": 170.75,
+  "text": "Rise.",
+  "words": [
+   {
+    "start": 170.27,
+    "end": 170.75,
+    "word": " Rise.",
+    "prob": 0.09
+   }
+  ]
+ },
+ {
+  "start": 171.01,
+  "end": 171.53,
+  "text": "Just trans him.",
+  "words": [
+   {
+    "start": 171.01,
+    "end": 171.01,
+    "word": " Just",
+    "prob": 0.14
+   },
+   {
+    "start": 171.01,
+    "end": 171.27,
+    "word": " trans",
+    "prob": 0.24
+   },
+   {
+    "start": 171.27,
+    "end": 171.53,
+    "word": " him.",
+    "prob": 0.95
+   }
+  ]
+ },
+ {
+  "start": 171.99,
+  "end": 172.31,
+  "text": "I got my guns.",
+  "words": [
+   {
+    "start": 171.99,
+    "end": 172.01,
+    "word": " I",
+    "prob": 0.38
+   },
+   {
+    "start": 172.01,
+    "end": 172.09,
+    "word": " got",
+    "prob": 0.89
+   },
+   {
+    "start": 172.09,
+    "end": 172.19,
+    "word": " my",
+    "prob": 0.92
+   },
+   {
+    "start": 172.19,
+    "end": 172.31,
+    "word": " guns.",
+    "prob": 0.4
+   }
+  ]
+ },
+ {
+  "start": 172.61,
+  "end": 173.87,
+  "text": "I got to try to beat the blade.",
+  "words": [
+   {
+    "start": 172.61,
+    "end": 172.67,
+    "word": " I",
+    "prob": 0.84
+   },
+   {
+    "start": 172.67,
+    "end": 172.77,
+    "word": " got",
+    "prob": 0.73
+   },
+   {
+    "start": 172.77,
+    "end": 172.77,
+    "word": " to",
+    "prob": 0.12
+   },
+   {
+    "start": 172.77,
+    "end": 173.09,
+    "word": " try",
+    "prob": 0.63
+   },
+   {
+    "start": 173.09,
+    "end": 173.21,
+    "word": " to",
+    "prob": 0.68
+   },
+   {
+    "start": 173.21,
+    "end": 173.37,
+    "word": " beat",
+    "prob": 0.54
+   },
+   {
+    "start": 173.37,
+    "end": 173.63,
+    "word": " the",
+    "prob": 0.41
+   },
+   {
+    "start": 173.63,
+    "end": 173.87,
+    "word": " blade.",
+    "prob": 0.01
+   }
+  ]
+ },
+ {
+  "start": 175.67,
+  "end": 176.41,
+  "text": "He went back.",
+  "words": [
+   {
+    "start": 175.67,
+    "end": 175.79,
+    "word": " He",
+    "prob": 0.35
+   },
+   {
+    "start": 175.79,
+    "end": 176.31,
+    "word": " went",
+    "prob": 0.52
+   },
+   {
+    "start": 176.31,
+    "end": 176.41,
+    "word": " back.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 176.55,
+  "end": 176.77,
+  "text": "He went back.",
+  "words": [
+   {
+    "start": 176.55,
+    "end": 176.59,
+    "word": " He",
+    "prob": 0.46
+   },
+   {
+    "start": 176.59,
+    "end": 176.59,
+    "word": " went",
+    "prob": 0.97
+   },
+   {
+    "start": 176.59,
+    "end": 176.77,
+    "word": " back.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 176.89,
+  "end": 177.51,
+  "text": "He went back.",
+  "words": [
+   {
+    "start": 176.89,
+    "end": 176.93,
+    "word": " He",
+    "prob": 0.62
+   },
+   {
+    "start": 176.93,
+    "end": 176.97,
+    "word": " went",
+    "prob": 0.98
+   },
+   {
+    "start": 176.97,
+    "end": 177.51,
+    "word": " back.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 177.79,
+  "end": 178.79,
+  "text": "He hit it back.",
+  "words": [
+   {
+    "start": 177.79,
+    "end": 178.23,
+    "word": " He",
+    "prob": 0.6
+   },
+   {
+    "start": 178.23,
+    "end": 178.57,
+    "word": " hit",
+    "prob": 0.52
+   },
+   {
+    "start": 178.57,
+    "end": 178.65,
+    "word": " it",
+    "prob": 0.79
+   },
+   {
+    "start": 178.65,
+    "end": 178.79,
+    "word": " back.",
+    "prob": 0.97
+   }
+  ]
+ }
+]

@@ -1,0 +1,579 @@
+[
+ {
+  "start": 30.4,
+  "end": 59.98,
+  "text": "I know, someone just said like in the region, we were like, well, leave us. Yeah, I didn't hear that from where you crack a girl or something. It was the rumor. I don't know if, and now I'm saying Logan has it denied or not, I'm not sure. Oh, okay. I don't even know. I'm not even like tapped in with the Fortnite drama anymore. I don't even know. You played it Lacey once in your act like you're not part of the calm. What the fuck are you saying, dumbass? That's your big...",
+  "words": [
+   {
+    "start": 30.4,
+    "end": 30.72,
+    "word": " I",
+    "prob": 0.08
+   },
+   {
+    "start": 30.72,
+    "end": 31.04,
+    "word": " know,",
+    "prob": 0.26
+   },
+   {
+    "start": 31.14,
+    "end": 32.8,
+    "word": " someone",
+    "prob": 0.61
+   },
+   {
+    "start": 32.8,
+    "end": 32.98,
+    "word": " just",
+    "prob": 0.89
+   },
+   {
+    "start": 32.98,
+    "end": 33.16,
+    "word": " said",
+    "prob": 0.98
+   },
+   {
+    "start": 33.16,
+    "end": 33.3,
+    "word": " like",
+    "prob": 0.75
+   },
+   {
+    "start": 33.3,
+    "end": 33.42,
+    "word": " in",
+    "prob": 0.7
+   },
+   {
+    "start": 33.42,
+    "end": 33.5,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 33.5,
+    "end": 33.64,
+    "word": " region,",
+    "prob": 0.88
+   },
+   {
+    "start": 33.82,
+    "end": 33.86,
+    "word": " we",
+    "prob": 0.43
+   },
+   {
+    "start": 33.86,
+    "end": 33.96,
+    "word": " were",
+    "prob": 0.14
+   },
+   {
+    "start": 33.96,
+    "end": 34.08,
+    "word": " like,",
+    "prob": 0.97
+   },
+   {
+    "start": 34.16,
+    "end": 34.2,
+    "word": " well,",
+    "prob": 0.27
+   },
+   {
+    "start": 34.28,
+    "end": 34.36,
+    "word": " leave",
+    "prob": 0.96
+   },
+   {
+    "start": 34.36,
+    "end": 34.54,
+    "word": " us.",
+    "prob": 0.99
+   },
+   {
+    "start": 35.42,
+    "end": 35.74,
+    "word": " Yeah,",
+    "prob": 0.54
+   },
+   {
+    "start": 35.74,
+    "end": 37.34,
+    "word": " I",
+    "prob": 0.64
+   },
+   {
+    "start": 37.34,
+    "end": 37.42,
+    "word": " didn't",
+    "prob": 0.64
+   },
+   {
+    "start": 37.42,
+    "end": 37.58,
+    "word": " hear",
+    "prob": 0.98
+   },
+   {
+    "start": 37.58,
+    "end": 37.68,
+    "word": " that",
+    "prob": 0.94
+   },
+   {
+    "start": 37.68,
+    "end": 37.84,
+    "word": " from",
+    "prob": 0.32
+   },
+   {
+    "start": 37.84,
+    "end": 37.96,
+    "word": " where",
+    "prob": 0.26
+   },
+   {
+    "start": 37.96,
+    "end": 38.04,
+    "word": " you",
+    "prob": 0.87
+   },
+   {
+    "start": 38.04,
+    "end": 38.28,
+    "word": " crack",
+    "prob": 0.4
+   },
+   {
+    "start": 38.28,
+    "end": 38.44,
+    "word": " a",
+    "prob": 0.74
+   },
+   {
+    "start": 38.44,
+    "end": 38.58,
+    "word": " girl",
+    "prob": 0.91
+   },
+   {
+    "start": 38.58,
+    "end": 38.7,
+    "word": " or",
+    "prob": 0.97
+   },
+   {
+    "start": 38.7,
+    "end": 38.86,
+    "word": " something.",
+    "prob": 0.97
+   },
+   {
+    "start": 39.38,
+    "end": 39.7,
+    "word": " It",
+    "prob": 0.55
+   },
+   {
+    "start": 39.7,
+    "end": 40.6,
+    "word": " was",
+    "prob": 0.98
+   },
+   {
+    "start": 40.6,
+    "end": 40.76,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 40.76,
+    "end": 40.88,
+    "word": " rumor.",
+    "prob": 0.98
+   },
+   {
+    "start": 41.2,
+    "end": 41.2,
+    "word": " I",
+    "prob": 0.92
+   },
+   {
+    "start": 41.2,
+    "end": 41.28,
+    "word": " don't",
+    "prob": 1.0
+   },
+   {
+    "start": 41.28,
+    "end": 41.46,
+    "word": " know",
+    "prob": 0.99
+   },
+   {
+    "start": 41.46,
+    "end": 41.64,
+    "word": " if,",
+    "prob": 0.32
+   },
+   {
+    "start": 41.66,
+    "end": 41.8,
+    "word": " and",
+    "prob": 0.91
+   },
+   {
+    "start": 41.8,
+    "end": 42.0,
+    "word": " now",
+    "prob": 0.8
+   },
+   {
+    "start": 42.0,
+    "end": 42.08,
+    "word": " I'm",
+    "prob": 0.88
+   },
+   {
+    "start": 42.08,
+    "end": 42.28,
+    "word": " saying",
+    "prob": 0.73
+   },
+   {
+    "start": 42.28,
+    "end": 42.52,
+    "word": " Logan",
+    "prob": 0.67
+   },
+   {
+    "start": 42.52,
+    "end": 42.74,
+    "word": " has",
+    "prob": 0.79
+   },
+   {
+    "start": 42.74,
+    "end": 42.88,
+    "word": " it",
+    "prob": 0.2
+   },
+   {
+    "start": 42.88,
+    "end": 43.36,
+    "word": " denied",
+    "prob": 0.99
+   },
+   {
+    "start": 43.36,
+    "end": 44.16,
+    "word": " or",
+    "prob": 0.52
+   },
+   {
+    "start": 44.16,
+    "end": 44.46,
+    "word": " not,",
+    "prob": 0.39
+   },
+   {
+    "start": 44.6,
+    "end": 44.78,
+    "word": " I'm",
+    "prob": 0.49
+   },
+   {
+    "start": 44.78,
+    "end": 45.2,
+    "word": " not",
+    "prob": 0.91
+   },
+   {
+    "start": 45.2,
+    "end": 45.32,
+    "word": " sure.",
+    "prob": 0.85
+   },
+   {
+    "start": 45.68,
+    "end": 45.88,
+    "word": " Oh,",
+    "prob": 0.38
+   },
+   {
+    "start": 45.92,
+    "end": 46.12,
+    "word": " okay.",
+    "prob": 0.81
+   },
+   {
+    "start": 46.68,
+    "end": 46.68,
+    "word": " I",
+    "prob": 0.76
+   },
+   {
+    "start": 48.92,
+    "end": 49.56,
+    "word": " don't",
+    "prob": 0.98
+   },
+   {
+    "start": 49.56,
+    "end": 49.74,
+    "word": " even",
+    "prob": 0.98
+   },
+   {
+    "start": 49.74,
+    "end": 49.94,
+    "word": " know.",
+    "prob": 0.99
+   },
+   {
+    "start": 50.88,
+    "end": 51.2,
+    "word": " I'm",
+    "prob": 0.54
+   },
+   {
+    "start": 51.2,
+    "end": 52.04,
+    "word": " not",
+    "prob": 0.95
+   },
+   {
+    "start": 52.04,
+    "end": 52.18,
+    "word": " even",
+    "prob": 0.96
+   },
+   {
+    "start": 52.18,
+    "end": 52.4,
+    "word": " like",
+    "prob": 0.75
+   },
+   {
+    "start": 52.4,
+    "end": 52.6,
+    "word": " tapped",
+    "prob": 0.95
+   },
+   {
+    "start": 52.6,
+    "end": 52.8,
+    "word": " in",
+    "prob": 0.98
+   },
+   {
+    "start": 52.8,
+    "end": 52.92,
+    "word": " with",
+    "prob": 1.0
+   },
+   {
+    "start": 52.92,
+    "end": 53.0,
+    "word": " the",
+    "prob": 0.91
+   },
+   {
+    "start": 53.0,
+    "end": 53.28,
+    "word": " Fortnite",
+    "prob": 0.5
+   },
+   {
+    "start": 53.28,
+    "end": 53.42,
+    "word": " drama",
+    "prob": 0.55
+   },
+   {
+    "start": 53.42,
+    "end": 53.72,
+    "word": " anymore.",
+    "prob": 0.98
+   },
+   {
+    "start": 53.94,
+    "end": 54.0,
+    "word": " I",
+    "prob": 0.42
+   },
+   {
+    "start": 54.0,
+    "end": 54.14,
+    "word": " don't",
+    "prob": 0.93
+   },
+   {
+    "start": 54.14,
+    "end": 54.28,
+    "word": " even",
+    "prob": 0.86
+   },
+   {
+    "start": 54.28,
+    "end": 54.6,
+    "word": " know.",
+    "prob": 0.49
+   },
+   {
+    "start": 55.56,
+    "end": 55.56,
+    "word": " You",
+    "prob": 0.62
+   },
+   {
+    "start": 55.56,
+    "end": 55.7,
+    "word": " played",
+    "prob": 0.5
+   },
+   {
+    "start": 55.7,
+    "end": 55.78,
+    "word": " it",
+    "prob": 0.5
+   },
+   {
+    "start": 55.78,
+    "end": 56.12,
+    "word": " Lacey",
+    "prob": 0.52
+   },
+   {
+    "start": 56.12,
+    "end": 56.46,
+    "word": " once",
+    "prob": 0.9
+   },
+   {
+    "start": 56.46,
+    "end": 56.66,
+    "word": " in",
+    "prob": 0.71
+   },
+   {
+    "start": 56.66,
+    "end": 56.72,
+    "word": " your",
+    "prob": 0.99
+   },
+   {
+    "start": 56.72,
+    "end": 56.86,
+    "word": " act",
+    "prob": 0.31
+   },
+   {
+    "start": 56.86,
+    "end": 57.04,
+    "word": " like",
+    "prob": 0.24
+   },
+   {
+    "start": 57.04,
+    "end": 57.16,
+    "word": " you're",
+    "prob": 0.99
+   },
+   {
+    "start": 57.16,
+    "end": 57.26,
+    "word": " not",
+    "prob": 1.0
+   },
+   {
+    "start": 57.26,
+    "end": 57.4,
+    "word": " part",
+    "prob": 0.9
+   },
+   {
+    "start": 57.4,
+    "end": 57.5,
+    "word": " of",
+    "prob": 1.0
+   },
+   {
+    "start": 57.5,
+    "end": 57.56,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 57.56,
+    "end": 57.72,
+    "word": " calm.",
+    "prob": 0.28
+   },
+   {
+    "start": 57.88,
+    "end": 57.92,
+    "word": " What",
+    "prob": 0.99
+   },
+   {
+    "start": 57.92,
+    "end": 58.02,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 58.02,
+    "end": 58.28,
+    "word": " fuck",
+    "prob": 0.96
+   },
+   {
+    "start": 58.28,
+    "end": 58.4,
+    "word": " are",
+    "prob": 0.99
+   },
+   {
+    "start": 58.4,
+    "end": 58.52,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 58.52,
+    "end": 58.74,
+    "word": " saying,",
+    "prob": 0.99
+   },
+   {
+    "start": 58.96,
+    "end": 59.18,
+    "word": " dumbass?",
+    "prob": 0.88
+   },
+   {
+    "start": 59.5,
+    "end": 59.76,
+    "word": " That's",
+    "prob": 0.63
+   },
+   {
+    "start": 59.76,
+    "end": 59.82,
+    "word": " your",
+    "prob": 0.84
+   },
+   {
+    "start": 59.82,
+    "end": 59.98,
+    "word": " big...",
+    "prob": 0.53
+   }
+  ]
+ }
+]

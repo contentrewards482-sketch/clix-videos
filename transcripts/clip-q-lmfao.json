@@ -1,0 +1,45 @@
+[
+ {
+  "start": 0.02,
+  "end": 16.97,
+  "text": "Yeah, let's go. Yes. Let's go.",
+  "words": [
+   {
+    "start": 0.02,
+    "end": 0.56,
+    "word": " Yeah,",
+    "prob": 0.38
+   },
+   {
+    "start": 0.58,
+    "end": 1.18,
+    "word": " let's",
+    "prob": 0.6
+   },
+   {
+    "start": 1.18,
+    "end": 3.32,
+    "word": " go.",
+    "prob": 0.98
+   },
+   {
+    "start": 16.51,
+    "end": 16.51,
+    "word": " Yes.",
+    "prob": 0.13
+   },
+   {
+    "start": 16.65,
+    "end": 16.65,
+    "word": " Let's",
+    "prob": 0.73
+   },
+   {
+    "start": 16.65,
+    "end": 16.97,
+    "word": " go.",
+    "prob": 0.99
+   }
+  ]
+ }
+]

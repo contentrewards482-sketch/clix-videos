@@ -1,0 +1,568 @@
+[
+ {
+  "start": 0.0,
+  "end": 19.24,
+  "text": "Alright, whoa, hold on, they won't run it back though, they won't run it back, they won't run it back, they won't run it back, they won't run it back, you guys won't run it back for 20 gifts in? Okay one of the awards, what did you say?! 1 and down, 20 weeks each, yo, 20 weeks one and down, come on! Let's go one and down, this is the last one, box, last one! Come on,adeffsy, I like that! mixture, just go! Yeah, this is awesome, alright!",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.12,
+    "word": " Alright,",
+    "prob": 0.01
+   },
+   {
+    "start": 0.12,
+    "end": 0.12,
+    "word": " whoa,",
+    "prob": 0.41
+   },
+   {
+    "start": 0.28,
+    "end": 0.38,
+    "word": " hold",
+    "prob": 0.17
+   },
+   {
+    "start": 0.38,
+    "end": 0.5,
+    "word": " on,",
+    "prob": 0.96
+   },
+   {
+    "start": 0.66,
+    "end": 0.86,
+    "word": " they",
+    "prob": 0.14
+   },
+   {
+    "start": 0.86,
+    "end": 1.16,
+    "word": " won't",
+    "prob": 0.82
+   },
+   {
+    "start": 1.16,
+    "end": 1.2,
+    "word": " run",
+    "prob": 0.94
+   },
+   {
+    "start": 1.2,
+    "end": 1.24,
+    "word": " it",
+    "prob": 0.65
+   },
+   {
+    "start": 1.24,
+    "end": 1.38,
+    "word": " back",
+    "prob": 1.0
+   },
+   {
+    "start": 1.38,
+    "end": 1.54,
+    "word": " though,",
+    "prob": 0.81
+   },
+   {
+    "start": 1.56,
+    "end": 1.7,
+    "word": " they",
+    "prob": 0.96
+   },
+   {
+    "start": 1.7,
+    "end": 1.84,
+    "word": " won't",
+    "prob": 0.98
+   },
+   {
+    "start": 1.84,
+    "end": 1.88,
+    "word": " run",
+    "prob": 1.0
+   },
+   {
+    "start": 1.88,
+    "end": 1.94,
+    "word": " it",
+    "prob": 0.98
+   },
+   {
+    "start": 1.94,
+    "end": 2.12,
+    "word": " back,",
+    "prob": 1.0
+   },
+   {
+    "start": 2.22,
+    "end": 2.3,
+    "word": " they",
+    "prob": 0.98
+   },
+   {
+    "start": 2.3,
+    "end": 2.4,
+    "word": " won't",
+    "prob": 0.99
+   },
+   {
+    "start": 2.4,
+    "end": 2.5,
+    "word": " run",
+    "prob": 1.0
+   },
+   {
+    "start": 2.5,
+    "end": 2.58,
+    "word": " it",
+    "prob": 0.99
+   },
+   {
+    "start": 2.58,
+    "end": 2.74,
+    "word": " back,",
+    "prob": 1.0
+   },
+   {
+    "start": 2.9,
+    "end": 3.06,
+    "word": " they",
+    "prob": 0.98
+   },
+   {
+    "start": 3.06,
+    "end": 3.14,
+    "word": " won't",
+    "prob": 0.98
+   },
+   {
+    "start": 3.14,
+    "end": 3.24,
+    "word": " run",
+    "prob": 1.0
+   },
+   {
+    "start": 3.24,
+    "end": 3.3,
+    "word": " it",
+    "prob": 0.99
+   },
+   {
+    "start": 3.3,
+    "end": 3.44,
+    "word": " back,",
+    "prob": 1.0
+   },
+   {
+    "start": 3.56,
+    "end": 3.7,
+    "word": " they",
+    "prob": 0.97
+   },
+   {
+    "start": 3.7,
+    "end": 3.8,
+    "word": " won't",
+    "prob": 0.99
+   },
+   {
+    "start": 3.8,
+    "end": 3.86,
+    "word": " run",
+    "prob": 1.0
+   },
+   {
+    "start": 3.86,
+    "end": 3.94,
+    "word": " it",
+    "prob": 0.99
+   },
+   {
+    "start": 3.94,
+    "end": 4.08,
+    "word": " back,",
+    "prob": 1.0
+   },
+   {
+    "start": 4.28,
+    "end": 5.06,
+    "word": " you",
+    "prob": 0.21
+   },
+   {
+    "start": 5.06,
+    "end": 5.16,
+    "word": " guys",
+    "prob": 0.99
+   },
+   {
+    "start": 5.16,
+    "end": 5.32,
+    "word": " won't",
+    "prob": 0.95
+   },
+   {
+    "start": 5.32,
+    "end": 5.4,
+    "word": " run",
+    "prob": 1.0
+   },
+   {
+    "start": 5.4,
+    "end": 5.46,
+    "word": " it",
+    "prob": 0.99
+   },
+   {
+    "start": 5.46,
+    "end": 5.62,
+    "word": " back",
+    "prob": 1.0
+   },
+   {
+    "start": 5.62,
+    "end": 5.76,
+    "word": " for",
+    "prob": 0.91
+   },
+   {
+    "start": 5.76,
+    "end": 5.92,
+    "word": " 20",
+    "prob": 0.9
+   },
+   {
+    "start": 5.92,
+    "end": 6.06,
+    "word": " gifts",
+    "prob": 0.25
+   },
+   {
+    "start": 6.06,
+    "end": 6.2,
+    "word": " in?",
+    "prob": 0.21
+   },
+   {
+    "start": 6.86,
+    "end": 7.14,
+    "word": " Okay",
+    "prob": 0.39
+   },
+   {
+    "start": 7.14,
+    "end": 7.42,
+    "word": " one",
+    "prob": 0.05
+   },
+   {
+    "start": 7.42,
+    "end": 7.56,
+    "word": " of",
+    "prob": 0.43
+   },
+   {
+    "start": 7.56,
+    "end": 7.58,
+    "word": " the",
+    "prob": 0.09
+   },
+   {
+    "start": 7.58,
+    "end": 7.78,
+    "word": " awards,",
+    "prob": 0.0
+   },
+   {
+    "start": 8.32,
+    "end": 8.44,
+    "word": " what",
+    "prob": 0.02
+   },
+   {
+    "start": 8.44,
+    "end": 8.48,
+    "word": " did",
+    "prob": 0.09
+   },
+   {
+    "start": 8.48,
+    "end": 8.48,
+    "word": " you",
+    "prob": 0.26
+   },
+   {
+    "start": 8.48,
+    "end": 8.82,
+    "word": " say?!",
+    "prob": 0.11
+   },
+   {
+    "start": 8.82,
+    "end": 8.84,
+    "word": " 1",
+    "prob": 0.04
+   },
+   {
+    "start": 8.84,
+    "end": 8.92,
+    "word": " and",
+    "prob": 0.51
+   },
+   {
+    "start": 8.92,
+    "end": 9.0,
+    "word": " down,",
+    "prob": 0.3
+   },
+   {
+    "start": 10.48,
+    "end": 10.48,
+    "word": " 20",
+    "prob": 0.53
+   },
+   {
+    "start": 10.48,
+    "end": 10.72,
+    "word": " weeks",
+    "prob": 0.01
+   },
+   {
+    "start": 10.72,
+    "end": 10.72,
+    "word": " each,",
+    "prob": 0.02
+   },
+   {
+    "start": 11.14,
+    "end": 11.52,
+    "word": " yo,",
+    "prob": 0.05
+   },
+   {
+    "start": 11.86,
+    "end": 11.88,
+    "word": " 20",
+    "prob": 0.63
+   },
+   {
+    "start": 11.88,
+    "end": 12.08,
+    "word": " weeks",
+    "prob": 0.29
+   },
+   {
+    "start": 12.08,
+    "end": 12.32,
+    "word": " one",
+    "prob": 0.22
+   },
+   {
+    "start": 12.32,
+    "end": 12.44,
+    "word": " and",
+    "prob": 0.84
+   },
+   {
+    "start": 12.44,
+    "end": 12.56,
+    "word": " down,",
+    "prob": 0.73
+   },
+   {
+    "start": 12.76,
+    "end": 12.82,
+    "word": " come",
+    "prob": 0.72
+   },
+   {
+    "start": 12.82,
+    "end": 12.9,
+    "word": " on!",
+    "prob": 0.99
+   },
+   {
+    "start": 13.44,
+    "end": 13.72,
+    "word": " Let's",
+    "prob": 0.95
+   },
+   {
+    "start": 13.72,
+    "end": 13.78,
+    "word": " go",
+    "prob": 0.99
+   },
+   {
+    "start": 13.78,
+    "end": 13.98,
+    "word": " one",
+    "prob": 0.2
+   },
+   {
+    "start": 13.98,
+    "end": 14.06,
+    "word": " and",
+    "prob": 0.49
+   },
+   {
+    "start": 14.06,
+    "end": 14.16,
+    "word": " down,",
+    "prob": 0.98
+   },
+   {
+    "start": 14.26,
+    "end": 14.3,
+    "word": " this",
+    "prob": 0.93
+   },
+   {
+    "start": 14.3,
+    "end": 14.36,
+    "word": " is",
+    "prob": 0.67
+   },
+   {
+    "start": 14.36,
+    "end": 14.36,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 14.36,
+    "end": 14.5,
+    "word": " last",
+    "prob": 1.0
+   },
+   {
+    "start": 14.5,
+    "end": 14.64,
+    "word": " one,",
+    "prob": 0.98
+   },
+   {
+    "start": 14.78,
+    "end": 14.84,
+    "word": " box,",
+    "prob": 0.27
+   },
+   {
+    "start": 14.98,
+    "end": 15.0,
+    "word": " last",
+    "prob": 0.75
+   },
+   {
+    "start": 15.0,
+    "end": 15.16,
+    "word": " one!",
+    "prob": 1.0
+   },
+   {
+    "start": 15.62,
+    "end": 15.72,
+    "word": " Come",
+    "prob": 0.85
+   },
+   {
+    "start": 15.72,
+    "end": 15.82,
+    "word": " on",
+    "prob": 0.99
+   },
+   {
+    "start": 15.82,
+    "end": 16.08,
+    "word": ",adeffsy,",
+    "prob": 0.18
+   },
+   {
+    "start": 16.34,
+    "end": 16.38,
+    "word": " I",
+    "prob": 0.97
+   },
+   {
+    "start": 16.38,
+    "end": 16.48,
+    "word": " like",
+    "prob": 0.97
+   },
+   {
+    "start": 16.48,
+    "end": 16.64,
+    "word": " that!",
+    "prob": 1.0
+   },
+   {
+    "start": 17.1,
+    "end": 17.28,
+    "word": " mixture,",
+    "prob": 0.0
+   },
+   {
+    "start": 17.36,
+    "end": 17.36,
+    "word": " just",
+    "prob": 0.01
+   },
+   {
+    "start": 17.36,
+    "end": 17.36,
+    "word": " go!",
+    "prob": 0.11
+   },
+   {
+    "start": 18.16,
+    "end": 18.44,
+    "word": " Yeah,",
+    "prob": 0.26
+   },
+   {
+    "start": 18.64,
+    "end": 18.68,
+    "word": " this",
+    "prob": 0.62
+   },
+   {
+    "start": 18.68,
+    "end": 18.88,
+    "word": " is",
+    "prob": 0.3
+   },
+   {
+    "start": 18.88,
+    "end": 19.04,
+    "word": " awesome,",
+    "prob": 0.0
+   },
+   {
+    "start": 19.24,
+    "end": 19.24,
+    "word": " alright!",
+    "prob": 0.68
+   }
+  ]
+ },
+ {
+  "start": 19.24,
+  "end": 19.66,
+  "text": "All right.",
+  "words": [
+   {
+    "start": 19.24,
+    "end": 19.54,
+    "word": " All",
+    "prob": 0.05
+   },
+   {
+    "start": 19.54,
+    "end": 19.66,
+    "word": " right.",
+    "prob": 0.98
+   }
+  ]
+ }
+]
