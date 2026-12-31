@@ -1,19 +1,17 @@
 {
-  "vod": "https://www.twitch.tv/videos/2972524201",
+  "vod": "https://www.twitch.tv/videos/2973532741",
   "sections": {
-    "p-intro": ["0:00", "3:00"],
-    "p-earlyctx": ["9:30", "12:30"],
-    "p-1v3ctx": ["133:30", "136:00"],
-    "p-susctx": ["158:00", "166:00"],
-    "p-scrimsctx": ["230:30", "233:30"]
+    "q-intro": ["0:00", "3:00"],
+    "q-earlyctx": ["22:30", "25:30"],
+    "q-midctx": ["49:00", "52:00"],
+    "q-latectx": ["120:30", "124:30"],
+    "q-finalctx": ["126:30", "130:30"]
   },
   "clips": {
-    "p-early": "https://clips.twitch.tv/SleepySmokyCurlewPogChamp-kYHG076YuQmZJE5N",
-    "p-1v3": "https://clips.twitch.tv/SecretiveSlipperyHerringShadyLulu-hoPAgPMlKa2yu3u_",
-    "p-yoo": "https://clips.twitch.tv/KathishRudeGooseFailFish-Ko3etzeJaaxJ0f_7",
-    "p-csc": "https://clips.twitch.tv/FrozenCreativeShieldYee-HIZwg_9FoHhXicCq",
-    "p-vs": "https://clips.twitch.tv/EnergeticCleanEmuTF2John-z14fUe16piwNvQOD",
-    "p-kn": "https://clips.twitch.tv/VenomousCharmingLaptopFloof-3qqPnmeUCNFLFatj",
-    "p-scrims": "https://clips.twitch.tv/WittySuspiciousCheddarCmonBruh-kMYIH8xqt3wcWYIf"
+    "q-bro": "https://clips.twitch.tv/SmilingKathishGuanacoDatBoi-qjq8xH767qmvvZ3c",
+    "q-dot": "https://clips.twitch.tv/SpineyAltruisticGoblinAMPTropPunch-TUW5yCqoe6c0WwsZ",
+    "q-20e": "https://clips.twitch.tv/UglyCleverPartridgeNotATK-xg3gmnbkoI1ZXo6w",
+    "q-lmfao": "https://clips.twitch.tv/AlertDependablePistachioOneHand-NhL6ZZPL5YqszDq0",
+    "q-omg": "https://clips.twitch.tv/ShinyKathishBisonBibleThump-xdqxCOfmfBRiay5S"
   }
 }

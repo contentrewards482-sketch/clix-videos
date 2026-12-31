@@ -47,15 +47,20 @@ jobs:
         run: python scripts/download.py
       - name: Transcribe sources
         run: python scripts/transcribe.py
-      - name: Commit transcripts
+      - name: Install virality scorer (kaankuzu1/clip-virality-scorer)
+        run: pip install -q "git+https://github.com/kaankuzu1/clip-virality-scorer"
+      - name: Score candidate clips
+        run: python scripts/virality.py
+      - name: Commit transcripts and virality ranking
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           [ -d transcripts ] && git add -A transcripts
+          [ -f preview/virality.json ] && git add -f preview/virality.json
           if git diff --cached --quiet; then
             echo "no new transcripts"
           else
-            git commit -m "Add transcripts [skip ci]"
+            git commit -m "Add transcripts + virality ranking [skip ci]"
             git pull --rebase --autostash origin master
             git push
           fi
