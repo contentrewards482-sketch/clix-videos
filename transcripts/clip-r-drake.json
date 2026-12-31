@@ -1,0 +1,495 @@
+[
+ {
+  "start": 0.0,
+  "end": 32.94,
+  "text": "Oh my god, Drake posed behind the seeds of his Fortnite concert. Wait, wait, wait, it's literally live. Oh my gosh, wait, this literally means it's live live. Holy shit. We're about to see Drake perform in the game and it's going to be literally him in real life in the fucking little face scanner thing, right? Guys, I don't think it's recorded. Guys, guys, I think this is gonna be live. You guys don't think this is gonna be live?",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.46,
+    "word": " Oh",
+    "prob": 0.47
+   },
+   {
+    "start": 0.46,
+    "end": 0.76,
+    "word": " my",
+    "prob": 0.89
+   },
+   {
+    "start": 0.76,
+    "end": 1.1,
+    "word": " god,",
+    "prob": 0.68
+   },
+   {
+    "start": 1.5,
+    "end": 1.88,
+    "word": " Drake",
+    "prob": 0.49
+   },
+   {
+    "start": 1.88,
+    "end": 2.16,
+    "word": " posed",
+    "prob": 0.15
+   },
+   {
+    "start": 2.16,
+    "end": 2.58,
+    "word": " behind",
+    "prob": 1.0
+   },
+   {
+    "start": 2.58,
+    "end": 2.76,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 2.76,
+    "end": 2.94,
+    "word": " seeds",
+    "prob": 0.71
+   },
+   {
+    "start": 2.94,
+    "end": 3.12,
+    "word": " of",
+    "prob": 1.0
+   },
+   {
+    "start": 3.12,
+    "end": 3.24,
+    "word": " his",
+    "prob": 0.99
+   },
+   {
+    "start": 3.24,
+    "end": 3.6,
+    "word": " Fortnite",
+    "prob": 0.54
+   },
+   {
+    "start": 3.6,
+    "end": 3.9,
+    "word": " concert.",
+    "prob": 0.86
+   },
+   {
+    "start": 4.34,
+    "end": 4.7,
+    "word": " Wait,",
+    "prob": 0.84
+   },
+   {
+    "start": 5.42,
+    "end": 6.32,
+    "word": " wait,",
+    "prob": 0.85
+   },
+   {
+    "start": 7.54,
+    "end": 7.56,
+    "word": " wait,",
+    "prob": 0.87
+   },
+   {
+    "start": 7.56,
+    "end": 8.22,
+    "word": " it's",
+    "prob": 0.81
+   },
+   {
+    "start": 8.22,
+    "end": 8.52,
+    "word": " literally",
+    "prob": 0.99
+   },
+   {
+    "start": 8.52,
+    "end": 8.9,
+    "word": " live.",
+    "prob": 0.95
+   },
+   {
+    "start": 9.56,
+    "end": 9.86,
+    "word": " Oh",
+    "prob": 0.99
+   },
+   {
+    "start": 9.86,
+    "end": 10.06,
+    "word": " my",
+    "prob": 0.99
+   },
+   {
+    "start": 10.06,
+    "end": 10.42,
+    "word": " gosh,",
+    "prob": 0.98
+   },
+   {
+    "start": 10.42,
+    "end": 10.66,
+    "word": " wait,",
+    "prob": 0.96
+   },
+   {
+    "start": 10.8,
+    "end": 10.86,
+    "word": " this",
+    "prob": 0.99
+   },
+   {
+    "start": 10.86,
+    "end": 11.12,
+    "word": " literally",
+    "prob": 0.99
+   },
+   {
+    "start": 11.12,
+    "end": 11.32,
+    "word": " means",
+    "prob": 0.99
+   },
+   {
+    "start": 11.32,
+    "end": 11.48,
+    "word": " it's",
+    "prob": 0.92
+   },
+   {
+    "start": 11.48,
+    "end": 11.78,
+    "word": " live",
+    "prob": 0.97
+   },
+   {
+    "start": 11.78,
+    "end": 12.08,
+    "word": " live.",
+    "prob": 0.96
+   },
+   {
+    "start": 12.76,
+    "end": 12.9,
+    "word": " Holy",
+    "prob": 0.99
+   },
+   {
+    "start": 12.9,
+    "end": 13.56,
+    "word": " shit.",
+    "prob": 0.96
+   },
+   {
+    "start": 14.7,
+    "end": 14.98,
+    "word": " We're",
+    "prob": 0.96
+   },
+   {
+    "start": 14.98,
+    "end": 15.1,
+    "word": " about",
+    "prob": 0.92
+   },
+   {
+    "start": 15.1,
+    "end": 15.2,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 15.2,
+    "end": 15.36,
+    "word": " see",
+    "prob": 0.99
+   },
+   {
+    "start": 15.36,
+    "end": 15.72,
+    "word": " Drake",
+    "prob": 0.98
+   },
+   {
+    "start": 15.72,
+    "end": 15.96,
+    "word": " perform",
+    "prob": 0.97
+   },
+   {
+    "start": 15.96,
+    "end": 16.76,
+    "word": " in",
+    "prob": 0.99
+   },
+   {
+    "start": 16.76,
+    "end": 16.92,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 16.92,
+    "end": 17.2,
+    "word": " game",
+    "prob": 1.0
+   },
+   {
+    "start": 17.2,
+    "end": 17.4,
+    "word": " and",
+    "prob": 0.65
+   },
+   {
+    "start": 17.4,
+    "end": 17.5,
+    "word": " it's",
+    "prob": 0.99
+   },
+   {
+    "start": 17.5,
+    "end": 17.62,
+    "word": " going",
+    "prob": 0.38
+   },
+   {
+    "start": 17.62,
+    "end": 17.7,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 17.7,
+    "end": 17.84,
+    "word": " be",
+    "prob": 0.99
+   },
+   {
+    "start": 17.84,
+    "end": 18.22,
+    "word": " literally",
+    "prob": 0.99
+   },
+   {
+    "start": 18.22,
+    "end": 18.68,
+    "word": " him",
+    "prob": 0.99
+   },
+   {
+    "start": 18.68,
+    "end": 19.04,
+    "word": " in",
+    "prob": 0.96
+   },
+   {
+    "start": 19.04,
+    "end": 19.24,
+    "word": " real",
+    "prob": 1.0
+   },
+   {
+    "start": 19.24,
+    "end": 19.52,
+    "word": " life",
+    "prob": 1.0
+   },
+   {
+    "start": 19.52,
+    "end": 19.76,
+    "word": " in",
+    "prob": 0.89
+   },
+   {
+    "start": 19.76,
+    "end": 19.86,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 19.86,
+    "end": 20.14,
+    "word": " fucking",
+    "prob": 0.93
+   },
+   {
+    "start": 20.14,
+    "end": 20.32,
+    "word": " little",
+    "prob": 0.3
+   },
+   {
+    "start": 20.32,
+    "end": 20.6,
+    "word": " face",
+    "prob": 0.91
+   },
+   {
+    "start": 20.6,
+    "end": 20.86,
+    "word": " scanner",
+    "prob": 0.96
+   },
+   {
+    "start": 20.86,
+    "end": 21.18,
+    "word": " thing,",
+    "prob": 1.0
+   },
+   {
+    "start": 21.56,
+    "end": 21.72,
+    "word": " right?",
+    "prob": 1.0
+   },
+   {
+    "start": 26.4,
+    "end": 26.68,
+    "word": " Guys,",
+    "prob": 0.99
+   },
+   {
+    "start": 26.82,
+    "end": 26.88,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 26.88,
+    "end": 26.98,
+    "word": " don't",
+    "prob": 0.99
+   },
+   {
+    "start": 26.98,
+    "end": 27.06,
+    "word": " think",
+    "prob": 0.92
+   },
+   {
+    "start": 27.06,
+    "end": 27.18,
+    "word": " it's",
+    "prob": 0.95
+   },
+   {
+    "start": 27.18,
+    "end": 27.48,
+    "word": " recorded.",
+    "prob": 0.99
+   },
+   {
+    "start": 28.24,
+    "end": 28.76,
+    "word": " Guys,",
+    "prob": 1.0
+   },
+   {
+    "start": 29.38,
+    "end": 30.22,
+    "word": " guys,",
+    "prob": 0.78
+   },
+   {
+    "start": 30.36,
+    "end": 30.38,
+    "word": " I",
+    "prob": 0.92
+   },
+   {
+    "start": 30.38,
+    "end": 30.52,
+    "word": " think",
+    "prob": 0.86
+   },
+   {
+    "start": 30.52,
+    "end": 30.64,
+    "word": " this",
+    "prob": 0.57
+   },
+   {
+    "start": 30.64,
+    "end": 30.7,
+    "word": " is",
+    "prob": 0.83
+   },
+   {
+    "start": 30.7,
+    "end": 30.72,
+    "word": " gonna",
+    "prob": 0.68
+   },
+   {
+    "start": 30.72,
+    "end": 30.8,
+    "word": " be",
+    "prob": 0.99
+   },
+   {
+    "start": 30.8,
+    "end": 31.08,
+    "word": " live.",
+    "prob": 1.0
+   },
+   {
+    "start": 32.06,
+    "end": 32.24,
+    "word": " You",
+    "prob": 0.92
+   },
+   {
+    "start": 32.24,
+    "end": 32.32,
+    "word": " guys",
+    "prob": 0.99
+   },
+   {
+    "start": 32.32,
+    "end": 32.42,
+    "word": " don't",
+    "prob": 0.89
+   },
+   {
+    "start": 32.42,
+    "end": 32.52,
+    "word": " think",
+    "prob": 0.82
+   },
+   {
+    "start": 32.52,
+    "end": 32.6,
+    "word": " this",
+    "prob": 0.87
+   },
+   {
+    "start": 32.6,
+    "end": 32.64,
+    "word": " is",
+    "prob": 0.94
+   },
+   {
+    "start": 32.64,
+    "end": 32.68,
+    "word": " gonna",
+    "prob": 0.95
+   },
+   {
+    "start": 32.68,
+    "end": 32.76,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 32.76,
+    "end": 32.94,
+    "word": " live?",
+    "prob": 1.0
+   }
+  ]
+ }
+]

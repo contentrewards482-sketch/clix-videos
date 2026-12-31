@@ -1,0 +1,165 @@
+[
+ {
+  "start": 17.39,
+  "end": 29.98,
+  "text": "I'm not going to get banned when mothers like you are. I'm mothers like you're getting banned. I can't wait to get this kid fucking banned.",
+  "words": [
+   {
+    "start": 17.39,
+    "end": 17.79,
+    "word": " I'm",
+    "prob": 0.18
+   },
+   {
+    "start": 17.79,
+    "end": 17.79,
+    "word": " not",
+    "prob": 0.04
+   },
+   {
+    "start": 17.79,
+    "end": 17.79,
+    "word": " going",
+    "prob": 0.0
+   },
+   {
+    "start": 17.79,
+    "end": 17.79,
+    "word": " to",
+    "prob": 0.86
+   },
+   {
+    "start": 17.79,
+    "end": 17.91,
+    "word": " get",
+    "prob": 0.17
+   },
+   {
+    "start": 17.91,
+    "end": 18.49,
+    "word": " banned",
+    "prob": 0.44
+   },
+   {
+    "start": 18.49,
+    "end": 18.69,
+    "word": " when",
+    "prob": 0.18
+   },
+   {
+    "start": 18.69,
+    "end": 19.03,
+    "word": " mothers",
+    "prob": 0.3
+   },
+   {
+    "start": 19.03,
+    "end": 19.25,
+    "word": " like",
+    "prob": 0.91
+   },
+   {
+    "start": 19.25,
+    "end": 19.45,
+    "word": " you",
+    "prob": 0.7
+   },
+   {
+    "start": 19.45,
+    "end": 19.57,
+    "word": " are.",
+    "prob": 0.98
+   },
+   {
+    "start": 19.97,
+    "end": 20.37,
+    "word": " I'm",
+    "prob": 0.82
+   },
+   {
+    "start": 20.37,
+    "end": 20.59,
+    "word": " mothers",
+    "prob": 0.42
+   },
+   {
+    "start": 20.59,
+    "end": 20.85,
+    "word": " like",
+    "prob": 0.86
+   },
+   {
+    "start": 20.85,
+    "end": 20.97,
+    "word": " you're",
+    "prob": 0.95
+   },
+   {
+    "start": 20.97,
+    "end": 21.07,
+    "word": " getting",
+    "prob": 0.99
+   },
+   {
+    "start": 21.07,
+    "end": 21.33,
+    "word": " banned.",
+    "prob": 1.0
+   },
+   {
+    "start": 28.5,
+    "end": 28.9,
+    "word": " I",
+    "prob": 0.4
+   },
+   {
+    "start": 28.9,
+    "end": 29.1,
+    "word": " can't",
+    "prob": 0.98
+   },
+   {
+    "start": 29.1,
+    "end": 29.14,
+    "word": " wait",
+    "prob": 0.97
+   },
+   {
+    "start": 29.14,
+    "end": 29.24,
+    "word": " to",
+    "prob": 0.77
+   },
+   {
+    "start": 29.24,
+    "end": 29.34,
+    "word": " get",
+    "prob": 0.9
+   },
+   {
+    "start": 29.34,
+    "end": 29.46,
+    "word": " this",
+    "prob": 0.93
+   },
+   {
+    "start": 29.46,
+    "end": 29.58,
+    "word": " kid",
+    "prob": 0.91
+   },
+   {
+    "start": 29.58,
+    "end": 29.86,
+    "word": " fucking",
+    "prob": 0.96
+   },
+   {
+    "start": 29.86,
+    "end": 29.98,
+    "word": " banned.",
+    "prob": 0.03
+   }
+  ]
+ }
+]

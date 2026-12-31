@@ -1,0 +1,760 @@
+[
+ {
+  "start": 0.0,
+  "end": 48.83,
+  "text": "and I was trying to get it fitted. Okay, I bought a new watch. Do you guys want to see it? Wait, do you guys want to see it? I bought a new watch. Alright, fucking, I'll go get it. Hold up. Back in Dallas, still in the same shirt. Yikes. Nice little chocolate? Oh shit. Focus. Focus. Nice little chocolate day. Nice little chocolate day. Not a bad shot at all. Not a bad shot at all. Don't fuck with it. It's pretty. Hey, it's my first. It's my first",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.14,
+    "word": " and",
+    "prob": 0.3
+   },
+   {
+    "start": 0.14,
+    "end": 0.2,
+    "word": " I",
+    "prob": 0.91
+   },
+   {
+    "start": 0.2,
+    "end": 0.3,
+    "word": " was",
+    "prob": 0.99
+   },
+   {
+    "start": 0.3,
+    "end": 0.42,
+    "word": " trying",
+    "prob": 0.93
+   },
+   {
+    "start": 0.42,
+    "end": 0.5,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 0.5,
+    "end": 0.64,
+    "word": " get",
+    "prob": 1.0
+   },
+   {
+    "start": 0.64,
+    "end": 0.7,
+    "word": " it",
+    "prob": 0.99
+   },
+   {
+    "start": 0.7,
+    "end": 0.92,
+    "word": " fitted.",
+    "prob": 1.0
+   },
+   {
+    "start": 1.38,
+    "end": 1.54,
+    "word": " Okay,",
+    "prob": 0.7
+   },
+   {
+    "start": 1.74,
+    "end": 1.78,
+    "word": " I",
+    "prob": 0.96
+   },
+   {
+    "start": 1.78,
+    "end": 1.98,
+    "word": " bought",
+    "prob": 0.94
+   },
+   {
+    "start": 1.98,
+    "end": 2.24,
+    "word": " a",
+    "prob": 0.32
+   },
+   {
+    "start": 2.24,
+    "end": 2.92,
+    "word": " new",
+    "prob": 0.53
+   },
+   {
+    "start": 2.92,
+    "end": 3.12,
+    "word": " watch.",
+    "prob": 0.97
+   },
+   {
+    "start": 3.26,
+    "end": 3.32,
+    "word": " Do",
+    "prob": 0.86
+   },
+   {
+    "start": 3.32,
+    "end": 3.36,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 3.36,
+    "end": 3.46,
+    "word": " guys",
+    "prob": 0.99
+   },
+   {
+    "start": 3.46,
+    "end": 3.56,
+    "word": " want",
+    "prob": 0.42
+   },
+   {
+    "start": 3.56,
+    "end": 3.62,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 3.62,
+    "end": 3.78,
+    "word": " see",
+    "prob": 1.0
+   },
+   {
+    "start": 3.78,
+    "end": 3.92,
+    "word": " it?",
+    "prob": 0.99
+   },
+   {
+    "start": 5.16,
+    "end": 5.48,
+    "word": " Wait,",
+    "prob": 0.61
+   },
+   {
+    "start": 5.6,
+    "end": 5.68,
+    "word": " do",
+    "prob": 0.94
+   },
+   {
+    "start": 5.68,
+    "end": 5.72,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 5.72,
+    "end": 5.8,
+    "word": " guys",
+    "prob": 1.0
+   },
+   {
+    "start": 5.8,
+    "end": 5.88,
+    "word": " want",
+    "prob": 0.92
+   },
+   {
+    "start": 5.88,
+    "end": 5.96,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 5.96,
+    "end": 6.12,
+    "word": " see",
+    "prob": 1.0
+   },
+   {
+    "start": 6.12,
+    "end": 6.26,
+    "word": " it?",
+    "prob": 1.0
+   },
+   {
+    "start": 6.96,
+    "end": 7.06,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 7.06,
+    "end": 7.26,
+    "word": " bought",
+    "prob": 0.99
+   },
+   {
+    "start": 7.26,
+    "end": 7.4,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 7.4,
+    "end": 7.52,
+    "word": " new",
+    "prob": 1.0
+   },
+   {
+    "start": 7.52,
+    "end": 7.84,
+    "word": " watch.",
+    "prob": 0.99
+   },
+   {
+    "start": 9.34,
+    "end": 9.66,
+    "word": " Alright,",
+    "prob": 0.51
+   },
+   {
+    "start": 9.76,
+    "end": 9.84,
+    "word": " fucking,",
+    "prob": 0.17
+   },
+   {
+    "start": 9.96,
+    "end": 9.98,
+    "word": " I'll",
+    "prob": 0.98
+   },
+   {
+    "start": 9.98,
+    "end": 10.06,
+    "word": " go",
+    "prob": 0.98
+   },
+   {
+    "start": 10.06,
+    "end": 10.18,
+    "word": " get",
+    "prob": 1.0
+   },
+   {
+    "start": 10.18,
+    "end": 10.26,
+    "word": " it.",
+    "prob": 1.0
+   },
+   {
+    "start": 10.34,
+    "end": 10.38,
+    "word": " Hold",
+    "prob": 0.3
+   },
+   {
+    "start": 10.38,
+    "end": 10.48,
+    "word": " up.",
+    "prob": 0.56
+   },
+   {
+    "start": 22.24,
+    "end": 22.56,
+    "word": " Back",
+    "prob": 0.64
+   },
+   {
+    "start": 22.56,
+    "end": 22.74,
+    "word": " in",
+    "prob": 0.9
+   },
+   {
+    "start": 22.74,
+    "end": 22.98,
+    "word": " Dallas,",
+    "prob": 1.0
+   },
+   {
+    "start": 23.64,
+    "end": 23.76,
+    "word": " still",
+    "prob": 0.98
+   },
+   {
+    "start": 23.76,
+    "end": 23.94,
+    "word": " in",
+    "prob": 0.98
+   },
+   {
+    "start": 23.94,
+    "end": 24.06,
+    "word": " the",
+    "prob": 0.76
+   },
+   {
+    "start": 24.06,
+    "end": 24.3,
+    "word": " same",
+    "prob": 0.58
+   },
+   {
+    "start": 24.3,
+    "end": 24.6,
+    "word": " shirt.",
+    "prob": 0.69
+   },
+   {
+    "start": 24.98,
+    "end": 25.18,
+    "word": " Yikes.",
+    "prob": 0.97
+   },
+   {
+    "start": 28.81,
+    "end": 28.95,
+    "word": " Nice",
+    "prob": 0.56
+   },
+   {
+    "start": 28.95,
+    "end": 29.09,
+    "word": " little",
+    "prob": 0.96
+   },
+   {
+    "start": 29.09,
+    "end": 29.33,
+    "word": " chocolate?",
+    "prob": 0.98
+   },
+   {
+    "start": 32.08,
+    "end": 32.4,
+    "word": " Oh",
+    "prob": 0.68
+   },
+   {
+    "start": 32.4,
+    "end": 32.58,
+    "word": " shit.",
+    "prob": 0.76
+   },
+   {
+    "start": 32.78,
+    "end": 32.82,
+    "word": " Focus.",
+    "prob": 0.91
+   },
+   {
+    "start": 34.26,
+    "end": 34.58,
+    "word": " Focus.",
+    "prob": 0.96
+   },
+   {
+    "start": 37.09,
+    "end": 37.15,
+    "word": " Nice",
+    "prob": 0.77
+   },
+   {
+    "start": 37.15,
+    "end": 37.33,
+    "word": " little",
+    "prob": 0.99
+   },
+   {
+    "start": 37.33,
+    "end": 37.63,
+    "word": " chocolate",
+    "prob": 0.99
+   },
+   {
+    "start": 37.63,
+    "end": 37.99,
+    "word": " day.",
+    "prob": 0.62
+   },
+   {
+    "start": 39.23,
+    "end": 39.55,
+    "word": " Nice",
+    "prob": 0.98
+   },
+   {
+    "start": 39.55,
+    "end": 39.79,
+    "word": " little",
+    "prob": 0.99
+   },
+   {
+    "start": 39.79,
+    "end": 39.99,
+    "word": " chocolate",
+    "prob": 0.99
+   },
+   {
+    "start": 39.99,
+    "end": 40.39,
+    "word": " day.",
+    "prob": 0.99
+   },
+   {
+    "start": 40.55,
+    "end": 40.63,
+    "word": " Not",
+    "prob": 0.9
+   },
+   {
+    "start": 40.63,
+    "end": 40.73,
+    "word": " a",
+    "prob": 0.83
+   },
+   {
+    "start": 40.73,
+    "end": 40.83,
+    "word": " bad",
+    "prob": 0.98
+   },
+   {
+    "start": 40.83,
+    "end": 40.99,
+    "word": " shot",
+    "prob": 0.93
+   },
+   {
+    "start": 40.99,
+    "end": 41.17,
+    "word": " at",
+    "prob": 0.99
+   },
+   {
+    "start": 41.17,
+    "end": 41.35,
+    "word": " all.",
+    "prob": 0.98
+   },
+   {
+    "start": 41.55,
+    "end": 41.65,
+    "word": " Not",
+    "prob": 0.98
+   },
+   {
+    "start": 41.65,
+    "end": 41.71,
+    "word": " a",
+    "prob": 0.93
+   },
+   {
+    "start": 41.71,
+    "end": 41.83,
+    "word": " bad",
+    "prob": 1.0
+   },
+   {
+    "start": 41.83,
+    "end": 41.99,
+    "word": " shot",
+    "prob": 1.0
+   },
+   {
+    "start": 41.99,
+    "end": 42.13,
+    "word": " at",
+    "prob": 0.99
+   },
+   {
+    "start": 42.13,
+    "end": 42.31,
+    "word": " all.",
+    "prob": 0.99
+   },
+   {
+    "start": 43.63,
+    "end": 43.95,
+    "word": " Don't",
+    "prob": 0.77
+   },
+   {
+    "start": 43.95,
+    "end": 44.09,
+    "word": " fuck",
+    "prob": 0.98
+   },
+   {
+    "start": 44.09,
+    "end": 44.31,
+    "word": " with",
+    "prob": 1.0
+   },
+   {
+    "start": 44.31,
+    "end": 44.43,
+    "word": " it.",
+    "prob": 1.0
+   },
+   {
+    "start": 46.77,
+    "end": 46.91,
+    "word": " It's",
+    "prob": 0.93
+   },
+   {
+    "start": 46.91,
+    "end": 46.99,
+    "word": " pretty.",
+    "prob": 0.72
+   },
+   {
+    "start": 47.17,
+    "end": 47.21,
+    "word": " Hey,",
+    "prob": 0.83
+   },
+   {
+    "start": 47.81,
+    "end": 47.95,
+    "word": " it's",
+    "prob": 0.81
+   },
+   {
+    "start": 47.95,
+    "end": 48.07,
+    "word": " my",
+    "prob": 0.99
+   },
+   {
+    "start": 48.07,
+    "end": 48.29,
+    "word": " first.",
+    "prob": 0.99
+   },
+   {
+    "start": 48.45,
+    "end": 48.55,
+    "word": " It's",
+    "prob": 0.99
+   },
+   {
+    "start": 48.55,
+    "end": 48.69,
+    "word": " my",
+    "prob": 1.0
+   },
+   {
+    "start": 48.69,
+    "end": 48.83,
+    "word": " first",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 48.83,
+  "end": 58.95,
+  "text": "Daytona, so I was like, fuck you. I was like, bro, let me put it next to my shotgun right next to me. I'm happy to see you again. And my bulletproof vest.",
+  "words": [
+   {
+    "start": 48.83,
+    "end": 49.29,
+    "word": " Daytona,",
+    "prob": 0.0
+   },
+   {
+    "start": 49.29,
+    "end": 49.43,
+    "word": " so",
+    "prob": 0.53
+   },
+   {
+    "start": 49.43,
+    "end": 49.53,
+    "word": " I",
+    "prob": 0.94
+   },
+   {
+    "start": 49.53,
+    "end": 49.53,
+    "word": " was",
+    "prob": 0.96
+   },
+   {
+    "start": 49.53,
+    "end": 49.63,
+    "word": " like,",
+    "prob": 0.98
+   },
+   {
+    "start": 49.65,
+    "end": 49.81,
+    "word": " fuck",
+    "prob": 0.45
+   },
+   {
+    "start": 49.81,
+    "end": 49.95,
+    "word": " you.",
+    "prob": 0.79
+   },
+   {
+    "start": 50.37,
+    "end": 50.37,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 50.37,
+    "end": 51.13,
+    "word": " was",
+    "prob": 1.0
+   },
+   {
+    "start": 51.13,
+    "end": 51.25,
+    "word": " like,",
+    "prob": 0.99
+   },
+   {
+    "start": 51.29,
+    "end": 51.49,
+    "word": " bro,",
+    "prob": 0.57
+   },
+   {
+    "start": 51.89,
+    "end": 53.15,
+    "word": " let",
+    "prob": 0.72
+   },
+   {
+    "start": 53.15,
+    "end": 53.15,
+    "word": " me",
+    "prob": 0.61
+   },
+   {
+    "start": 53.15,
+    "end": 53.89,
+    "word": " put",
+    "prob": 0.99
+   },
+   {
+    "start": 53.89,
+    "end": 53.97,
+    "word": " it",
+    "prob": 0.78
+   },
+   {
+    "start": 53.97,
+    "end": 54.15,
+    "word": " next",
+    "prob": 0.99
+   },
+   {
+    "start": 54.15,
+    "end": 54.35,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 54.35,
+    "end": 54.51,
+    "word": " my",
+    "prob": 1.0
+   },
+   {
+    "start": 54.51,
+    "end": 55.09,
+    "word": " shotgun",
+    "prob": 0.99
+   },
+   {
+    "start": 55.09,
+    "end": 55.41,
+    "word": " right",
+    "prob": 0.74
+   },
+   {
+    "start": 55.41,
+    "end": 55.73,
+    "word": " next",
+    "prob": 0.68
+   },
+   {
+    "start": 55.73,
+    "end": 55.93,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 55.93,
+    "end": 56.05,
+    "word": " me.",
+    "prob": 0.93
+   },
+   {
+    "start": 56.31,
+    "end": 56.71,
+    "word": " I'm",
+    "prob": 0.42
+   },
+   {
+    "start": 56.71,
+    "end": 57.05,
+    "word": " happy",
+    "prob": 0.92
+   },
+   {
+    "start": 57.05,
+    "end": 57.29,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 57.29,
+    "end": 57.49,
+    "word": " see",
+    "prob": 1.0
+   },
+   {
+    "start": 57.49,
+    "end": 57.67,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 57.67,
+    "end": 57.83,
+    "word": " again.",
+    "prob": 0.55
+   },
+   {
+    "start": 57.83,
+    "end": 57.95,
+    "word": " And",
+    "prob": 0.48
+   },
+   {
+    "start": 57.95,
+    "end": 58.07,
+    "word": " my",
+    "prob": 0.98
+   },
+   {
+    "start": 58.07,
+    "end": 58.53,
+    "word": " bulletproof",
+    "prob": 0.49
+   },
+   {
+    "start": 58.53,
+    "end": 58.95,
+    "word": " vest.",
+    "prob": 0.97
+   }
+  ]
+ }
+]

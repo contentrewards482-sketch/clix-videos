@@ -1,0 +1,111 @@
+[
+ {
+  "start": 0.0,
+  "end": 6.78,
+  "text": "Trippy, uh-huh, uh-huh, move your hair, show the, uh, show the dreaming, sorry, uh-huh.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.32,
+    "word": " Trippy,",
+    "prob": 0.47
+   },
+   {
+    "start": 0.74,
+    "end": 1.52,
+    "word": " uh",
+    "prob": 0.73
+   },
+   {
+    "start": 1.52,
+    "end": 1.72,
+    "word": "-huh,",
+    "prob": 0.81
+   },
+   {
+    "start": 2.02,
+    "end": 2.32,
+    "word": " uh",
+    "prob": 0.78
+   },
+   {
+    "start": 2.32,
+    "end": 2.56,
+    "word": "-huh,",
+    "prob": 0.99
+   },
+   {
+    "start": 2.78,
+    "end": 3.02,
+    "word": " move",
+    "prob": 0.78
+   },
+   {
+    "start": 3.02,
+    "end": 3.16,
+    "word": " your",
+    "prob": 0.99
+   },
+   {
+    "start": 3.16,
+    "end": 3.3,
+    "word": " hair,",
+    "prob": 0.97
+   },
+   {
+    "start": 3.44,
+    "end": 3.48,
+    "word": " show",
+    "prob": 0.53
+   },
+   {
+    "start": 3.48,
+    "end": 3.82,
+    "word": " the,",
+    "prob": 0.81
+   },
+   {
+    "start": 3.9,
+    "end": 4.12,
+    "word": " uh,",
+    "prob": 0.46
+   },
+   {
+    "start": 4.28,
+    "end": 4.3,
+    "word": " show",
+    "prob": 0.62
+   },
+   {
+    "start": 4.3,
+    "end": 4.44,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 4.44,
+    "end": 4.92,
+    "word": " dreaming,",
+    "prob": 0.13
+   },
+   {
+    "start": 5.32,
+    "end": 5.52,
+    "word": " sorry,",
+    "prob": 0.85
+   },
+   {
+    "start": 6.06,
+    "end": 6.46,
+    "word": " uh",
+    "prob": 0.92
+   },
+   {
+    "start": 6.46,
+    "end": 6.78,
+    "word": "-huh.",
+    "prob": 0.99
+   }
+  ]
+ }
+]

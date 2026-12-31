@@ -1,0 +1,971 @@
+[
+ {
+  "start": 0.0,
+  "end": 26.54,
+  "text": "cold. Okay, okay. Dude, these next couple of days, Clixmith starts in two fucking days. Who is ready? Who is ready? I'm looking for, nobody's just went out. I hope everyone has a great Monday. I'm looking for 20 people that are in college, that are in debt, that need help paying their college tuition.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.26,
+    "word": " cold.",
+    "prob": 0.0
+   },
+   {
+    "start": 0.54,
+    "end": 1.04,
+    "word": " Okay,",
+    "prob": 0.71
+   },
+   {
+    "start": 1.2,
+    "end": 1.42,
+    "word": " okay.",
+    "prob": 0.9
+   },
+   {
+    "start": 1.72,
+    "end": 2.24,
+    "word": " Dude,",
+    "prob": 0.54
+   },
+   {
+    "start": 2.72,
+    "end": 3.16,
+    "word": " these",
+    "prob": 0.91
+   },
+   {
+    "start": 3.16,
+    "end": 3.42,
+    "word": " next",
+    "prob": 1.0
+   },
+   {
+    "start": 3.42,
+    "end": 3.7,
+    "word": " couple",
+    "prob": 1.0
+   },
+   {
+    "start": 3.7,
+    "end": 3.8,
+    "word": " of",
+    "prob": 0.65
+   },
+   {
+    "start": 3.8,
+    "end": 3.92,
+    "word": " days,",
+    "prob": 0.99
+   },
+   {
+    "start": 4.18,
+    "end": 4.6,
+    "word": " Clixmith",
+    "prob": 0.11
+   },
+   {
+    "start": 4.6,
+    "end": 5.02,
+    "word": " starts",
+    "prob": 0.97
+   },
+   {
+    "start": 5.02,
+    "end": 5.78,
+    "word": " in",
+    "prob": 0.98
+   },
+   {
+    "start": 5.78,
+    "end": 6.26,
+    "word": " two",
+    "prob": 0.9
+   },
+   {
+    "start": 6.26,
+    "end": 7.22,
+    "word": " fucking",
+    "prob": 0.95
+   },
+   {
+    "start": 7.22,
+    "end": 7.46,
+    "word": " days.",
+    "prob": 1.0
+   },
+   {
+    "start": 8.06,
+    "end": 8.28,
+    "word": " Who",
+    "prob": 0.98
+   },
+   {
+    "start": 8.28,
+    "end": 8.74,
+    "word": " is",
+    "prob": 1.0
+   },
+   {
+    "start": 8.74,
+    "end": 9.1,
+    "word": " ready?",
+    "prob": 0.99
+   },
+   {
+    "start": 10.1,
+    "end": 10.22,
+    "word": " Who",
+    "prob": 0.97
+   },
+   {
+    "start": 10.22,
+    "end": 10.56,
+    "word": " is",
+    "prob": 1.0
+   },
+   {
+    "start": 10.56,
+    "end": 10.98,
+    "word": " ready?",
+    "prob": 1.0
+   },
+   {
+    "start": 11.92,
+    "end": 12.38,
+    "word": " I'm",
+    "prob": 0.99
+   },
+   {
+    "start": 12.38,
+    "end": 13.02,
+    "word": " looking",
+    "prob": 1.0
+   },
+   {
+    "start": 13.02,
+    "end": 13.4,
+    "word": " for,",
+    "prob": 0.88
+   },
+   {
+    "start": 13.54,
+    "end": 13.94,
+    "word": " nobody's",
+    "prob": 0.45
+   },
+   {
+    "start": 13.94,
+    "end": 14.02,
+    "word": " just",
+    "prob": 1.0
+   },
+   {
+    "start": 14.02,
+    "end": 14.18,
+    "word": " went",
+    "prob": 0.95
+   },
+   {
+    "start": 14.18,
+    "end": 14.36,
+    "word": " out.",
+    "prob": 1.0
+   },
+   {
+    "start": 15.08,
+    "end": 15.12,
+    "word": " I",
+    "prob": 0.92
+   },
+   {
+    "start": 15.12,
+    "end": 15.22,
+    "word": " hope",
+    "prob": 0.99
+   },
+   {
+    "start": 15.22,
+    "end": 15.52,
+    "word": " everyone",
+    "prob": 0.97
+   },
+   {
+    "start": 15.52,
+    "end": 15.68,
+    "word": " has",
+    "prob": 0.96
+   },
+   {
+    "start": 15.68,
+    "end": 15.8,
+    "word": " a",
+    "prob": 1.0
+   },
+   {
+    "start": 15.8,
+    "end": 15.98,
+    "word": " great",
+    "prob": 1.0
+   },
+   {
+    "start": 15.98,
+    "end": 16.24,
+    "word": " Monday.",
+    "prob": 0.98
+   },
+   {
+    "start": 17.68,
+    "end": 18.28,
+    "word": " I'm",
+    "prob": 0.99
+   },
+   {
+    "start": 18.28,
+    "end": 18.48,
+    "word": " looking",
+    "prob": 1.0
+   },
+   {
+    "start": 18.48,
+    "end": 19.22,
+    "word": " for",
+    "prob": 1.0
+   },
+   {
+    "start": 19.22,
+    "end": 19.76,
+    "word": " 20",
+    "prob": 0.96
+   },
+   {
+    "start": 19.76,
+    "end": 20.36,
+    "word": " people",
+    "prob": 1.0
+   },
+   {
+    "start": 20.36,
+    "end": 21.04,
+    "word": " that",
+    "prob": 0.99
+   },
+   {
+    "start": 21.04,
+    "end": 21.16,
+    "word": " are",
+    "prob": 1.0
+   },
+   {
+    "start": 21.16,
+    "end": 21.36,
+    "word": " in",
+    "prob": 1.0
+   },
+   {
+    "start": 21.36,
+    "end": 21.7,
+    "word": " college,",
+    "prob": 1.0
+   },
+   {
+    "start": 22.14,
+    "end": 22.36,
+    "word": " that",
+    "prob": 1.0
+   },
+   {
+    "start": 22.36,
+    "end": 22.46,
+    "word": " are",
+    "prob": 0.98
+   },
+   {
+    "start": 22.46,
+    "end": 22.66,
+    "word": " in",
+    "prob": 0.99
+   },
+   {
+    "start": 22.66,
+    "end": 22.96,
+    "word": " debt,",
+    "prob": 1.0
+   },
+   {
+    "start": 23.5,
+    "end": 23.7,
+    "word": " that",
+    "prob": 1.0
+   },
+   {
+    "start": 23.7,
+    "end": 23.96,
+    "word": " need",
+    "prob": 1.0
+   },
+   {
+    "start": 23.96,
+    "end": 24.36,
+    "word": " help",
+    "prob": 1.0
+   },
+   {
+    "start": 24.36,
+    "end": 25.34,
+    "word": " paying",
+    "prob": 0.76
+   },
+   {
+    "start": 25.34,
+    "end": 25.86,
+    "word": " their",
+    "prob": 1.0
+   },
+   {
+    "start": 25.86,
+    "end": 26.16,
+    "word": " college",
+    "prob": 1.0
+   },
+   {
+    "start": 26.16,
+    "end": 26.54,
+    "word": " tuition.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 29.16,
+  "end": 56.46,
+  "text": "Because the first day of Clixmith, the first day of Clixmith starting this Wednesday, we're going to do a little scavenger. We're going to do a little scavenger hunt and a discord call with your cameras on to pay for one of your guys college tuition. So listen, if you guys are in college, I want to help as many of you guys I could join the Clix discord. It's like 200,000 members join there and type in the general chat. And once you've done the chat, someone's going to touch you.",
+  "words": [
+   {
+    "start": 29.16,
+    "end": 29.6,
+    "word": " Because",
+    "prob": 0.16
+   },
+   {
+    "start": 29.6,
+    "end": 30.04,
+    "word": " the",
+    "prob": 0.9
+   },
+   {
+    "start": 30.04,
+    "end": 30.32,
+    "word": " first",
+    "prob": 0.99
+   },
+   {
+    "start": 30.32,
+    "end": 30.5,
+    "word": " day",
+    "prob": 1.0
+   },
+   {
+    "start": 30.5,
+    "end": 30.6,
+    "word": " of",
+    "prob": 0.99
+   },
+   {
+    "start": 30.6,
+    "end": 31.02,
+    "word": " Clixmith,",
+    "prob": 0.11
+   },
+   {
+    "start": 31.26,
+    "end": 31.84,
+    "word": " the",
+    "prob": 0.97
+   },
+   {
+    "start": 31.84,
+    "end": 32.18,
+    "word": " first",
+    "prob": 0.99
+   },
+   {
+    "start": 32.18,
+    "end": 32.58,
+    "word": " day",
+    "prob": 0.99
+   },
+   {
+    "start": 32.58,
+    "end": 32.76,
+    "word": " of",
+    "prob": 0.99
+   },
+   {
+    "start": 32.76,
+    "end": 33.18,
+    "word": " Clixmith",
+    "prob": 0.96
+   },
+   {
+    "start": 33.18,
+    "end": 33.42,
+    "word": " starting",
+    "prob": 0.82
+   },
+   {
+    "start": 33.42,
+    "end": 33.72,
+    "word": " this",
+    "prob": 0.99
+   },
+   {
+    "start": 33.72,
+    "end": 34.12,
+    "word": " Wednesday,",
+    "prob": 1.0
+   },
+   {
+    "start": 34.82,
+    "end": 35.14,
+    "word": " we're",
+    "prob": 0.99
+   },
+   {
+    "start": 35.14,
+    "end": 35.22,
+    "word": " going",
+    "prob": 0.4
+   },
+   {
+    "start": 35.22,
+    "end": 35.32,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 35.32,
+    "end": 35.5,
+    "word": " do",
+    "prob": 0.99
+   },
+   {
+    "start": 35.5,
+    "end": 35.62,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 35.62,
+    "end": 35.78,
+    "word": " little",
+    "prob": 1.0
+   },
+   {
+    "start": 35.78,
+    "end": 36.4,
+    "word": " scavenger.",
+    "prob": 0.96
+   },
+   {
+    "start": 36.42,
+    "end": 36.54,
+    "word": " We're",
+    "prob": 0.99
+   },
+   {
+    "start": 36.54,
+    "end": 36.68,
+    "word": " going",
+    "prob": 0.96
+   },
+   {
+    "start": 36.68,
+    "end": 36.68,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 36.68,
+    "end": 36.78,
+    "word": " do",
+    "prob": 0.99
+   },
+   {
+    "start": 36.78,
+    "end": 36.82,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 36.82,
+    "end": 36.96,
+    "word": " little",
+    "prob": 1.0
+   },
+   {
+    "start": 36.96,
+    "end": 37.56,
+    "word": " scavenger",
+    "prob": 1.0
+   },
+   {
+    "start": 37.56,
+    "end": 37.7,
+    "word": " hunt",
+    "prob": 0.91
+   },
+   {
+    "start": 37.7,
+    "end": 38.1,
+    "word": " and",
+    "prob": 0.36
+   },
+   {
+    "start": 38.1,
+    "end": 38.16,
+    "word": " a",
+    "prob": 0.98
+   },
+   {
+    "start": 38.16,
+    "end": 38.4,
+    "word": " discord",
+    "prob": 0.51
+   },
+   {
+    "start": 38.4,
+    "end": 38.7,
+    "word": " call",
+    "prob": 0.92
+   },
+   {
+    "start": 38.7,
+    "end": 38.84,
+    "word": " with",
+    "prob": 0.99
+   },
+   {
+    "start": 38.84,
+    "end": 38.94,
+    "word": " your",
+    "prob": 1.0
+   },
+   {
+    "start": 38.94,
+    "end": 39.28,
+    "word": " cameras",
+    "prob": 0.95
+   },
+   {
+    "start": 39.28,
+    "end": 39.54,
+    "word": " on",
+    "prob": 0.99
+   },
+   {
+    "start": 39.54,
+    "end": 40.02,
+    "word": " to",
+    "prob": 0.89
+   },
+   {
+    "start": 40.02,
+    "end": 40.24,
+    "word": " pay",
+    "prob": 0.99
+   },
+   {
+    "start": 40.24,
+    "end": 40.52,
+    "word": " for",
+    "prob": 1.0
+   },
+   {
+    "start": 40.52,
+    "end": 40.72,
+    "word": " one",
+    "prob": 0.6
+   },
+   {
+    "start": 40.72,
+    "end": 40.82,
+    "word": " of",
+    "prob": 0.99
+   },
+   {
+    "start": 40.82,
+    "end": 40.9,
+    "word": " your",
+    "prob": 0.99
+   },
+   {
+    "start": 40.9,
+    "end": 41.22,
+    "word": " guys",
+    "prob": 0.81
+   },
+   {
+    "start": 41.22,
+    "end": 41.56,
+    "word": " college",
+    "prob": 0.77
+   },
+   {
+    "start": 41.56,
+    "end": 42.0,
+    "word": " tuition.",
+    "prob": 0.68
+   },
+   {
+    "start": 42.38,
+    "end": 42.44,
+    "word": " So",
+    "prob": 0.95
+   },
+   {
+    "start": 42.44,
+    "end": 43.12,
+    "word": " listen,",
+    "prob": 0.81
+   },
+   {
+    "start": 43.44,
+    "end": 43.78,
+    "word": " if",
+    "prob": 0.97
+   },
+   {
+    "start": 43.78,
+    "end": 43.92,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 43.92,
+    "end": 44.0,
+    "word": " guys",
+    "prob": 0.8
+   },
+   {
+    "start": 44.0,
+    "end": 44.12,
+    "word": " are",
+    "prob": 0.84
+   },
+   {
+    "start": 44.12,
+    "end": 44.2,
+    "word": " in",
+    "prob": 0.81
+   },
+   {
+    "start": 44.2,
+    "end": 44.48,
+    "word": " college,",
+    "prob": 0.99
+   },
+   {
+    "start": 44.48,
+    "end": 45.06,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 45.06,
+    "end": 45.22,
+    "word": " want",
+    "prob": 0.98
+   },
+   {
+    "start": 45.22,
+    "end": 45.38,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 45.38,
+    "end": 45.56,
+    "word": " help",
+    "prob": 1.0
+   },
+   {
+    "start": 45.56,
+    "end": 45.72,
+    "word": " as",
+    "prob": 0.84
+   },
+   {
+    "start": 45.72,
+    "end": 45.88,
+    "word": " many",
+    "prob": 1.0
+   },
+   {
+    "start": 45.88,
+    "end": 46.04,
+    "word": " of",
+    "prob": 0.99
+   },
+   {
+    "start": 46.04,
+    "end": 46.12,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 46.12,
+    "end": 46.26,
+    "word": " guys",
+    "prob": 0.98
+   },
+   {
+    "start": 46.26,
+    "end": 46.4,
+    "word": " I",
+    "prob": 0.67
+   },
+   {
+    "start": 46.4,
+    "end": 46.62,
+    "word": " could",
+    "prob": 1.0
+   },
+   {
+    "start": 46.62,
+    "end": 47.38,
+    "word": " join",
+    "prob": 0.92
+   },
+   {
+    "start": 47.38,
+    "end": 48.0,
+    "word": " the",
+    "prob": 0.95
+   },
+   {
+    "start": 48.0,
+    "end": 48.58,
+    "word": " Clix",
+    "prob": 0.54
+   },
+   {
+    "start": 48.58,
+    "end": 48.88,
+    "word": " discord.",
+    "prob": 0.73
+   },
+   {
+    "start": 49.08,
+    "end": 49.12,
+    "word": " It's",
+    "prob": 0.99
+   },
+   {
+    "start": 49.12,
+    "end": 49.24,
+    "word": " like",
+    "prob": 0.42
+   },
+   {
+    "start": 49.24,
+    "end": 49.6,
+    "word": " 200",
+    "prob": 0.94
+   },
+   {
+    "start": 49.6,
+    "end": 50.22,
+    "word": ",000",
+    "prob": 0.98
+   },
+   {
+    "start": 50.22,
+    "end": 50.62,
+    "word": " members",
+    "prob": 0.99
+   },
+   {
+    "start": 50.62,
+    "end": 51.3,
+    "word": " join",
+    "prob": 0.74
+   },
+   {
+    "start": 51.3,
+    "end": 51.64,
+    "word": " there",
+    "prob": 0.82
+   },
+   {
+    "start": 51.64,
+    "end": 52.02,
+    "word": " and",
+    "prob": 0.98
+   },
+   {
+    "start": 52.02,
+    "end": 52.36,
+    "word": " type",
+    "prob": 0.98
+   },
+   {
+    "start": 52.36,
+    "end": 52.68,
+    "word": " in",
+    "prob": 1.0
+   },
+   {
+    "start": 52.68,
+    "end": 52.78,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 52.78,
+    "end": 53.24,
+    "word": " general",
+    "prob": 0.98
+   },
+   {
+    "start": 53.24,
+    "end": 53.54,
+    "word": " chat.",
+    "prob": 0.96
+   },
+   {
+    "start": 54.28,
+    "end": 54.3,
+    "word": " And",
+    "prob": 0.99
+   },
+   {
+    "start": 54.3,
+    "end": 54.46,
+    "word": " once",
+    "prob": 0.99
+   },
+   {
+    "start": 54.46,
+    "end": 54.66,
+    "word": " you've",
+    "prob": 0.79
+   },
+   {
+    "start": 54.66,
+    "end": 54.74,
+    "word": " done",
+    "prob": 0.69
+   },
+   {
+    "start": 54.74,
+    "end": 54.88,
+    "word": " the",
+    "prob": 0.46
+   },
+   {
+    "start": 54.88,
+    "end": 55.1,
+    "word": " chat,",
+    "prob": 0.99
+   },
+   {
+    "start": 55.38,
+    "end": 55.96,
+    "word": " someone's",
+    "prob": 0.9
+   },
+   {
+    "start": 55.96,
+    "end": 56.04,
+    "word": " going",
+    "prob": 0.85
+   },
+   {
+    "start": 56.04,
+    "end": 56.12,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 56.12,
+    "end": 56.26,
+    "word": " touch",
+    "prob": 0.97
+   },
+   {
+    "start": 56.26,
+    "end": 56.46,
+    "word": " you.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 56.84,
+  "end": 59.7,
+  "text": "Yachty's probably going to hit you up, bruh. Non-college.",
+  "words": [
+   {
+    "start": 56.84,
+    "end": 57.16,
+    "word": " Yachty's",
+    "prob": 0.46
+   },
+   {
+    "start": 57.16,
+    "end": 57.32,
+    "word": " probably",
+    "prob": 0.96
+   },
+   {
+    "start": 57.32,
+    "end": 57.48,
+    "word": " going",
+    "prob": 0.08
+   },
+   {
+    "start": 57.48,
+    "end": 57.56,
+    "word": " to",
+    "prob": 0.93
+   },
+   {
+    "start": 57.56,
+    "end": 58.42,
+    "word": " hit",
+    "prob": 0.35
+   },
+   {
+    "start": 58.42,
+    "end": 58.54,
+    "word": " you",
+    "prob": 0.97
+   },
+   {
+    "start": 58.54,
+    "end": 58.64,
+    "word": " up,",
+    "prob": 0.96
+   },
+   {
+    "start": 58.76,
+    "end": 58.88,
+    "word": " bruh.",
+    "prob": 0.62
+   },
+   {
+    "start": 59.28,
+    "end": 59.42,
+    "word": " Non",
+    "prob": 0.58
+   },
+   {
+    "start": 59.42,
+    "end": 59.7,
+    "word": "-college.",
+    "prob": 0.48
+   }
+  ]
+ }
+]

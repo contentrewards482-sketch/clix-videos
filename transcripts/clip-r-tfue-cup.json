@@ -1,0 +1,677 @@
+[
+ {
+  "start": 0.0,
+  "end": 29.92,
+  "text": "match groups. You have been invited to team news for tonight tournament $100,000 this 20th this Sunday, December 20th. You are in captain. Wait, am I leaking or is this bad? Wait chat chat and please tell me this is public. Please tell me how to just fuck this up. Yo, wait, twist gone fishing only use fish for heels. Nerfed pros pros can only use pistols. What the fuck is this?",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.12,
+    "word": " match",
+    "prob": 0.0
+   },
+   {
+    "start": 0.12,
+    "end": 0.26,
+    "word": " groups.",
+    "prob": 0.47
+   },
+   {
+    "start": 1.48,
+    "end": 1.96,
+    "word": " You",
+    "prob": 0.96
+   },
+   {
+    "start": 1.96,
+    "end": 2.1,
+    "word": " have",
+    "prob": 0.73
+   },
+   {
+    "start": 2.1,
+    "end": 2.2,
+    "word": " been",
+    "prob": 0.51
+   },
+   {
+    "start": 2.2,
+    "end": 2.56,
+    "word": " invited",
+    "prob": 0.99
+   },
+   {
+    "start": 2.56,
+    "end": 2.78,
+    "word": " to",
+    "prob": 0.97
+   },
+   {
+    "start": 2.78,
+    "end": 3.14,
+    "word": " team",
+    "prob": 0.18
+   },
+   {
+    "start": 3.14,
+    "end": 3.38,
+    "word": " news",
+    "prob": 0.58
+   },
+   {
+    "start": 3.38,
+    "end": 3.68,
+    "word": " for",
+    "prob": 0.74
+   },
+   {
+    "start": 3.68,
+    "end": 3.92,
+    "word": " tonight",
+    "prob": 0.08
+   },
+   {
+    "start": 3.92,
+    "end": 4.18,
+    "word": " tournament",
+    "prob": 0.61
+   },
+   {
+    "start": 4.18,
+    "end": 4.8,
+    "word": " $100",
+    "prob": 0.78
+   },
+   {
+    "start": 4.8,
+    "end": 5.74,
+    "word": ",000",
+    "prob": 0.97
+   },
+   {
+    "start": 5.74,
+    "end": 6.92,
+    "word": " this",
+    "prob": 0.73
+   },
+   {
+    "start": 6.92,
+    "end": 7.92,
+    "word": " 20th",
+    "prob": 0.93
+   },
+   {
+    "start": 7.92,
+    "end": 8.48,
+    "word": " this",
+    "prob": 0.84
+   },
+   {
+    "start": 8.48,
+    "end": 8.86,
+    "word": " Sunday,",
+    "prob": 0.92
+   },
+   {
+    "start": 8.86,
+    "end": 9.84,
+    "word": " December",
+    "prob": 0.98
+   },
+   {
+    "start": 9.84,
+    "end": 10.56,
+    "word": " 20th.",
+    "prob": 0.96
+   },
+   {
+    "start": 11.16,
+    "end": 11.22,
+    "word": " You",
+    "prob": 0.99
+   },
+   {
+    "start": 11.22,
+    "end": 11.48,
+    "word": " are",
+    "prob": 0.96
+   },
+   {
+    "start": 11.48,
+    "end": 11.64,
+    "word": " in",
+    "prob": 0.9
+   },
+   {
+    "start": 11.64,
+    "end": 12.08,
+    "word": " captain.",
+    "prob": 0.71
+   },
+   {
+    "start": 12.52,
+    "end": 13.0,
+    "word": " Wait,",
+    "prob": 0.97
+   },
+   {
+    "start": 13.26,
+    "end": 13.5,
+    "word": " am",
+    "prob": 0.58
+   },
+   {
+    "start": 13.5,
+    "end": 13.6,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 13.6,
+    "end": 13.82,
+    "word": " leaking",
+    "prob": 0.98
+   },
+   {
+    "start": 13.82,
+    "end": 14.06,
+    "word": " or",
+    "prob": 0.76
+   },
+   {
+    "start": 14.06,
+    "end": 14.16,
+    "word": " is",
+    "prob": 0.76
+   },
+   {
+    "start": 14.16,
+    "end": 14.2,
+    "word": " this",
+    "prob": 0.81
+   },
+   {
+    "start": 14.2,
+    "end": 14.46,
+    "word": " bad?",
+    "prob": 1.0
+   },
+   {
+    "start": 15.04,
+    "end": 15.1,
+    "word": " Wait",
+    "prob": 0.94
+   },
+   {
+    "start": 15.1,
+    "end": 15.28,
+    "word": " chat",
+    "prob": 0.58
+   },
+   {
+    "start": 15.28,
+    "end": 15.52,
+    "word": " chat",
+    "prob": 0.68
+   },
+   {
+    "start": 15.52,
+    "end": 15.72,
+    "word": " and",
+    "prob": 0.53
+   },
+   {
+    "start": 15.72,
+    "end": 15.88,
+    "word": " please",
+    "prob": 0.97
+   },
+   {
+    "start": 15.88,
+    "end": 16.0,
+    "word": " tell",
+    "prob": 0.68
+   },
+   {
+    "start": 16.0,
+    "end": 16.08,
+    "word": " me",
+    "prob": 0.97
+   },
+   {
+    "start": 16.08,
+    "end": 16.16,
+    "word": " this",
+    "prob": 0.8
+   },
+   {
+    "start": 16.16,
+    "end": 16.22,
+    "word": " is",
+    "prob": 0.82
+   },
+   {
+    "start": 16.22,
+    "end": 16.36,
+    "word": " public.",
+    "prob": 0.9
+   },
+   {
+    "start": 16.94,
+    "end": 17.14,
+    "word": " Please",
+    "prob": 0.99
+   },
+   {
+    "start": 17.14,
+    "end": 17.28,
+    "word": " tell",
+    "prob": 0.82
+   },
+   {
+    "start": 17.28,
+    "end": 17.38,
+    "word": " me",
+    "prob": 0.98
+   },
+   {
+    "start": 17.38,
+    "end": 17.48,
+    "word": " how",
+    "prob": 0.39
+   },
+   {
+    "start": 17.48,
+    "end": 17.56,
+    "word": " to",
+    "prob": 0.97
+   },
+   {
+    "start": 17.56,
+    "end": 17.74,
+    "word": " just",
+    "prob": 0.99
+   },
+   {
+    "start": 17.74,
+    "end": 17.9,
+    "word": " fuck",
+    "prob": 0.98
+   },
+   {
+    "start": 17.9,
+    "end": 18.08,
+    "word": " this",
+    "prob": 1.0
+   },
+   {
+    "start": 18.08,
+    "end": 18.24,
+    "word": " up.",
+    "prob": 1.0
+   },
+   {
+    "start": 19.44,
+    "end": 19.92,
+    "word": " Yo,",
+    "prob": 0.87
+   },
+   {
+    "start": 20.06,
+    "end": 20.12,
+    "word": " wait,",
+    "prob": 0.76
+   },
+   {
+    "start": 20.24,
+    "end": 20.48,
+    "word": " twist",
+    "prob": 0.96
+   },
+   {
+    "start": 20.48,
+    "end": 22.02,
+    "word": " gone",
+    "prob": 0.71
+   },
+   {
+    "start": 22.02,
+    "end": 22.44,
+    "word": " fishing",
+    "prob": 0.91
+   },
+   {
+    "start": 22.44,
+    "end": 23.0,
+    "word": " only",
+    "prob": 0.72
+   },
+   {
+    "start": 23.0,
+    "end": 23.52,
+    "word": " use",
+    "prob": 0.9
+   },
+   {
+    "start": 23.52,
+    "end": 23.84,
+    "word": " fish",
+    "prob": 0.97
+   },
+   {
+    "start": 23.84,
+    "end": 24.12,
+    "word": " for",
+    "prob": 0.99
+   },
+   {
+    "start": 24.12,
+    "end": 24.4,
+    "word": " heels.",
+    "prob": 0.68
+   },
+   {
+    "start": 25.2,
+    "end": 25.64,
+    "word": " Nerfed",
+    "prob": 0.6
+   },
+   {
+    "start": 25.64,
+    "end": 26.04,
+    "word": " pros",
+    "prob": 0.93
+   },
+   {
+    "start": 26.04,
+    "end": 26.64,
+    "word": " pros",
+    "prob": 0.57
+   },
+   {
+    "start": 26.64,
+    "end": 26.86,
+    "word": " can",
+    "prob": 0.96
+   },
+   {
+    "start": 26.86,
+    "end": 27.06,
+    "word": " only",
+    "prob": 0.99
+   },
+   {
+    "start": 27.06,
+    "end": 27.34,
+    "word": " use",
+    "prob": 0.99
+   },
+   {
+    "start": 27.34,
+    "end": 27.7,
+    "word": " pistols.",
+    "prob": 0.95
+   },
+   {
+    "start": 28.66,
+    "end": 29.14,
+    "word": " What",
+    "prob": 1.0
+   },
+   {
+    "start": 29.14,
+    "end": 29.28,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 29.28,
+    "end": 29.56,
+    "word": " fuck",
+    "prob": 0.94
+   },
+   {
+    "start": 29.56,
+    "end": 29.76,
+    "word": " is",
+    "prob": 0.97
+   },
+   {
+    "start": 29.76,
+    "end": 29.92,
+    "word": " this?",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 30.0,
+  "end": 49.24,
+  "text": "Wait, I leaked. No, this has to be public. This has to be public. This has to be public $100,000 this Sunday zero build reload squads. Fortnite tournament. Oh my gosh. Holy shit,",
+  "words": [
+   {
+    "start": 30.0,
+    "end": 31.08,
+    "word": " Wait,",
+    "prob": 0.43
+   },
+   {
+    "start": 33.3,
+    "end": 33.38,
+    "word": " I",
+    "prob": 0.93
+   },
+   {
+    "start": 33.38,
+    "end": 33.62,
+    "word": " leaked.",
+    "prob": 0.52
+   },
+   {
+    "start": 34.94,
+    "end": 35.54,
+    "word": " No,",
+    "prob": 0.96
+   },
+   {
+    "start": 35.62,
+    "end": 35.7,
+    "word": " this",
+    "prob": 0.71
+   },
+   {
+    "start": 35.7,
+    "end": 35.82,
+    "word": " has",
+    "prob": 0.99
+   },
+   {
+    "start": 35.82,
+    "end": 35.92,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 35.92,
+    "end": 35.96,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 35.96,
+    "end": 36.14,
+    "word": " public.",
+    "prob": 1.0
+   },
+   {
+    "start": 36.48,
+    "end": 36.58,
+    "word": " This",
+    "prob": 0.98
+   },
+   {
+    "start": 36.58,
+    "end": 36.7,
+    "word": " has",
+    "prob": 1.0
+   },
+   {
+    "start": 36.7,
+    "end": 36.82,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 36.82,
+    "end": 36.86,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 36.86,
+    "end": 37.08,
+    "word": " public.",
+    "prob": 1.0
+   },
+   {
+    "start": 37.52,
+    "end": 38.02,
+    "word": " This",
+    "prob": 0.65
+   },
+   {
+    "start": 38.02,
+    "end": 38.42,
+    "word": " has",
+    "prob": 0.98
+   },
+   {
+    "start": 38.42,
+    "end": 38.58,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 38.58,
+    "end": 38.62,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 38.62,
+    "end": 38.78,
+    "word": " public",
+    "prob": 0.99
+   },
+   {
+    "start": 38.78,
+    "end": 39.36,
+    "word": " $100",
+    "prob": 0.6
+   },
+   {
+    "start": 39.36,
+    "end": 39.96,
+    "word": ",000",
+    "prob": 0.99
+   },
+   {
+    "start": 39.96,
+    "end": 40.38,
+    "word": " this",
+    "prob": 0.05
+   },
+   {
+    "start": 40.38,
+    "end": 40.96,
+    "word": " Sunday",
+    "prob": 0.99
+   },
+   {
+    "start": 40.96,
+    "end": 41.9,
+    "word": " zero",
+    "prob": 0.24
+   },
+   {
+    "start": 41.9,
+    "end": 42.2,
+    "word": " build",
+    "prob": 0.7
+   },
+   {
+    "start": 42.2,
+    "end": 42.76,
+    "word": " reload",
+    "prob": 0.95
+   },
+   {
+    "start": 42.76,
+    "end": 43.5,
+    "word": " squads.",
+    "prob": 0.95
+   },
+   {
+    "start": 44.64,
+    "end": 45.24,
+    "word": " Fortnite",
+    "prob": 0.86
+   },
+   {
+    "start": 45.24,
+    "end": 45.48,
+    "word": " tournament.",
+    "prob": 0.97
+   },
+   {
+    "start": 46.98,
+    "end": 47.58,
+    "word": " Oh",
+    "prob": 0.97
+   },
+   {
+    "start": 47.58,
+    "end": 47.7,
+    "word": " my",
+    "prob": 0.91
+   },
+   {
+    "start": 47.7,
+    "end": 48.04,
+    "word": " gosh.",
+    "prob": 0.99
+   },
+   {
+    "start": 48.2,
+    "end": 48.74,
+    "word": " Holy",
+    "prob": 0.99
+   },
+   {
+    "start": 48.74,
+    "end": 49.24,
+    "word": " shit,",
+    "prob": 0.9
+   }
+  ]
+ },
+ {
+  "start": 49.24,
+  "end": 50.36,
+  "text": "dude. Yo.",
+  "words": [
+   {
+    "start": 49.24,
+    "end": 49.44,
+    "word": " dude.",
+    "prob": 0.01
+   },
+   {
+    "start": 49.78,
+    "end": 50.36,
+    "word": " Yo.",
+    "prob": 0.32
+   }
+  ]
+ }
+]

@@ -1,0 +1,460 @@
+[
+ {
+  "start": 0.0,
+  "end": 31.14,
+  "text": "Yo, look at that. What the fuck? Some of the kids. Hey yo, hey, go to the pop-up. Oh, oh no, look, be smart. Go. Oh my god, so not so not so not so not so not so not so not. Make sure you don't have any. Back up, back up, back up, back up. What's up bro? Yo, go fast, go fast to him right now. Holy shit. Oh man.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.32,
+    "word": " Yo,",
+    "prob": 0.2
+   },
+   {
+    "start": 0.58,
+    "end": 0.68,
+    "word": " look",
+    "prob": 0.97
+   },
+   {
+    "start": 0.68,
+    "end": 0.86,
+    "word": " at",
+    "prob": 0.9
+   },
+   {
+    "start": 0.86,
+    "end": 1.12,
+    "word": " that.",
+    "prob": 0.95
+   },
+   {
+    "start": 1.58,
+    "end": 1.82,
+    "word": " What",
+    "prob": 0.96
+   },
+   {
+    "start": 1.82,
+    "end": 2.02,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 2.02,
+    "end": 2.44,
+    "word": " fuck?",
+    "prob": 0.85
+   },
+   {
+    "start": 3.18,
+    "end": 3.58,
+    "word": " Some",
+    "prob": 0.05
+   },
+   {
+    "start": 3.58,
+    "end": 3.66,
+    "word": " of",
+    "prob": 0.51
+   },
+   {
+    "start": 3.66,
+    "end": 3.78,
+    "word": " the",
+    "prob": 0.97
+   },
+   {
+    "start": 3.78,
+    "end": 4.04,
+    "word": " kids.",
+    "prob": 0.99
+   },
+   {
+    "start": 5.02,
+    "end": 5.24,
+    "word": " Hey",
+    "prob": 0.2
+   },
+   {
+    "start": 5.24,
+    "end": 7.14,
+    "word": " yo,",
+    "prob": 0.55
+   },
+   {
+    "start": 7.54,
+    "end": 7.7,
+    "word": " hey,",
+    "prob": 0.66
+   },
+   {
+    "start": 8.02,
+    "end": 8.08,
+    "word": " go",
+    "prob": 0.7
+   },
+   {
+    "start": 8.08,
+    "end": 8.22,
+    "word": " to",
+    "prob": 0.97
+   },
+   {
+    "start": 8.22,
+    "end": 8.3,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 8.3,
+    "end": 8.44,
+    "word": " pop",
+    "prob": 0.05
+   },
+   {
+    "start": 8.44,
+    "end": 8.74,
+    "word": "-up.",
+    "prob": 0.67
+   },
+   {
+    "start": 13.26,
+    "end": 13.62,
+    "word": " Oh,",
+    "prob": 0.71
+   },
+   {
+    "start": 13.88,
+    "end": 13.96,
+    "word": " oh",
+    "prob": 0.81
+   },
+   {
+    "start": 13.96,
+    "end": 14.18,
+    "word": " no,",
+    "prob": 0.81
+   },
+   {
+    "start": 14.4,
+    "end": 14.6,
+    "word": " look,",
+    "prob": 0.49
+   },
+   {
+    "start": 14.72,
+    "end": 14.72,
+    "word": " be",
+    "prob": 0.54
+   },
+   {
+    "start": 14.72,
+    "end": 14.9,
+    "word": " smart.",
+    "prob": 0.99
+   },
+   {
+    "start": 15.44,
+    "end": 15.58,
+    "word": " Go.",
+    "prob": 0.67
+   },
+   {
+    "start": 16.84,
+    "end": 16.9,
+    "word": " Oh",
+    "prob": 0.58
+   },
+   {
+    "start": 16.9,
+    "end": 17.16,
+    "word": " my",
+    "prob": 0.89
+   },
+   {
+    "start": 17.16,
+    "end": 17.34,
+    "word": " god,",
+    "prob": 0.59
+   },
+   {
+    "start": 17.54,
+    "end": 17.56,
+    "word": " so",
+    "prob": 0.41
+   },
+   {
+    "start": 17.56,
+    "end": 17.68,
+    "word": " not",
+    "prob": 0.43
+   },
+   {
+    "start": 17.68,
+    "end": 17.82,
+    "word": " so",
+    "prob": 0.9
+   },
+   {
+    "start": 17.82,
+    "end": 17.96,
+    "word": " not",
+    "prob": 0.96
+   },
+   {
+    "start": 17.96,
+    "end": 18.08,
+    "word": " so",
+    "prob": 0.96
+   },
+   {
+    "start": 18.08,
+    "end": 18.4,
+    "word": " not",
+    "prob": 0.95
+   },
+   {
+    "start": 18.4,
+    "end": 18.68,
+    "word": " so",
+    "prob": 0.95
+   },
+   {
+    "start": 18.68,
+    "end": 18.68,
+    "word": " not",
+    "prob": 0.94
+   },
+   {
+    "start": 18.68,
+    "end": 20.04,
+    "word": " so",
+    "prob": 0.86
+   },
+   {
+    "start": 20.04,
+    "end": 20.04,
+    "word": " not",
+    "prob": 0.92
+   },
+   {
+    "start": 20.04,
+    "end": 20.04,
+    "word": " so",
+    "prob": 0.58
+   },
+   {
+    "start": 20.04,
+    "end": 20.04,
+    "word": " not",
+    "prob": 0.86
+   },
+   {
+    "start": 20.04,
+    "end": 20.04,
+    "word": " so",
+    "prob": 0.2
+   },
+   {
+    "start": 20.04,
+    "end": 20.04,
+    "word": " not.",
+    "prob": 0.87
+   },
+   {
+    "start": 20.04,
+    "end": 20.26,
+    "word": " Make",
+    "prob": 0.87
+   },
+   {
+    "start": 20.26,
+    "end": 20.4,
+    "word": " sure",
+    "prob": 0.99
+   },
+   {
+    "start": 20.4,
+    "end": 20.5,
+    "word": " you",
+    "prob": 0.79
+   },
+   {
+    "start": 20.5,
+    "end": 20.66,
+    "word": " don't",
+    "prob": 0.77
+   },
+   {
+    "start": 20.66,
+    "end": 20.68,
+    "word": " have",
+    "prob": 0.9
+   },
+   {
+    "start": 20.68,
+    "end": 20.8,
+    "word": " any.",
+    "prob": 0.33
+   },
+   {
+    "start": 21.76,
+    "end": 22.16,
+    "word": " Back",
+    "prob": 0.49
+   },
+   {
+    "start": 22.16,
+    "end": 22.5,
+    "word": " up,",
+    "prob": 0.64
+   },
+   {
+    "start": 22.66,
+    "end": 22.72,
+    "word": " back",
+    "prob": 0.98
+   },
+   {
+    "start": 22.72,
+    "end": 22.84,
+    "word": " up,",
+    "prob": 0.99
+   },
+   {
+    "start": 22.92,
+    "end": 23.08,
+    "word": " back",
+    "prob": 0.99
+   },
+   {
+    "start": 23.08,
+    "end": 23.16,
+    "word": " up,",
+    "prob": 0.99
+   },
+   {
+    "start": 23.3,
+    "end": 23.68,
+    "word": " back",
+    "prob": 0.99
+   },
+   {
+    "start": 23.68,
+    "end": 23.86,
+    "word": " up.",
+    "prob": 0.99
+   },
+   {
+    "start": 25.06,
+    "end": 25.28,
+    "word": " What's",
+    "prob": 0.83
+   },
+   {
+    "start": 25.28,
+    "end": 25.38,
+    "word": " up",
+    "prob": 0.98
+   },
+   {
+    "start": 25.38,
+    "end": 25.52,
+    "word": " bro?",
+    "prob": 0.52
+   },
+   {
+    "start": 25.86,
+    "end": 26.04,
+    "word": " Yo,",
+    "prob": 0.87
+   },
+   {
+    "start": 26.24,
+    "end": 26.24,
+    "word": " go",
+    "prob": 0.97
+   },
+   {
+    "start": 26.24,
+    "end": 26.36,
+    "word": " fast,",
+    "prob": 0.93
+   },
+   {
+    "start": 26.46,
+    "end": 26.64,
+    "word": " go",
+    "prob": 0.98
+   },
+   {
+    "start": 26.64,
+    "end": 26.88,
+    "word": " fast",
+    "prob": 0.97
+   },
+   {
+    "start": 26.88,
+    "end": 26.98,
+    "word": " to",
+    "prob": 0.8
+   },
+   {
+    "start": 26.98,
+    "end": 27.08,
+    "word": " him",
+    "prob": 0.9
+   },
+   {
+    "start": 27.08,
+    "end": 27.12,
+    "word": " right",
+    "prob": 0.99
+   },
+   {
+    "start": 27.12,
+    "end": 27.3,
+    "word": " now.",
+    "prob": 1.0
+   },
+   {
+    "start": 29.32,
+    "end": 29.72,
+    "word": " Holy",
+    "prob": 0.52
+   },
+   {
+    "start": 29.72,
+    "end": 30.44,
+    "word": " shit.",
+    "prob": 0.95
+   },
+   {
+    "start": 30.72,
+    "end": 30.86,
+    "word": " Oh",
+    "prob": 0.21
+   },
+   {
+    "start": 30.86,
+    "end": 31.14,
+    "word": " man.",
+    "prob": 0.11
+   }
+  ]
+ },
+ {
+  "start": 31.14,
+  "end": 31.34,
+  "text": "Yeah.",
+  "words": [
+   {
+    "start": 31.14,
+    "end": 31.34,
+    "word": " Yeah.",
+    "prob": 0.01
+   }
+  ]
+ }
+]

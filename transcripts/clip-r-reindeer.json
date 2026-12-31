@@ -1,0 +1,904 @@
+[
+ {
+  "start": 0.0,
+  "end": 0.56,
+  "text": "and the other one, the other one.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.4,
+    "word": " and",
+    "prob": 0.0
+   },
+   {
+    "start": 0.4,
+    "end": 0.4,
+    "word": " the",
+    "prob": 0.02
+   },
+   {
+    "start": 0.4,
+    "end": 0.4,
+    "word": " other",
+    "prob": 0.11
+   },
+   {
+    "start": 0.4,
+    "end": 0.4,
+    "word": " one,",
+    "prob": 0.43
+   },
+   {
+    "start": 0.56,
+    "end": 0.56,
+    "word": " the",
+    "prob": 0.04
+   },
+   {
+    "start": 0.56,
+    "end": 0.56,
+    "word": " other",
+    "prob": 0.21
+   },
+   {
+    "start": 0.56,
+    "end": 0.56,
+    "word": " one.",
+    "prob": 0.59
+   }
+  ]
+ },
+ {
+  "start": 0.56,
+  "end": 0.84,
+  "text": "You know, what's your name?",
+  "words": [
+   {
+    "start": 0.56,
+    "end": 0.7,
+    "word": " You",
+    "prob": 0.03
+   },
+   {
+    "start": 0.7,
+    "end": 0.7,
+    "word": " know,",
+    "prob": 0.11
+   },
+   {
+    "start": 0.84,
+    "end": 0.84,
+    "word": " what's",
+    "prob": 0.35
+   },
+   {
+    "start": 0.84,
+    "end": 0.84,
+    "word": " your",
+    "prob": 0.03
+   },
+   {
+    "start": 0.84,
+    "end": 0.84,
+    "word": " name?",
+    "prob": 0.2
+   }
+  ]
+ },
+ {
+  "start": 1.08,
+  "end": 1.3,
+  "text": "Yeah, yeah.",
+  "words": [
+   {
+    "start": 1.08,
+    "end": 1.24,
+    "word": " Yeah,",
+    "prob": 0.16
+   },
+   {
+    "start": 1.3,
+    "end": 1.3,
+    "word": " yeah.",
+    "prob": 0.26
+   }
+  ]
+ },
+ {
+  "start": 3.08,
+  "end": 5.66,
+  "text": "This is like the first time I've ever experienced a reindeer in my life, money controlling.",
+  "words": [
+   {
+    "start": 3.08,
+    "end": 3.36,
+    "word": " This",
+    "prob": 0.36
+   },
+   {
+    "start": 3.36,
+    "end": 3.48,
+    "word": " is",
+    "prob": 0.97
+   },
+   {
+    "start": 3.48,
+    "end": 3.54,
+    "word": " like",
+    "prob": 0.47
+   },
+   {
+    "start": 3.54,
+    "end": 3.7,
+    "word": " the",
+    "prob": 0.75
+   },
+   {
+    "start": 3.7,
+    "end": 3.8,
+    "word": " first",
+    "prob": 0.97
+   },
+   {
+    "start": 3.8,
+    "end": 3.92,
+    "word": " time",
+    "prob": 0.84
+   },
+   {
+    "start": 3.92,
+    "end": 4.0,
+    "word": " I've",
+    "prob": 0.93
+   },
+   {
+    "start": 4.0,
+    "end": 4.24,
+    "word": " ever",
+    "prob": 0.98
+   },
+   {
+    "start": 4.24,
+    "end": 4.36,
+    "word": " experienced",
+    "prob": 0.56
+   },
+   {
+    "start": 4.36,
+    "end": 4.58,
+    "word": " a",
+    "prob": 0.94
+   },
+   {
+    "start": 4.58,
+    "end": 4.94,
+    "word": " reindeer",
+    "prob": 0.96
+   },
+   {
+    "start": 4.94,
+    "end": 5.0,
+    "word": " in",
+    "prob": 0.68
+   },
+   {
+    "start": 5.0,
+    "end": 5.1,
+    "word": " my",
+    "prob": 0.19
+   },
+   {
+    "start": 5.1,
+    "end": 5.3,
+    "word": " life,",
+    "prob": 0.96
+   },
+   {
+    "start": 5.36,
+    "end": 5.48,
+    "word": " money",
+    "prob": 0.33
+   },
+   {
+    "start": 5.48,
+    "end": 5.66,
+    "word": " controlling.",
+    "prob": 0.49
+   }
+  ]
+ },
+ {
+  "start": 6.12,
+  "end": 6.4,
+  "text": "Hey!",
+  "words": [
+   {
+    "start": 6.12,
+    "end": 6.4,
+    "word": " Hey!",
+    "prob": 0.95
+   }
+  ]
+ },
+ {
+  "start": 7.18,
+  "end": 8.12,
+  "text": "Dude, look at this floor.",
+  "words": [
+   {
+    "start": 7.18,
+    "end": 7.46,
+    "word": " Dude,",
+    "prob": 0.42
+   },
+   {
+    "start": 7.56,
+    "end": 7.62,
+    "word": " look",
+    "prob": 0.98
+   },
+   {
+    "start": 7.62,
+    "end": 7.74,
+    "word": " at",
+    "prob": 0.99
+   },
+   {
+    "start": 7.74,
+    "end": 7.86,
+    "word": " this",
+    "prob": 0.79
+   },
+   {
+    "start": 7.86,
+    "end": 8.12,
+    "word": " floor.",
+    "prob": 0.08
+   }
+  ]
+ },
+ {
+  "start": 8.54,
+  "end": 9.2,
+  "text": "This is so nice.",
+  "words": [
+   {
+    "start": 8.54,
+    "end": 8.56,
+    "word": " This",
+    "prob": 0.35
+   },
+   {
+    "start": 8.56,
+    "end": 8.68,
+    "word": " is",
+    "prob": 0.57
+   },
+   {
+    "start": 8.68,
+    "end": 8.9,
+    "word": " so",
+    "prob": 0.83
+   },
+   {
+    "start": 8.9,
+    "end": 9.2,
+    "word": " nice.",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "start": 9.52,
+  "end": 9.96,
+  "text": "Wait, is he real?",
+  "words": [
+   {
+    "start": 9.52,
+    "end": 9.6,
+    "word": " Wait,",
+    "prob": 0.35
+   },
+   {
+    "start": 9.7,
+    "end": 9.72,
+    "word": " is",
+    "prob": 0.7
+   },
+   {
+    "start": 9.72,
+    "end": 9.8,
+    "word": " he",
+    "prob": 0.93
+   },
+   {
+    "start": 9.8,
+    "end": 9.96,
+    "word": " real?",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 10.46,
+  "end": 11.1,
+  "text": "That's the reindeer.",
+  "words": [
+   {
+    "start": 10.46,
+    "end": 10.74,
+    "word": " That's",
+    "prob": 0.78
+   },
+   {
+    "start": 10.74,
+    "end": 10.8,
+    "word": " the",
+    "prob": 0.34
+   },
+   {
+    "start": 10.8,
+    "end": 11.1,
+    "word": " reindeer.",
+    "prob": 0.85
+   }
+  ]
+ },
+ {
+  "start": 11.34,
+  "end": 12.02,
+  "text": "That's the size they are.",
+  "words": [
+   {
+    "start": 11.34,
+    "end": 11.46,
+    "word": " That's",
+    "prob": 0.98
+   },
+   {
+    "start": 11.46,
+    "end": 11.56,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 11.56,
+    "end": 11.68,
+    "word": " size",
+    "prob": 0.99
+   },
+   {
+    "start": 11.68,
+    "end": 11.9,
+    "word": " they",
+    "prob": 0.89
+   },
+   {
+    "start": 11.9,
+    "end": 12.02,
+    "word": " are.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 12.06,
+  "end": 12.72,
+  "text": "Oh my god, oh my god, it's real.",
+  "words": [
+   {
+    "start": 12.06,
+    "end": 12.12,
+    "word": " Oh",
+    "prob": 0.65
+   },
+   {
+    "start": 12.12,
+    "end": 12.18,
+    "word": " my",
+    "prob": 0.78
+   },
+   {
+    "start": 12.18,
+    "end": 12.26,
+    "word": " god,",
+    "prob": 0.53
+   },
+   {
+    "start": 12.32,
+    "end": 12.32,
+    "word": " oh",
+    "prob": 0.5
+   },
+   {
+    "start": 12.32,
+    "end": 12.42,
+    "word": " my",
+    "prob": 0.93
+   },
+   {
+    "start": 12.42,
+    "end": 12.5,
+    "word": " god,",
+    "prob": 0.94
+   },
+   {
+    "start": 12.56,
+    "end": 12.58,
+    "word": " it's",
+    "prob": 0.96
+   },
+   {
+    "start": 12.58,
+    "end": 12.72,
+    "word": " real.",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 13.7,
+  "end": 13.88,
+  "text": "Yo.",
+  "words": [
+   {
+    "start": 13.7,
+    "end": 13.88,
+    "word": " Yo.",
+    "prob": 0.76
+   }
+  ]
+ },
+ {
+  "start": 15.32,
+  "end": 15.6,
+  "text": "Hi.",
+  "words": [
+   {
+    "start": 15.32,
+    "end": 15.6,
+    "word": " Hi.",
+    "prob": 0.76
+   }
+  ]
+ },
+ {
+  "start": 16.44,
+  "end": 16.72,
+  "text": "Yo.",
+  "words": [
+   {
+    "start": 16.44,
+    "end": 16.72,
+    "word": " Yo.",
+    "prob": 0.87
+   }
+  ]
+ },
+ {
+  "start": 17.42,
+  "end": 18.78,
+  "text": "Oh my god, wait, we need to start all the one love.",
+  "words": [
+   {
+    "start": 17.42,
+    "end": 17.68,
+    "word": " Oh",
+    "prob": 0.97
+   },
+   {
+    "start": 17.68,
+    "end": 17.76,
+    "word": " my",
+    "prob": 0.93
+   },
+   {
+    "start": 17.76,
+    "end": 17.88,
+    "word": " god,",
+    "prob": 0.96
+   },
+   {
+    "start": 17.94,
+    "end": 18.02,
+    "word": " wait,",
+    "prob": 0.67
+   },
+   {
+    "start": 18.1,
+    "end": 18.14,
+    "word": " we",
+    "prob": 0.92
+   },
+   {
+    "start": 18.14,
+    "end": 18.2,
+    "word": " need",
+    "prob": 0.99
+   },
+   {
+    "start": 18.2,
+    "end": 18.28,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 18.28,
+    "end": 18.38,
+    "word": " start",
+    "prob": 0.35
+   },
+   {
+    "start": 18.38,
+    "end": 18.48,
+    "word": " all",
+    "prob": 0.27
+   },
+   {
+    "start": 18.48,
+    "end": 18.58,
+    "word": " the",
+    "prob": 0.96
+   },
+   {
+    "start": 18.58,
+    "end": 18.68,
+    "word": " one",
+    "prob": 0.8
+   },
+   {
+    "start": 18.68,
+    "end": 18.78,
+    "word": " love.",
+    "prob": 0.71
+   }
+  ]
+ },
+ {
+  "start": 19.24,
+  "end": 19.9,
+  "text": "We need to, yo.",
+  "words": [
+   {
+    "start": 19.24,
+    "end": 19.32,
+    "word": " We",
+    "prob": 0.56
+   },
+   {
+    "start": 19.32,
+    "end": 19.4,
+    "word": " need",
+    "prob": 0.99
+   },
+   {
+    "start": 19.4,
+    "end": 19.52,
+    "word": " to,",
+    "prob": 0.66
+   },
+   {
+    "start": 19.68,
+    "end": 19.9,
+    "word": " yo.",
+    "prob": 0.69
+   }
+  ]
+ },
+ {
+  "start": 20.58,
+  "end": 21.12,
+  "text": "Yeah, watch out.",
+  "words": [
+   {
+    "start": 20.58,
+    "end": 20.86,
+    "word": " Yeah,",
+    "prob": 0.32
+   },
+   {
+    "start": 20.96,
+    "end": 21.02,
+    "word": " watch",
+    "prob": 0.47
+   },
+   {
+    "start": 21.02,
+    "end": 21.12,
+    "word": " out.",
+    "prob": 0.96
+   }
+  ]
+ },
+ {
+  "start": 22.06,
+  "end": 23.28,
+  "text": "He forgot his ears.",
+  "words": [
+   {
+    "start": 22.06,
+    "end": 22.2,
+    "word": " He",
+    "prob": 0.94
+   },
+   {
+    "start": 22.2,
+    "end": 22.36,
+    "word": " forgot",
+    "prob": 0.9
+   },
+   {
+    "start": 22.36,
+    "end": 22.54,
+    "word": " his",
+    "prob": 0.82
+   },
+   {
+    "start": 22.54,
+    "end": 23.28,
+    "word": " ears.",
+    "prob": 0.77
+   }
+  ]
+ },
+ {
+  "start": 23.72,
+  "end": 24.54,
+  "text": "They come off in the winter.",
+  "words": [
+   {
+    "start": 23.72,
+    "end": 23.86,
+    "word": " They",
+    "prob": 0.43
+   },
+   {
+    "start": 23.86,
+    "end": 24.02,
+    "word": " come",
+    "prob": 0.94
+   },
+   {
+    "start": 24.02,
+    "end": 24.22,
+    "word": " off",
+    "prob": 0.97
+   },
+   {
+    "start": 24.22,
+    "end": 24.32,
+    "word": " in",
+    "prob": 0.98
+   },
+   {
+    "start": 24.32,
+    "end": 24.4,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 24.4,
+    "end": 24.54,
+    "word": " winter.",
+    "prob": 0.72
+   }
+  ]
+ },
+ {
+  "start": 25.28,
+  "end": 26.16,
+  "text": "Wait, I don't really know.",
+  "words": [
+   {
+    "start": 25.28,
+    "end": 25.44,
+    "word": " Wait,",
+    "prob": 0.95
+   },
+   {
+    "start": 25.72,
+    "end": 25.82,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 25.82,
+    "end": 25.9,
+    "word": " don't",
+    "prob": 0.99
+   },
+   {
+    "start": 25.9,
+    "end": 26.02,
+    "word": " really",
+    "prob": 0.97
+   },
+   {
+    "start": 26.02,
+    "end": 26.16,
+    "word": " know.",
+    "prob": 0.75
+   }
+  ]
+ },
+ {
+  "start": 26.94,
+  "end": 27.62,
+  "text": "Oh, this feels weird.",
+  "words": [
+   {
+    "start": 26.94,
+    "end": 26.98,
+    "word": " Oh,",
+    "prob": 0.7
+   },
+   {
+    "start": 27.22,
+    "end": 27.24,
+    "word": " this",
+    "prob": 0.29
+   },
+   {
+    "start": 27.24,
+    "end": 27.4,
+    "word": " feels",
+    "prob": 0.92
+   },
+   {
+    "start": 27.4,
+    "end": 27.62,
+    "word": " weird.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 28.52,
+  "end": 28.68,
+  "text": "Hey bud.",
+  "words": [
+   {
+    "start": 28.52,
+    "end": 28.56,
+    "word": " Hey",
+    "prob": 0.84
+   },
+   {
+    "start": 28.56,
+    "end": 28.68,
+    "word": " bud.",
+    "prob": 0.19
+   }
+  ]
+ },
+ {
+  "start": 28.68,
+  "end": 29.48,
+  "text": "Can I put this on?",
+  "words": [
+   {
+    "start": 28.68,
+    "end": 29.08,
+    "word": " Can",
+    "prob": 0.01
+   },
+   {
+    "start": 29.08,
+    "end": 29.2,
+    "word": " I",
+    "prob": 0.5
+   },
+   {
+    "start": 29.2,
+    "end": 29.24,
+    "word": " put",
+    "prob": 0.57
+   },
+   {
+    "start": 29.24,
+    "end": 29.34,
+    "word": " this",
+    "prob": 0.06
+   },
+   {
+    "start": 29.34,
+    "end": 29.48,
+    "word": " on?",
+    "prob": 0.95
+   }
+  ]
+ },
+ {
+  "start": 32.26,
+  "end": 32.52,
+  "text": "Hey!",
+  "words": [
+   {
+    "start": 32.26,
+    "end": 32.52,
+    "word": " Hey!",
+    "prob": 0.65
+   }
+  ]
+ },
+ {
+  "start": 34.62,
+  "end": 35.54,
+  "text": "Okay, what have we given away?",
+  "words": [
+   {
+    "start": 34.62,
+    "end": 34.84,
+    "word": " Okay,",
+    "prob": 0.51
+   },
+   {
+    "start": 34.92,
+    "end": 35.0,
+    "word": " what",
+    "prob": 0.86
+   },
+   {
+    "start": 35.0,
+    "end": 35.08,
+    "word": " have",
+    "prob": 0.8
+   },
+   {
+    "start": 35.08,
+    "end": 35.16,
+    "word": " we",
+    "prob": 0.95
+   },
+   {
+    "start": 35.16,
+    "end": 35.26,
+    "word": " given",
+    "prob": 0.9
+   },
+   {
+    "start": 35.26,
+    "end": 35.54,
+    "word": " away?",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 36.08,
+  "end": 36.96,
+  "text": "What have we given away?",
+  "words": [
+   {
+    "start": 36.08,
+    "end": 36.34,
+    "word": " What",
+    "prob": 0.97
+   },
+   {
+    "start": 36.34,
+    "end": 36.44,
+    "word": " have",
+    "prob": 0.94
+   },
+   {
+    "start": 36.44,
+    "end": 36.52,
+    "word": " we",
+    "prob": 0.96
+   },
+   {
+    "start": 36.52,
+    "end": 36.64,
+    "word": " given",
+    "prob": 0.98
+   },
+   {
+    "start": 36.64,
+    "end": 36.96,
+    "word": " away?",
+    "prob": 0.99
+   }
+  ]
+ }
+]

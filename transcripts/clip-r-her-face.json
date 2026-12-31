@@ -1,0 +1,63 @@
+[
+ {
+  "start": 2.61,
+  "end": 4.85,
+  "text": "We'll see you, okay? Alright, we'll see you later",
+  "words": [
+   {
+    "start": 2.61,
+    "end": 2.79,
+    "word": " We'll",
+    "prob": 0.35
+   },
+   {
+    "start": 2.79,
+    "end": 2.93,
+    "word": " see",
+    "prob": 0.32
+   },
+   {
+    "start": 2.93,
+    "end": 2.95,
+    "word": " you,",
+    "prob": 0.96
+   },
+   {
+    "start": 3.03,
+    "end": 3.25,
+    "word": " okay?",
+    "prob": 0.8
+   },
+   {
+    "start": 3.73,
+    "end": 4.13,
+    "word": " Alright,",
+    "prob": 0.15
+   },
+   {
+    "start": 4.33,
+    "end": 4.53,
+    "word": " we'll",
+    "prob": 0.53
+   },
+   {
+    "start": 4.53,
+    "end": 4.53,
+    "word": " see",
+    "prob": 0.78
+   },
+   {
+    "start": 4.53,
+    "end": 4.85,
+    "word": " you",
+    "prob": 0.91
+   },
+   {
+    "start": 4.85,
+    "end": 4.85,
+    "word": " later",
+    "prob": 0.18
+   }
+  ]
+ }
+]

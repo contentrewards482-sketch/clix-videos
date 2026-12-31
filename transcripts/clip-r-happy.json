@@ -1,0 +1,453 @@
+[
+ {
+  "start": 0.0,
+  "end": 27.09,
+  "text": "I made one of these for Happygale. Look at that. Happygale, that's for you. Okay, way cooler than this. This one is made with love. That's right, because dude, everybody knows, man, that it's all about you, right? So Happygale, right there, that's for you. Here. Alright, that's it, that's it. Yeah, alright, here we go. Yeah, I know you don't know. What do you think you fucking live here? Yeah, you like cockroaches?",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.34,
+    "word": " I",
+    "prob": 0.62
+   },
+   {
+    "start": 0.34,
+    "end": 0.5,
+    "word": " made",
+    "prob": 0.97
+   },
+   {
+    "start": 0.5,
+    "end": 0.68,
+    "word": " one",
+    "prob": 0.99
+   },
+   {
+    "start": 0.68,
+    "end": 0.78,
+    "word": " of",
+    "prob": 1.0
+   },
+   {
+    "start": 0.78,
+    "end": 0.92,
+    "word": " these",
+    "prob": 1.0
+   },
+   {
+    "start": 0.92,
+    "end": 1.12,
+    "word": " for",
+    "prob": 1.0
+   },
+   {
+    "start": 1.12,
+    "end": 1.76,
+    "word": " Happygale.",
+    "prob": 0.49
+   },
+   {
+    "start": 2.06,
+    "end": 2.46,
+    "word": " Look",
+    "prob": 0.97
+   },
+   {
+    "start": 2.46,
+    "end": 2.56,
+    "word": " at",
+    "prob": 1.0
+   },
+   {
+    "start": 2.56,
+    "end": 2.76,
+    "word": " that.",
+    "prob": 1.0
+   },
+   {
+    "start": 2.98,
+    "end": 3.4,
+    "word": " Happygale,",
+    "prob": 0.93
+   },
+   {
+    "start": 3.84,
+    "end": 4.02,
+    "word": " that's",
+    "prob": 0.99
+   },
+   {
+    "start": 4.02,
+    "end": 4.16,
+    "word": " for",
+    "prob": 1.0
+   },
+   {
+    "start": 4.16,
+    "end": 4.38,
+    "word": " you.",
+    "prob": 1.0
+   },
+   {
+    "start": 4.78,
+    "end": 5.16,
+    "word": " Okay,",
+    "prob": 0.75
+   },
+   {
+    "start": 5.5,
+    "end": 5.74,
+    "word": " way",
+    "prob": 0.98
+   },
+   {
+    "start": 5.74,
+    "end": 6.08,
+    "word": " cooler",
+    "prob": 1.0
+   },
+   {
+    "start": 6.08,
+    "end": 6.4,
+    "word": " than",
+    "prob": 0.99
+   },
+   {
+    "start": 6.4,
+    "end": 6.72,
+    "word": " this.",
+    "prob": 1.0
+   },
+   {
+    "start": 7.1,
+    "end": 7.3,
+    "word": " This",
+    "prob": 0.99
+   },
+   {
+    "start": 7.3,
+    "end": 7.48,
+    "word": " one",
+    "prob": 0.99
+   },
+   {
+    "start": 7.48,
+    "end": 7.62,
+    "word": " is",
+    "prob": 0.99
+   },
+   {
+    "start": 7.62,
+    "end": 7.86,
+    "word": " made",
+    "prob": 0.98
+   },
+   {
+    "start": 7.86,
+    "end": 8.1,
+    "word": " with",
+    "prob": 1.0
+   },
+   {
+    "start": 8.1,
+    "end": 8.5,
+    "word": " love.",
+    "prob": 0.96
+   },
+   {
+    "start": 8.96,
+    "end": 9.36,
+    "word": " That's",
+    "prob": 1.0
+   },
+   {
+    "start": 9.36,
+    "end": 9.52,
+    "word": " right,",
+    "prob": 1.0
+   },
+   {
+    "start": 9.7,
+    "end": 9.8,
+    "word": " because",
+    "prob": 0.32
+   },
+   {
+    "start": 9.8,
+    "end": 10.08,
+    "word": " dude,",
+    "prob": 0.85
+   },
+   {
+    "start": 10.36,
+    "end": 10.72,
+    "word": " everybody",
+    "prob": 0.99
+   },
+   {
+    "start": 10.72,
+    "end": 11.12,
+    "word": " knows,",
+    "prob": 0.99
+   },
+   {
+    "start": 11.12,
+    "end": 11.46,
+    "word": " man,",
+    "prob": 0.99
+   },
+   {
+    "start": 11.48,
+    "end": 11.62,
+    "word": " that",
+    "prob": 0.99
+   },
+   {
+    "start": 11.62,
+    "end": 11.76,
+    "word": " it's",
+    "prob": 0.99
+   },
+   {
+    "start": 11.76,
+    "end": 11.88,
+    "word": " all",
+    "prob": 1.0
+   },
+   {
+    "start": 11.88,
+    "end": 12.06,
+    "word": " about",
+    "prob": 1.0
+   },
+   {
+    "start": 12.06,
+    "end": 12.3,
+    "word": " you,",
+    "prob": 1.0
+   },
+   {
+    "start": 12.4,
+    "end": 12.54,
+    "word": " right?",
+    "prob": 1.0
+   },
+   {
+    "start": 12.8,
+    "end": 13.12,
+    "word": " So",
+    "prob": 0.91
+   },
+   {
+    "start": 13.12,
+    "end": 13.76,
+    "word": " Happygale,",
+    "prob": 0.86
+   },
+   {
+    "start": 13.94,
+    "end": 14.02,
+    "word": " right",
+    "prob": 0.99
+   },
+   {
+    "start": 14.02,
+    "end": 14.3,
+    "word": " there,",
+    "prob": 1.0
+   },
+   {
+    "start": 14.46,
+    "end": 14.86,
+    "word": " that's",
+    "prob": 1.0
+   },
+   {
+    "start": 14.86,
+    "end": 14.98,
+    "word": " for",
+    "prob": 1.0
+   },
+   {
+    "start": 14.98,
+    "end": 15.24,
+    "word": " you.",
+    "prob": 1.0
+   },
+   {
+    "start": 15.62,
+    "end": 15.64,
+    "word": " Here.",
+    "prob": 0.48
+   },
+   {
+    "start": 16.52,
+    "end": 16.96,
+    "word": " Alright,",
+    "prob": 0.13
+   },
+   {
+    "start": 17.42,
+    "end": 17.56,
+    "word": " that's",
+    "prob": 0.33
+   },
+   {
+    "start": 17.56,
+    "end": 17.56,
+    "word": " it,",
+    "prob": 0.77
+   },
+   {
+    "start": 18.3,
+    "end": 18.8,
+    "word": " that's",
+    "prob": 0.51
+   },
+   {
+    "start": 18.8,
+    "end": 18.84,
+    "word": " it.",
+    "prob": 0.66
+   },
+   {
+    "start": 19.82,
+    "end": 19.82,
+    "word": " Yeah,",
+    "prob": 0.46
+   },
+   {
+    "start": 20.14,
+    "end": 20.38,
+    "word": " alright,",
+    "prob": 0.92
+   },
+   {
+    "start": 20.6,
+    "end": 20.66,
+    "word": " here",
+    "prob": 0.99
+   },
+   {
+    "start": 20.66,
+    "end": 20.78,
+    "word": " we",
+    "prob": 0.94
+   },
+   {
+    "start": 20.78,
+    "end": 21.0,
+    "word": " go.",
+    "prob": 1.0
+   },
+   {
+    "start": 23.29,
+    "end": 23.61,
+    "word": " Yeah,",
+    "prob": 0.85
+   },
+   {
+    "start": 24.09,
+    "end": 24.47,
+    "word": " I",
+    "prob": 0.56
+   },
+   {
+    "start": 24.47,
+    "end": 24.57,
+    "word": " know",
+    "prob": 0.95
+   },
+   {
+    "start": 24.57,
+    "end": 24.69,
+    "word": " you",
+    "prob": 0.4
+   },
+   {
+    "start": 24.69,
+    "end": 24.73,
+    "word": " don't",
+    "prob": 0.76
+   },
+   {
+    "start": 24.73,
+    "end": 25.01,
+    "word": " know.",
+    "prob": 0.88
+   },
+   {
+    "start": 25.05,
+    "end": 25.13,
+    "word": " What",
+    "prob": 0.22
+   },
+   {
+    "start": 25.13,
+    "end": 25.13,
+    "word": " do",
+    "prob": 0.59
+   },
+   {
+    "start": 25.13,
+    "end": 25.21,
+    "word": " you",
+    "prob": 0.97
+   },
+   {
+    "start": 25.21,
+    "end": 25.33,
+    "word": " think",
+    "prob": 0.18
+   },
+   {
+    "start": 25.33,
+    "end": 25.73,
+    "word": " you",
+    "prob": 0.81
+   },
+   {
+    "start": 25.73,
+    "end": 25.73,
+    "word": " fucking",
+    "prob": 0.82
+   },
+   {
+    "start": 25.73,
+    "end": 25.87,
+    "word": " live",
+    "prob": 0.96
+   },
+   {
+    "start": 25.87,
+    "end": 26.07,
+    "word": " here?",
+    "prob": 0.99
+   },
+   {
+    "start": 26.21,
+    "end": 26.27,
+    "word": " Yeah,",
+    "prob": 0.45
+   },
+   {
+    "start": 26.35,
+    "end": 26.41,
+    "word": " you",
+    "prob": 0.39
+   },
+   {
+    "start": 26.41,
+    "end": 26.55,
+    "word": " like",
+    "prob": 0.64
+   },
+   {
+    "start": 26.55,
+    "end": 27.09,
+    "word": " cockroaches?",
+    "prob": 0.97
+   }
+  ]
+ }
+]

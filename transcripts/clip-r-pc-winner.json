@@ -1,0 +1,557 @@
+[
+ {
+  "start": 0.0,
+  "end": 23.75,
+  "text": "Yo, alright, alright, I'm gonna give you a, Joshreyl, can you get this kid's address? I'm gonna give him a clicksmith's PC, it's gonna be like 2,000 means, well cost 2,000 means, it's a good PC, like 50 something. It's actually a good PC though, it's really, it's nice bro. You're so nice to do, you scam him? True, but I'm not gonna scam him. I'm a man in my ward, give him 2 months. Clix meets a chill bro, girls.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.12,
+    "word": " Yo,",
+    "prob": 0.82
+   },
+   {
+    "start": 2.52,
+    "end": 2.68,
+    "word": " alright,",
+    "prob": 0.23
+   },
+   {
+    "start": 3.4,
+    "end": 3.54,
+    "word": " alright,",
+    "prob": 0.8
+   },
+   {
+    "start": 3.74,
+    "end": 3.76,
+    "word": " I'm",
+    "prob": 0.93
+   },
+   {
+    "start": 3.76,
+    "end": 3.88,
+    "word": " gonna",
+    "prob": 0.82
+   },
+   {
+    "start": 3.88,
+    "end": 4.06,
+    "word": " give",
+    "prob": 0.99
+   },
+   {
+    "start": 4.06,
+    "end": 4.24,
+    "word": " you",
+    "prob": 0.97
+   },
+   {
+    "start": 4.24,
+    "end": 4.44,
+    "word": " a,",
+    "prob": 0.74
+   },
+   {
+    "start": 4.88,
+    "end": 5.44,
+    "word": " Joshreyl,",
+    "prob": 0.01
+   },
+   {
+    "start": 5.44,
+    "end": 5.5,
+    "word": " can",
+    "prob": 0.76
+   },
+   {
+    "start": 5.5,
+    "end": 5.54,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 5.54,
+    "end": 5.64,
+    "word": " get",
+    "prob": 0.84
+   },
+   {
+    "start": 5.64,
+    "end": 5.76,
+    "word": " this",
+    "prob": 0.88
+   },
+   {
+    "start": 5.76,
+    "end": 5.98,
+    "word": " kid's",
+    "prob": 0.93
+   },
+   {
+    "start": 5.98,
+    "end": 6.18,
+    "word": " address?",
+    "prob": 0.98
+   },
+   {
+    "start": 6.4,
+    "end": 6.5,
+    "word": " I'm",
+    "prob": 1.0
+   },
+   {
+    "start": 6.5,
+    "end": 6.56,
+    "word": " gonna",
+    "prob": 0.97
+   },
+   {
+    "start": 6.56,
+    "end": 6.7,
+    "word": " give",
+    "prob": 0.99
+   },
+   {
+    "start": 6.7,
+    "end": 6.8,
+    "word": " him",
+    "prob": 0.97
+   },
+   {
+    "start": 6.8,
+    "end": 6.88,
+    "word": " a",
+    "prob": 0.98
+   },
+   {
+    "start": 6.88,
+    "end": 7.36,
+    "word": " clicksmith's",
+    "prob": 0.58
+   },
+   {
+    "start": 7.36,
+    "end": 7.42,
+    "word": " PC,",
+    "prob": 0.92
+   },
+   {
+    "start": 7.72,
+    "end": 7.72,
+    "word": " it's",
+    "prob": 0.98
+   },
+   {
+    "start": 7.72,
+    "end": 7.82,
+    "word": " gonna",
+    "prob": 0.96
+   },
+   {
+    "start": 7.82,
+    "end": 7.92,
+    "word": " be",
+    "prob": 0.99
+   },
+   {
+    "start": 7.92,
+    "end": 7.96,
+    "word": " like",
+    "prob": 0.92
+   },
+   {
+    "start": 7.96,
+    "end": 8.16,
+    "word": " 2",
+    "prob": 0.31
+   },
+   {
+    "start": 8.16,
+    "end": 8.5,
+    "word": ",000",
+    "prob": 0.99
+   },
+   {
+    "start": 8.5,
+    "end": 8.64,
+    "word": " means,",
+    "prob": 0.65
+   },
+   {
+    "start": 8.88,
+    "end": 8.94,
+    "word": " well",
+    "prob": 0.46
+   },
+   {
+    "start": 8.94,
+    "end": 9.14,
+    "word": " cost",
+    "prob": 0.59
+   },
+   {
+    "start": 9.14,
+    "end": 9.3,
+    "word": " 2",
+    "prob": 0.98
+   },
+   {
+    "start": 9.3,
+    "end": 9.5,
+    "word": ",000",
+    "prob": 1.0
+   },
+   {
+    "start": 9.5,
+    "end": 9.64,
+    "word": " means,",
+    "prob": 0.91
+   },
+   {
+    "start": 9.76,
+    "end": 9.8,
+    "word": " it's",
+    "prob": 0.97
+   },
+   {
+    "start": 9.8,
+    "end": 9.86,
+    "word": " a",
+    "prob": 0.98
+   },
+   {
+    "start": 9.86,
+    "end": 9.94,
+    "word": " good",
+    "prob": 1.0
+   },
+   {
+    "start": 9.94,
+    "end": 10.08,
+    "word": " PC,",
+    "prob": 0.99
+   },
+   {
+    "start": 10.14,
+    "end": 10.34,
+    "word": " like",
+    "prob": 0.94
+   },
+   {
+    "start": 10.34,
+    "end": 10.58,
+    "word": " 50",
+    "prob": 0.96
+   },
+   {
+    "start": 10.58,
+    "end": 10.76,
+    "word": " something.",
+    "prob": 0.72
+   },
+   {
+    "start": 11.58,
+    "end": 11.8,
+    "word": " It's",
+    "prob": 0.98
+   },
+   {
+    "start": 11.8,
+    "end": 11.94,
+    "word": " actually",
+    "prob": 0.99
+   },
+   {
+    "start": 11.94,
+    "end": 12.02,
+    "word": " a",
+    "prob": 0.97
+   },
+   {
+    "start": 12.02,
+    "end": 12.12,
+    "word": " good",
+    "prob": 1.0
+   },
+   {
+    "start": 12.12,
+    "end": 12.26,
+    "word": " PC",
+    "prob": 0.92
+   },
+   {
+    "start": 12.26,
+    "end": 12.52,
+    "word": " though,",
+    "prob": 0.89
+   },
+   {
+    "start": 12.7,
+    "end": 12.76,
+    "word": " it's",
+    "prob": 0.94
+   },
+   {
+    "start": 12.76,
+    "end": 12.86,
+    "word": " really,",
+    "prob": 0.72
+   },
+   {
+    "start": 12.98,
+    "end": 13.46,
+    "word": " it's",
+    "prob": 0.99
+   },
+   {
+    "start": 13.46,
+    "end": 13.6,
+    "word": " nice",
+    "prob": 0.94
+   },
+   {
+    "start": 13.6,
+    "end": 13.76,
+    "word": " bro.",
+    "prob": 0.58
+   },
+   {
+    "start": 14.14,
+    "end": 14.22,
+    "word": " You're",
+    "prob": 0.97
+   },
+   {
+    "start": 14.22,
+    "end": 14.34,
+    "word": " so",
+    "prob": 0.99
+   },
+   {
+    "start": 14.34,
+    "end": 14.52,
+    "word": " nice",
+    "prob": 0.99
+   },
+   {
+    "start": 14.52,
+    "end": 14.64,
+    "word": " to",
+    "prob": 0.66
+   },
+   {
+    "start": 14.64,
+    "end": 14.74,
+    "word": " do,",
+    "prob": 0.75
+   },
+   {
+    "start": 14.8,
+    "end": 14.82,
+    "word": " you",
+    "prob": 0.97
+   },
+   {
+    "start": 14.82,
+    "end": 15.02,
+    "word": " scam",
+    "prob": 0.88
+   },
+   {
+    "start": 15.02,
+    "end": 15.22,
+    "word": " him?",
+    "prob": 0.45
+   },
+   {
+    "start": 15.48,
+    "end": 15.58,
+    "word": " True,",
+    "prob": 0.97
+   },
+   {
+    "start": 15.96,
+    "end": 16.16,
+    "word": " but",
+    "prob": 0.97
+   },
+   {
+    "start": 16.16,
+    "end": 16.96,
+    "word": " I'm",
+    "prob": 0.9
+   },
+   {
+    "start": 16.96,
+    "end": 17.08,
+    "word": " not",
+    "prob": 1.0
+   },
+   {
+    "start": 17.08,
+    "end": 17.18,
+    "word": " gonna",
+    "prob": 0.96
+   },
+   {
+    "start": 17.18,
+    "end": 17.36,
+    "word": " scam",
+    "prob": 0.98
+   },
+   {
+    "start": 17.36,
+    "end": 17.54,
+    "word": " him.",
+    "prob": 0.99
+   },
+   {
+    "start": 18.16,
+    "end": 18.3,
+    "word": " I'm",
+    "prob": 0.72
+   },
+   {
+    "start": 18.3,
+    "end": 18.36,
+    "word": " a",
+    "prob": 0.65
+   },
+   {
+    "start": 18.36,
+    "end": 18.44,
+    "word": " man",
+    "prob": 0.55
+   },
+   {
+    "start": 18.44,
+    "end": 18.58,
+    "word": " in",
+    "prob": 0.57
+   },
+   {
+    "start": 18.58,
+    "end": 18.68,
+    "word": " my",
+    "prob": 0.99
+   },
+   {
+    "start": 18.68,
+    "end": 18.9,
+    "word": " ward,",
+    "prob": 0.83
+   },
+   {
+    "start": 19.16,
+    "end": 19.18,
+    "word": " give",
+    "prob": 0.81
+   },
+   {
+    "start": 19.18,
+    "end": 19.3,
+    "word": " him",
+    "prob": 0.88
+   },
+   {
+    "start": 19.3,
+    "end": 19.36,
+    "word": " 2",
+    "prob": 0.14
+   },
+   {
+    "start": 19.36,
+    "end": 19.48,
+    "word": " months.",
+    "prob": 0.96
+   },
+   {
+    "start": 22.49,
+    "end": 22.77,
+    "word": " Clix",
+    "prob": 0.2
+   },
+   {
+    "start": 22.77,
+    "end": 22.93,
+    "word": " meets",
+    "prob": 0.03
+   },
+   {
+    "start": 22.93,
+    "end": 23.05,
+    "word": " a",
+    "prob": 0.5
+   },
+   {
+    "start": 23.05,
+    "end": 23.21,
+    "word": " chill",
+    "prob": 0.58
+   },
+   {
+    "start": 23.21,
+    "end": 23.41,
+    "word": " bro,",
+    "prob": 0.84
+   },
+   {
+    "start": 23.61,
+    "end": 23.75,
+    "word": " girls.",
+    "prob": 0.93
+   }
+  ]
+ },
+ {
+  "start": 23.75,
+  "end": 23.89,
+  "text": "Yeah, girls.",
+  "words": [
+   {
+    "start": 23.75,
+    "end": 23.75,
+    "word": " Yeah,",
+    "prob": 0.0
+   },
+   {
+    "start": 23.85,
+    "end": 23.89,
+    "word": " girls.",
+    "prob": 0.59
+   }
+  ]
+ },
+ {
+  "start": 23.91,
+  "end": 23.95,
+  "text": "That's a good excuse.",
+  "words": [
+   {
+    "start": 23.91,
+    "end": 23.93,
+    "word": " That's",
+    "prob": 0.29
+   },
+   {
+    "start": 23.93,
+    "end": 23.93,
+    "word": " a",
+    "prob": 0.09
+   },
+   {
+    "start": 23.93,
+    "end": 23.93,
+    "word": " good",
+    "prob": 0.18
+   },
+   {
+    "start": 23.93,
+    "end": 23.95,
+    "word": " excuse.",
+    "prob": 0.0
+   }
+  ]
+ }
+]

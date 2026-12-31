@@ -1,0 +1,364 @@
+[
+ {
+  "start": 0.0,
+  "end": 9.8,
+  "text": "The twig of me out, bro. Okay, we should reach out in the living room? Yeah, yeah, yeah. Boys! Lando. Lando. What is this, bro? I think Lando.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.3,
+    "word": " The",
+    "prob": 0.13
+   },
+   {
+    "start": 0.3,
+    "end": 0.48,
+    "word": " twig",
+    "prob": 0.53
+   },
+   {
+    "start": 0.48,
+    "end": 0.54,
+    "word": " of",
+    "prob": 0.19
+   },
+   {
+    "start": 0.54,
+    "end": 0.64,
+    "word": " me",
+    "prob": 0.91
+   },
+   {
+    "start": 0.64,
+    "end": 0.78,
+    "word": " out,",
+    "prob": 0.98
+   },
+   {
+    "start": 0.9,
+    "end": 1.02,
+    "word": " bro.",
+    "prob": 0.81
+   },
+   {
+    "start": 1.3,
+    "end": 1.54,
+    "word": " Okay,",
+    "prob": 0.89
+   },
+   {
+    "start": 1.7,
+    "end": 1.86,
+    "word": " we",
+    "prob": 0.23
+   },
+   {
+    "start": 1.86,
+    "end": 1.9,
+    "word": " should",
+    "prob": 0.92
+   },
+   {
+    "start": 1.9,
+    "end": 2.06,
+    "word": " reach",
+    "prob": 0.97
+   },
+   {
+    "start": 2.06,
+    "end": 2.1,
+    "word": " out",
+    "prob": 0.08
+   },
+   {
+    "start": 2.1,
+    "end": 2.18,
+    "word": " in",
+    "prob": 0.75
+   },
+   {
+    "start": 2.18,
+    "end": 2.24,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 2.24,
+    "end": 2.32,
+    "word": " living",
+    "prob": 0.96
+   },
+   {
+    "start": 2.32,
+    "end": 2.5,
+    "word": " room?",
+    "prob": 1.0
+   },
+   {
+    "start": 2.66,
+    "end": 2.76,
+    "word": " Yeah,",
+    "prob": 0.54
+   },
+   {
+    "start": 2.78,
+    "end": 2.9,
+    "word": " yeah,",
+    "prob": 0.31
+   },
+   {
+    "start": 2.9,
+    "end": 3.06,
+    "word": " yeah.",
+    "prob": 0.43
+   },
+   {
+    "start": 3.06,
+    "end": 3.22,
+    "word": " Boys!",
+    "prob": 0.4
+   },
+   {
+    "start": 5.82,
+    "end": 6.18,
+    "word": " Lando.",
+    "prob": 0.74
+   },
+   {
+    "start": 6.78,
+    "end": 7.14,
+    "word": " Lando.",
+    "prob": 0.99
+   },
+   {
+    "start": 7.68,
+    "end": 7.9,
+    "word": " What",
+    "prob": 0.96
+   },
+   {
+    "start": 7.9,
+    "end": 8.02,
+    "word": " is",
+    "prob": 1.0
+   },
+   {
+    "start": 8.02,
+    "end": 8.16,
+    "word": " this,",
+    "prob": 1.0
+   },
+   {
+    "start": 8.22,
+    "end": 8.32,
+    "word": " bro?",
+    "prob": 0.96
+   },
+   {
+    "start": 8.84,
+    "end": 9.0,
+    "word": " I",
+    "prob": 0.47
+   },
+   {
+    "start": 9.0,
+    "end": 9.34,
+    "word": " think",
+    "prob": 0.99
+   },
+   {
+    "start": 9.34,
+    "end": 9.8,
+    "word": " Lando.",
+    "prob": 0.75
+   }
+  ]
+ },
+ {
+  "start": 10.62,
+  "end": 28.98,
+  "text": "Why is there rain deers in my crib? Rain deers in the crib. They're fake, bro, they're fake. Katosun? Two. We are they giving away? Are they giving away PCs?",
+  "words": [
+   {
+    "start": 10.62,
+    "end": 10.98,
+    "word": " Why",
+    "prob": 0.08
+   },
+   {
+    "start": 10.98,
+    "end": 11.18,
+    "word": " is",
+    "prob": 0.5
+   },
+   {
+    "start": 11.18,
+    "end": 11.28,
+    "word": " there",
+    "prob": 0.93
+   },
+   {
+    "start": 11.28,
+    "end": 11.5,
+    "word": " rain",
+    "prob": 0.07
+   },
+   {
+    "start": 11.5,
+    "end": 11.76,
+    "word": " deers",
+    "prob": 0.55
+   },
+   {
+    "start": 11.76,
+    "end": 11.96,
+    "word": " in",
+    "prob": 0.95
+   },
+   {
+    "start": 11.96,
+    "end": 12.14,
+    "word": " my",
+    "prob": 0.81
+   },
+   {
+    "start": 12.14,
+    "end": 12.36,
+    "word": " crib?",
+    "prob": 0.99
+   },
+   {
+    "start": 12.98,
+    "end": 13.12,
+    "word": " Rain",
+    "prob": 0.78
+   },
+   {
+    "start": 22.18,
+    "end": 22.5,
+    "word": " deers",
+    "prob": 0.99
+   },
+   {
+    "start": 22.5,
+    "end": 22.66,
+    "word": " in",
+    "prob": 0.99
+   },
+   {
+    "start": 22.66,
+    "end": 22.74,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 22.74,
+    "end": 22.96,
+    "word": " crib.",
+    "prob": 0.99
+   },
+   {
+    "start": 23.18,
+    "end": 23.3,
+    "word": " They're",
+    "prob": 0.55
+   },
+   {
+    "start": 23.3,
+    "end": 23.48,
+    "word": " fake,",
+    "prob": 0.38
+   },
+   {
+    "start": 23.7,
+    "end": 23.76,
+    "word": " bro,",
+    "prob": 0.56
+   },
+   {
+    "start": 23.86,
+    "end": 23.94,
+    "word": " they're",
+    "prob": 0.99
+   },
+   {
+    "start": 23.94,
+    "end": 24.14,
+    "word": " fake.",
+    "prob": 1.0
+   },
+   {
+    "start": 24.44,
+    "end": 24.8,
+    "word": " Katosun?",
+    "prob": 0.34
+   },
+   {
+    "start": 24.96,
+    "end": 25.02,
+    "word": " Two.",
+    "prob": 0.46
+   },
+   {
+    "start": 26.66,
+    "end": 26.66,
+    "word": " We",
+    "prob": 0.19
+   },
+   {
+    "start": 26.66,
+    "end": 26.94,
+    "word": " are",
+    "prob": 0.97
+   },
+   {
+    "start": 26.94,
+    "end": 27.1,
+    "word": " they",
+    "prob": 0.59
+   },
+   {
+    "start": 27.1,
+    "end": 27.32,
+    "word": " giving",
+    "prob": 0.99
+   },
+   {
+    "start": 27.32,
+    "end": 27.58,
+    "word": " away?",
+    "prob": 0.99
+   },
+   {
+    "start": 28.04,
+    "end": 28.4,
+    "word": " Are",
+    "prob": 0.8
+   },
+   {
+    "start": 28.4,
+    "end": 28.52,
+    "word": " they",
+    "prob": 1.0
+   },
+   {
+    "start": 28.52,
+    "end": 28.66,
+    "word": " giving",
+    "prob": 1.0
+   },
+   {
+    "start": 28.66,
+    "end": 28.84,
+    "word": " away",
+    "prob": 0.94
+   },
+   {
+    "start": 28.84,
+    "end": 28.98,
+    "word": " PCs?",
+    "prob": 0.96
+   }
+  ]
+ }
+]

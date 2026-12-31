@@ -1,0 +1,111 @@
+[
+ {
+  "start": 0.94,
+  "end": 29.77,
+  "text": "What the fuck did I just get myself into? Look at this fucking monster cause holy shit",
+  "words": [
+   {
+    "start": 0.94,
+    "end": 1.68,
+    "word": " What",
+    "prob": 0.15
+   },
+   {
+    "start": 1.68,
+    "end": 1.96,
+    "word": " the",
+    "prob": 0.31
+   },
+   {
+    "start": 1.96,
+    "end": 3.08,
+    "word": " fuck",
+    "prob": 0.82
+   },
+   {
+    "start": 3.08,
+    "end": 3.62,
+    "word": " did",
+    "prob": 0.87
+   },
+   {
+    "start": 3.62,
+    "end": 3.82,
+    "word": " I",
+    "prob": 0.94
+   },
+   {
+    "start": 3.82,
+    "end": 4.18,
+    "word": " just",
+    "prob": 0.98
+   },
+   {
+    "start": 4.18,
+    "end": 4.34,
+    "word": " get",
+    "prob": 0.98
+   },
+   {
+    "start": 4.34,
+    "end": 4.78,
+    "word": " myself",
+    "prob": 0.99
+   },
+   {
+    "start": 4.78,
+    "end": 5.36,
+    "word": " into?",
+    "prob": 0.97
+   },
+   {
+    "start": 8.44,
+    "end": 9.5,
+    "word": " Look",
+    "prob": 0.51
+   },
+   {
+    "start": 11.61,
+    "end": 24.71,
+    "word": " at",
+    "prob": 0.91
+   },
+   {
+    "start": 24.71,
+    "end": 24.87,
+    "word": " this",
+    "prob": 0.41
+   },
+   {
+    "start": 24.87,
+    "end": 25.35,
+    "word": " fucking",
+    "prob": 0.89
+   },
+   {
+    "start": 25.35,
+    "end": 26.41,
+    "word": " monster",
+    "prob": 0.4
+   },
+   {
+    "start": 26.41,
+    "end": 26.77,
+    "word": " cause",
+    "prob": 0.08
+   },
+   {
+    "start": 26.77,
+    "end": 28.45,
+    "word": " holy",
+    "prob": 0.55
+   },
+   {
+    "start": 28.45,
+    "end": 29.77,
+    "word": " shit",
+    "prob": 0.72
+   }
+  ]
+ }
+]
