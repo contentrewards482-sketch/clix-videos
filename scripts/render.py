@@ -519,6 +519,7 @@ def main():
             "out": clip["out"],
             "title": clip.get("title", ""),
             "hook": clip.get("title", ""),
+            "virality": clip.get("virality", ""),
             "caption": clip.get("caption", ""),
             "hashtags": clip.get("hashtags", ""),
             "seconds": round(sum(float(s["end"]) - float(s.get("start", 0))

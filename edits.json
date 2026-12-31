@@ -1,3 +1,326 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "out": "01-30-kills",
+      "title": "Clix Drops 30 Kills and Completely Loses It 😳",
+      "story": "How many kills was that?",
+      "color": "#FF8A00",
+      "virality": 9.1,
+      "caption": "Clix and his squad drop 30 kills and lose it 😳\nHow many kills do you get?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #clips #fyp #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-omg", "start": 26.8, "end": 39.8}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 1.4, "lines": [["w", "\"SLAM!\""], ["y", "\"LET'S GO!\""]]},
+        {"from": 1.4, "to": 4.1, "lines": [["w", "\"WE DID IT!\""], ["y", "\"WE'RE ACTUALLY NASTY\""]]},
+        {"from": 4.1, "to": 7.2, "lines": [["w", "\"BACK OUT,\""], ["y", "\"BACK OUT QUICK\""]]},
+        {"from": 7.2, "to": 9.4, "lines": [["w", "\"HOW MANY KILLS?\""], ["r", "\"I THINK 30\""]]},
+        {"from": 9.4, "to": 13.0, "lines": [["w", "\"LET'S GO BRO\""], ["y", "\"THAT'S 30 KILLS\""]]}
+      ]
+    },
+    {
+      "out": "02-reindeer",
+      "title": "Clix Meets a Real Reindeer — \"Wait, Is He Real?\" 😳",
+      "story": "Wait — is it real?",
+      "color": "#00A88A",
+      "virality": 9.0,
+      "caption": "Clix meets a real-life reindeer and can't believe it 😳\nHave you ever seen one?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #irl #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-reindeer", "start": 9.0, "end": 16.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 1.5, "lines": [["w", "\"WAIT,\""], ["y", "\"IS HE REAL?\""]]},
+        {"from": 1.5, "to": 3.4, "lines": [["w", "\"THAT'S THE REINDEER\""], ["y", "\"THAT'S HOW BIG THEY ARE\""]]},
+        {"from": 3.4, "to": 4.6, "lines": [["w", "\"OH MY GOD,\""], ["r", "\"IT'S REAL\""]]},
+        {"from": 4.6, "to": 7.0, "lines": [["w", "\"YO.\""], ["y", "\"HI.\""]]}
+      ]
+    },
+    {
+      "out": "03-drake-live",
+      "title": "Drake Is Performing LIVE in Fortnite and Clix Can't Believe It 😳",
+      "story": "Is Drake actually live?",
+      "color": "#2B8AFF",
+      "virality": 8.9,
+      "caption": "Drake's Fortnite concert might actually be live and Clix loses it 😳\nAre you watching it?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #drake #fyp #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-drake", "start": 1.2, "end": 13.8}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.0, "lines": [["w", "\"DRAKE POSTED BEHIND THE SCENES\""], ["y", "\"OF HIS FORTNITE CONCERT\""]]},
+        {"from": 3.0, "to": 6.6, "lines": [["w", "\"WAIT, WAIT\""], ["y", "\"IT'S LITERALLY LIVE\""]]},
+        {"from": 6.6, "to": 10.8, "lines": [["w", "\"THIS LITERALLY MEANS\""], ["r", "\"IT'S LIVE, LIVE\""]]},
+        {"from": 10.8, "to": 12.6, "lines": [["w", "\"HOLY SHIT\""], ["y", "\"DRAKE IS LIVE\""]]}
+      ]
+    },
+    {
+      "out": "04-tapcap-popup",
+      "title": "Chaos at the TapCap Pop-Up — Clix Can't Believe It 😳",
+      "story": "What's happening at the pop-up?",
+      "color": "#E0218A",
+      "virality": 8.8,
+      "caption": "Clix's TapCap pop-up got crazy and he loved it 😳\nWould you go?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #tapcap #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-tapcap-fans", "start": 0.0, "end": 29.8}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 1.6, "lines": [["w", "\"YO, LOOK AT THAT\""], ["y", "\"WHAT THE FUCK?\""]]},
+        {"from": 1.6, "to": 13.3, "lines": [["w", "\"GO TO THE POP-UP\""], ["y", "\"BE SMART\""]]},
+        {"from": 13.3, "to": 16.8, "lines": [["w", "\"OH, OH NO\""], ["y", "\"LOOK, BE SMART\""]]},
+        {"from": 16.8, "to": 21.8, "lines": [["w", "\"MAKE SURE YOU\""], ["y", "\"DON'T HAVE ANY\""]]},
+        {"from": 21.8, "to": 25.1, "lines": [["w", "\"BACK UP, BACK UP\""], ["y", "\"BACK UP, BACK UP\""]]},
+        {"from": 25.1, "to": 29.8, "lines": [["w", "\"WHAT'S UP BRO?\""], ["r", "\"HOLY SHIT\""]]}
+      ]
+    },
+    {
+      "out": "05-tfue-duo",
+      "title": "Clix Spots Tfue in the Tfue Cup — \"This Is Just Broken\" 😳",
+      "story": "Is Tfue really playing?",
+      "color": "#7828C8",
+      "virality": 8.7,
+      "caption": "Clix finds out Tfue is playing and can't handle it 😳\nWould you duo with him?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #tfue #fyp #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-tfue-react", "start": 7.0, "end": 26.2}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 2.6, "lines": [["w", "\"YO, IS THAT ME BRO?\""]]},
+        {"from": 2.6, "to": 5.8, "lines": [["w", "\"YO, I'M UP\""], ["y", "\"YOU GOT 30 SECONDS\""]]},
+        {"from": 5.8, "to": 13.6, "lines": [["w", "\"GIVE ME MY DUO\""], ["y", "\"THE GOAT T-FU\""]]},
+        {"from": 13.6, "to": 16.0, "lines": [["w", "\"T-FU'S PLAYING?\""], ["y", "\"OH, YEAH\""]]},
+        {"from": 16.0, "to": 19.2, "lines": [["w", "\"THIS IS JUST BROKEN\""], ["r", "\"COME ON MAN\""]]}
+      ]
+    },
+    {
+      "out": "06-40k-clipping",
+      "title": "Clix Shocked Someone Made $40K Off ONE Clip 😳",
+      "story": "He made $40K off one clip?",
+      "color": "#FF3B3B",
+      "virality": 8.5,
+      "caption": "Clix finds out a clipper made 40 grand off one clip 😳\nIs clipping worth it?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #clipping #fyp #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-made-what", "start": 0.5, "end": 17.5}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.6, "lines": [["w", "\"HOW MUCH MONEY DO YOU MAKE\""], ["y", "\"OFF A CLIPPING?\""]]},
+        {"from": 3.6, "to": 6.5, "lines": [["w", "\"YOU MADE 40 GRAND\""], ["r", "\"OFF ONE CLIPPING?\""]]},
+        {"from": 6.5, "to": 9.3, "lines": [["w", "\"YOU BOUGHT THAT\""], ["y", "\"OFF OF A REACH?\""]]},
+        {"from": 9.3, "to": 15.6, "lines": [["w", "\"KEEP GOING BRO\""], ["y", "\"THAT WAS A BANGER\""]]},
+        {"from": 15.6, "to": 17.0, "lines": [["w", "\"IT WAS VERY GOOD\""], ["y", "\"VERY GOOD\""]]}
+      ]
+    },
+    {
+      "out": "07-pc-winner",
+      "title": "Clix Gives a Fan a PC — \"You're Not Scamming Him?\" 😳",
+      "story": "Is he scamming the winner?",
+      "color": "#1DB954",
+      "virality": 8.5,
+      "caption": "Clix is giving a fan a PC and chat thinks it's a scam 😭\nWould you trust it?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #giveaway #fyp #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-pc-winner", "start": 2.8, "end": 19.8}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 1.0, "lines": [["w", "\"ALRIGHT, ALRIGHT\""]]},
+        {"from": 1.0, "to": 4.6, "lines": [["w", "\"I'M GONNA GIVE THIS KID\""], ["y", "\"A CLIX PC\""]]},
+        {"from": 4.6, "to": 11.2, "lines": [["w", "\"IT'S A GOOD PC\""], ["y", "\"IT'S ACTUALLY NICE BRO\""]]},
+        {"from": 11.2, "to": 12.7, "lines": [["w", "\"YOU'RE SO NICE TO DO\""], ["y", "\"YOU SCAM HIM?\""]]},
+        {"from": 12.7, "to": 15.3, "lines": [["w", "\"TRUE, BUT I'M NOT\""], ["r", "\"GONNA SCAM HIM\""]]},
+        {"from": 15.3, "to": 17.0, "lines": [["w", "\"I'M A MAN OF MY WORD\""], ["y", "\"GIVE HIM 2 MONTHS\""]]}
+      ]
+    },
+    {
+      "out": "08-tfue-leak",
+      "title": "Clix Accidentally LEAKS a $100,000 Tournament 😳",
+      "story": "Did Clix just leak a $100K cup?",
+      "color": "#00B8D9",
+      "virality": 8.4,
+      "caption": "Clix thinks he leaked a $100,000 Fortnite tournament 😳\nWould you leak it?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #tfue #fyp #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-tfue-cup", "start": 12.0, "end": 42.8}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 2.5, "lines": [["w", "\"WAIT, AM I LEAKING\""], ["y", "\"OR IS THIS BAD?\""]]},
+        {"from": 2.5, "to": 6.2, "lines": [["w", "\"CHAT, PLEASE TELL ME\""], ["y", "\"THIS IS PUBLIC\""]]},
+        {"from": 6.2, "to": 15.7, "lines": [["w", "\"NERFED PROS\""], ["y", "\"CAN ONLY USE PISTOLS\""]]},
+        {"from": 15.7, "to": 19.1, "lines": [["w", "\"WHAT THE FUCK\""], ["y", "\"IS THIS?\""]]},
+        {"from": 19.1, "to": 21.4, "lines": [["w", "\"WAIT...\""], ["r", "\"I LEAKED\""]]},
+        {"from": 21.4, "to": 30.8, "lines": [["w", "\"$100,000 THIS SUNDAY\""], ["y", "\"ZERO BUILD RELOAD SQUADS\""]]}
+      ]
+    },
+    {
+      "out": "09-peterbot-trophy",
+      "title": "Clix Roasts Peterbot With a Trophy — \"We Got a Big L\" 😭",
+      "story": "What's on the Peterbot trophy?",
+      "color": "#3B82F6",
+      "virality": 8.3,
+      "caption": "Clix makes a trophy for Peterbot and it's a big L 😭\nIs he right?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #peterbot #fyp #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-peterbot", "start": 4.9, "end": 29.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.0, "lines": [["w", "\"6X PETERBOT\""], ["y", "\"RIGHT HERE\""]]},
+        {"from": 5.0, "to": 8.3, "lines": [["w", "\"BUT DUDE, CLIX\""], ["y", "\"I GET IT MAN\""]]},
+        {"from": 8.3, "to": 11.4, "lines": [["w", "\"YOU HAVEN'T WON\""], ["y", "\"I GOT A TROPHY FOR YOU TOO\""]]},
+        {"from": 11.4, "to": 15.7, "lines": [["w", "\"THIS REPRESENTS\""], ["y", "\"HOW MANY YOU'VE WON\""]]},
+        {"from": 15.7, "to": 19.4, "lines": [["w", "\"BUT I HAVEN'T\""], ["y", "\"GOT MORE\""]]},
+        {"from": 19.4, "to": 24.1, "lines": [["w", "\"LOOK AT THIS SHIT\""], ["r", "\"WE GOT A BIG L\""]]}
+      ]
+    },
+    {
+      "out": "10-rapid-apology",
+      "title": "Clix Says He Can't Go Back to Rapid 😳",
+      "story": "Why can't Clix forgive Rapid?",
+      "color": "#FF4D8D",
+      "virality": 8.1,
+      "caption": "Clix opens up about Rapid's apology DMs 😳\nWould you forgive him?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #rapid #drama #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-rapid-apology", "start": 0.0, "end": 29.6}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.2, "lines": [["w", "\"I'M NOT MAD ANYMORE\""], ["y", "\"JUST SAD RAPID DID THAT\""]]},
+        {"from": 4.2, "to": 9.8, "lines": [["w", "\"RAPID DM'D ME\""], ["y", "\"FIVE TIMES APOLOGIZING\""]]},
+        {"from": 9.8, "to": 17.7, "lines": [["w", "\"HE WANTS TO PLAY AGAIN\""], ["r", "\"I CAN'T GO BACK\""]]},
+        {"from": 17.7, "to": 23.6, "lines": [["w", "\"I JUST FEEL LIKE\""], ["y", "\"I'LL NEVER BE THE SAME\""]]},
+        {"from": 23.6, "to": 29.6, "lines": [["w", "\"I'M NOT GONNA LIE\""], ["y", "\"I JUST CAN'T\""]]}
+      ]
+    },
+    {
+      "out": "11-happy-gift",
+      "title": "Clix Made a Gift for Happygale — \"Made With Love\" 😭",
+      "story": "What did he make for Happygale?",
+      "color": "#D9A400",
+      "virality": 8.2,
+      "caption": "Clix makes a gift for Happygale and it's actually sweet 😭\nWould you keep it?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #happygale #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-happy", "start": 0.0, "end": 27.1}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 2.0, "lines": [["w", "\"I MADE ONE OF THESE\""], ["y", "\"FOR HAPPYGALE\""]]},
+        {"from": 2.0, "to": 5.0, "lines": [["w", "\"LOOK AT THAT\""], ["y", "\"WAY COOLER THAN THIS\""]]},
+        {"from": 5.0, "to": 8.9, "lines": [["w", "\"THIS ONE IS\""], ["r", "\"MADE WITH LOVE\""]]},
+        {"from": 8.9, "to": 15.4, "lines": [["w", "\"EVERYBODY KNOWS\""], ["y", "\"IT'S ALL ABOUT YOU\""]]},
+        {"from": 15.4, "to": 21.2, "lines": [["w", "\"HERE YOU GO\""], ["y", "\"THAT'S IT\""]]},
+        {"from": 21.2, "to": 27.1, "lines": [["w", "\"WHAT DO YOU THINK\""], ["y", "\"YOU FUCKING LIVE HERE?\""]]}
+      ]
+    },
+    {
+      "out": "12-token-selfish",
+      "title": "Clix Admits He's Selfish With the Token 😳",
+      "story": "Am I valid for wanting it all?",
+      "color": "#F59E0B",
+      "virality": 8.0,
+      "caption": "Clix says he's too selfish to play Squads 😭\nAre you the same?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #fyp #viral #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-token", "start": 4.6, "end": 23.9}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.0, "lines": [["w", "\"WHY DON'T I WANT\""], ["y", "\"TO PLAY SQUADS?\""]]},
+        {"from": 5.0, "to": 10.6, "lines": [["w", "\"IF I GET IT\""], ["y", "\"NOBODY ELSE CAN\""]]},
+        {"from": 10.6, "to": 16.1, "lines": [["w", "\"I'M SELFISH\""], ["r", "\"THAT'S MY MAIN THING\""]]},
+        {"from": 16.1, "to": 19.3, "lines": [["w", "\"AM I VALID\""], ["y", "\"FOR THAT?\""]]}
+      ]
+    },
+    {
+      "out": "13-college-tuition",
+      "title": "Clix Is Paying 20 Fans' College Tuition 😳",
+      "story": "Is Clix paying college tuition?",
+      "color": "#10B981",
+      "virality": 8.0,
+      "caption": "Clix is paying college tuition for 20 fans 😳\nDo you qualify?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #college #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-college", "start": 17.0, "end": 42.2}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 2.5, "lines": [["w", "\"I'M LOOKING FOR\""], ["y", "\"20 PEOPLE\""]]},
+        {"from": 2.5, "to": 6.5, "lines": [["w", "\"IN COLLEGE, IN DEBT\""], ["y", "\"NEED HELP PAYING\""]]},
+        {"from": 6.5, "to": 9.5, "lines": [["r", "\"COLLEGE TUITION\""]]},
+        {"from": 9.5, "to": 17.5, "lines": [["w", "\"FIRST DAY OF CLIXMAS\""], ["y", "\"STARTS WEDNESDAY\""]]},
+        {"from": 17.5, "to": 25.2, "lines": [["w", "\"A DISCORD CALL\""], ["y", "\"TO PAY YOUR COLLEGE TUITION\""]]}
+      ]
+    },
+    {
+      "out": "14-wtf-monster",
+      "title": "Clix Sees Something Insane — \"What Did I Just Get Myself Into?\" 😳",
+      "story": "What did Clix just walk into?",
+      "color": "#0EA5E9",
+      "virality": 8.3,
+      "caption": "Clix walks into something crazy and loses it 😳\nWould you stay?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #fyp #viral #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-wtf", "start": 0.8, "end": 29.8}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.6, "lines": [["w", "\"WHAT THE FUCK\""], ["y", "\"DID I JUST GET MYSELF INTO?\""]]},
+        {"from": 4.6, "to": 23.9, "lines": [["w", "\"LOOK AT THIS\""]]},
+        {"from": 23.9, "to": 29.0, "lines": [["w", "\"THIS FUCKING MONSTER\""], ["r", "\"HOLY SHIT\""]]}
+      ]
+    }
+  ]
 }
