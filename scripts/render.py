@@ -230,9 +230,11 @@ def build_ass(clip, total, words_by_seg):
 
     if clip.get("story"):
         st = wrap_text(esc(str(clip.get("story"))), 21)[:2]
+        col = str(clip.get("color", "#7828C8")).lstrip("#")
+        bgr = (col[4:6] + col[2:4] + col[0:2]).upper() if len(col) == 6 else "C82878"
         lines.append(
             f"Dialogue: 3,{ts(0)},{ts(total)},Story,,0,0,0,,"
-            r"{\an8\pos(540,70)}" + r"\N".join(st)
+            "{\\an8\\pos(540,150)\\c&H00" + bgr + "&}" + r"\N".join(st)
         )
 
     if clip.get("captions", False):
@@ -394,7 +396,11 @@ def render_clip(clip):
         cursor += dur
 
         sw, sh = probe_size(src)
-        cam_y = 250 if clip.get("story") else 64
+        if clip.get("story"):
+            n_lines = len(wrap_text(str(clip.get("story")), 21)[:2])
+            cam_y = 300 if n_lines == 1 else 380
+        else:
+            cam_y = 64
         graph = video_graph(clip.get("layout", "crop"), float(clip.get("cx", 0.5)), sw, sh, cam_y)
         af = ("volume=0.16,aresample=48000" if seg.get("duck")
               else "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000")
