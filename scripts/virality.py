@@ -52,7 +52,7 @@ def main():
         sys.exit(0)
 
     cands = []
-    for f in sorted(TR.glob("vod-*.json")):
+    for f in sorted(TR.glob("vod-q-*.json")):
         try:
             segs = json.loads(f.read_text())
         except Exception:
