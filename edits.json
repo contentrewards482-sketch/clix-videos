@@ -1,3 +1,180 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "out": "01-no-shampoo",
+      "title": "Clix Blames His Wet Hair on His Girlfriend's Missing Shampoo 😭",
+      "story": "no shampoo at his girlfriend's",
+      "caption": "Clix's hair looks wet and he blames his girlfriend's shower 😭\nWhat's your excuse?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #fyp #viral #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-q-intro", "start": 42.15, "end": 67.5}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.2, "lines": [["w", "\"WHAT'S WRONG WITH YOUR FACE?\""], ["y", "\"IT'S WET\""]]},
+        {"from": 4.2, "to": 10.0, "lines": [["w", "\"I DIDN'T USE SHAMPOO TODAY\""], ["y", "\"SO MY HAIR LOOKS WET\""]]},
+        {"from": 10.0, "to": 16.0, "lines": [["w", "\"LAST STREAM OF THE YEAR,"], ["y", "ISN'T THAT INSANE?\""]]},
+        {"from": 16.0, "to": 20.5, "lines": [["w", "\"WHAT HAPPENED"], ["y", "TO MY SHAMPOO?\""]]},
+        {"from": 20.5, "to": 25.35, "lines": [["w", "\"I'M ON MY GIRLFRIEND'S HOUSE\""], ["r", "\"NO SHAMPOO THERE\""]]}
+      ]
+    },
+    {
+      "out": "02-barber-insult",
+      "title": "Clix: \"Every Day You Insult My Hair and My Face\" 😭",
+      "story": "\"what job is your barber?\"",
+      "caption": "Chat insults Clix's hair every single day 😭\nRate the fit — hair included\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #haircut #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-q-intro", "start": 92.8, "end": 116.5}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.5, "lines": [["w", "\"WHAT JOB IS"], ["y", "YOUR BARBER?\""]]},
+        {"from": 4.5, "to": 11.5, "lines": [["w", "\"EVERY DAY YOU INSULT"], ["r", "MY HAIR AND MY FACE\""]]},
+        {"from": 11.5, "to": 17.0, "lines": [["w", "\"WHAT THE FUCK"], ["y", "ARE YOU GUYS SAYING?\""]]},
+        {"from": 17.0, "to": 23.7, "lines": [["w", "\"CAN WE CHANGE THE TITLE"], ["y", "TO LAST STREAM EVER?\""]]}
+      ]
+    },
+    {
+      "out": "03-girlfriend-texted",
+      "title": "Clix Caught Lying About the Shampoo 😭",
+      "story": "\"my girlfriend just texted me\"",
+      "caption": "Clix got caught lying about the shampoo live 😭\nDo you believe him?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #funny #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-q-intro", "start": 112.8, "end": 133.5}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.5, "lines": [["w", "\"MY GIRLFRIEND JUST TEXTED ME\""], ["y", "\"YOU'RE LYING BASTARD\""]]},
+        {"from": 4.5, "to": 10.0, "lines": [["w", "\"I HAVE SHAMPOO\""], ["y", "\"YOU LOVE TO LIE ON MY NAME\""]]},
+        {"from": 10.0, "to": 15.0, "lines": [["w", "\"THERE'S NO SHAMPOO"], ["r", "IN THE SHOWER\""]]},
+        {"from": 15.0, "to": 20.7, "lines": [["w", "\"MY CHILD'S LITERALLY"], ["y", "GETTING ME YELLED AT\""]]}
+      ]
+    },
+    {
+      "out": "04-v-bucks",
+      "title": "Clix Is Still Waiting on His V-Bucks 😭",
+      "story": "\"you never give me my v-bucks\"",
+      "caption": "Clix still hasn't got his V-Bucks 😭\nDid you get yours?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #vbucks #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-q-intro", "start": 143.5, "end": 171.7}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.5, "lines": [["w", "\"CO GOT SO"], ["y", "MUCH AURA\""]]},
+        {"from": 5.5, "to": 12.0, "lines": [["w", "\"YOU NEVER GIVE ME"], ["r", "MY V-BUCKS\""]]},
+        {"from": 12.0, "to": 19.0, "lines": [["w", "\"SPAM LUKE AND ASK"], ["y", "FOR V-BUCKS UPDATES\""]]},
+        {"from": 19.0, "to": 28.2, "lines": [["w", "\"WHO HASN'T GOTTEN"], ["y", "THEIR V-BUCKS YET?\""]]}
+      ]
+    },
+    {
+      "out": "05-dirty-dog",
+      "title": "Clix: \"Rapid Is a Dirty Dog\" 😳",
+      "story": "\"I'm on a heater today\"",
+      "caption": "Clix says Rapid is a dirty dog 😭\nWhat did Rapid do?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #rapid #fyp #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-q-earlyctx", "start": 13.6, "end": 29.7}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.5, "lines": [["w", "\"I'M LITERALLY ON"], ["y", "A HEATER TODAY\""]]},
+        {"from": 3.5, "to": 9.0, "lines": [["w", "\"RAPID IS"], ["r", "A DIRTY DOG\""]]},
+        {"from": 9.0, "to": 16.1, "lines": [["w", "\"I HEARD SOME"], ["y", "CRAZY SHIT\""]]}
+      ]
+    },
+    {
+      "out": "06-scamming-friend",
+      "title": "Clix: \"You're Scamming My Best Friend\" 😳",
+      "story": "\"scamming my best friend\"",
+      "caption": "\"You're scamming my best friend by not even playing the game\" 😳\nWho's he talking about?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #fncs #fyp #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-q-earlyctx", "start": 118.5, "end": 130.2}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.3, "lines": [["w", "\"IT THINKS IT'S A"], ["y", "VACATION SEASON\""]]},
+        {"from": 5.3, "to": 9.3, "lines": [["w", "\"YOU'RE SCAMMING"], ["r", "MY BEST FRIEND\""]]},
+        {"from": 9.3, "to": 11.7, "lines": [["w", "\"THAT'S GRINDING\""], ["y", "GRINDING\""]]}
+      ]
+    },
+    {
+      "out": "07-fried-dude",
+      "title": "Clix: \"You're Fried, Dude\" — Scrims Chaos",
+      "story": "scrims — \"you're fried, dude\"",
+      "caption": "Clix and his trio are fighting for their lives in scrims 😳\nWho's fried?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #scrims #fyp #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-q-earlyctx", "start": 154.4, "end": 169.6}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.5, "lines": [["w", "\"SOMEONE'S ON"], ["y", "THE BRIDGE\""]]},
+        {"from": 4.5, "to": 11.0, "lines": [["w", "\"WE HAVE A CRASHBED —"], ["y", "I'M UP, I'M 88\""]]},
+        {"from": 11.0, "to": 15.2, "lines": [["w", "\"THERE'S ONE OVER THERE\""], ["r", "\"YOU'RE FRIED, DUDE\""]]}
+      ]
+    },
+    {
+      "out": "08-gift-argument",
+      "title": "Clix: \"Wait, Let Me Talk Please\" — Gift Pledge Argument",
+      "story": "arguing over gifted subs",
+      "caption": "Clix and his friends are arguing over who owes gifted subs 😭\nWho's right here?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #fyp #viral #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-q-finalctx", "start": 137.4, "end": 164.8}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.0, "lines": [["w", "\"NO NO NO PLEASE...\""], ["y", "\"YOU SAID IT ON STREAM\""]]},
+        {"from": 5.0, "to": 12.0, "lines": [["w", "\"IT STARTED FIVE EACH\""], ["y", "\"THEN WE WENT UP TO 20\""]]},
+        {"from": 12.0, "to": 20.0, "lines": [["w", "\"YOU'RE DOUBLING"], ["r", "AND FOLDING\""]]},
+        {"from": 20.0, "to": 27.4, "lines": [["w", "\"WAIT, LET ME"], ["y", "TALK PLEASE\""]]}
+      ]
+    },
+    {
+      "out": "09-swiftiest",
+      "title": "Clix: \"Not the Quickest, Not the Fastest, Not the Swiftiest\"",
+      "story": "\"I'm top five for sure\"",
+      "caption": "Clix says he's top five... just not the swiftiest 😭\nTop five of what?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #fyp #clips #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-q-midctx", "start": 29.2, "end": 38.1}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.0, "lines": [["w", "\"I'M TOP FIVE"], ["y", "FOR SURE\""]]},
+        {"from": 4.0, "to": 8.9, "lines": [["w", "\"NOT THE QUICKEST, NOT THE FASTEST,"], ["r", "NOT THE SWIFTIEST\""]]}
+      ]
+    }
+  ]
 }
