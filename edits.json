@@ -184,6 +184,106 @@
         {"from": 0.0, "to": 4.0, "lines": [["w", "\"I'M TOP FIVE"], ["y", "FOR SURE\""]]},
         {"from": 4.0, "to": 8.9, "lines": [["w", "\"NOT THE QUICKEST, NOT THE FASTEST,"], ["r", "NOT THE SWIFTIEST\""]]}
       ]
+    },
+    {
+      "out": "10-lacey-dumbass",
+      "title": "Clix Calls Someone a \"Dumbass\" Over Lacey Drama 😳",
+      "story": "He's calling someone a dumbass?",
+      "color": "#FF3B3B",
+      "caption": "Clix is done with Fortnite drama and someone tested him 😳\nWho's the dumbass?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #drama #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-q-bro", "start": 51.4, "end": 59.98}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.4, "lines": [["w", "\"I'M NOT EVEN TAPPED IN"], ["y", "WITH FORTNITE DRAMA\""]]},
+        {"from": 4.4, "to": 7.3, "lines": [["w", "\"YOU PLAYED WITH"], ["y", "LACEY ONCE\""]]},
+        {"from": 7.3, "to": 8.6, "lines": [["w", "\"WHAT THE FUCK ARE YOU"], ["r", "SAYING, DUMBASS?\""]]}
+      ]
+    },
+    {
+      "out": "11-game-winner",
+      "title": "Clix Hits the Game Winner and Loses It 😳",
+      "story": "GAME WINNER!",
+      "color": "#2B8AFF",
+      "caption": "Clix hit the game winner and lost it 😳\nDid you see that?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #clips #fyp #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-q-omg", "start": 0.5, "end": 16.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.0, "lines": [["w", "\"GAME WINNER!\""], ["y", "\"LET'S GO!\""]]},
+        {"from": 5.0, "to": 15.5, "lines": [["w", "CLIX HIT THE"], ["y", "GAME WINNER"]]}
+      ]
+    },
+    {
+      "out": "12-run-it-back",
+      "title": "Clix: \"They Won't Run It Back\" — 20 Gifts, One and Done 😳",
+      "story": "They won't run it back?",
+      "color": "#FF8A00",
+      "caption": "Clix is calling them out for not running it back 😳\n20 each, one and done?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #clips #fyp #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-q-20e", "start": 0.0, "end": 19.6}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.0, "lines": [["w", "\"THEY WON'T"], ["y", "RUN IT BACK\""]]},
+        {"from": 4.0, "to": 9.0, "lines": [["w", "\"YOU WON'T RUN IT BACK"], ["y", "FOR 20 GIFTS?\""]]},
+        {"from": 9.0, "to": 14.0, "lines": [["w", "\"20 EACH,"], ["y", "ONE AND DONE\""]]},
+        {"from": 14.0, "to": 19.6, "lines": [["w", "\"LAST ONE — BOX!\""], ["y", "\"I LIKE THAT!\""]]}
+      ]
+    },
+    {
+      "out": "13-poyo-shark",
+      "title": "Clix Says Poyo Is Second Best in the World — \"Who's First?\" 😳",
+      "story": "Poyo or Shark?",
+      "color": "#E0218A",
+      "caption": "Clix says Poyo is the second best player in the world 😳\nThen who's first?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #fncs #fyp #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "vod-q-midctx", "start": 2.3, "end": 24.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.0, "lines": [["w", "\"WOULD YOU RATHER BEAT"], ["y", "POYO OR SHARK?\""]]},
+        {"from": 4.0, "to": 10.0, "lines": [["w", "\"SHARK'S NOT THAT MUCH"], ["y", "BETTER THAN POYO\""]]},
+        {"from": 10.0, "to": 16.0, "lines": [["w", "\"POYO'S LIKE THE SECOND"], ["y", "BEST PLAYER IN THE WORLD\""]]},
+        {"from": 16.0, "to": 21.7, "lines": [["w", "\"WHO'S FIRST?\""], ["r", "WHO'S FIRST?\""]]}
+      ]
+    },
+    {
+      "out": "14-lmfao",
+      "title": "Clix Can't Stop Laughing 😭",
+      "story": "Why is he laughing?",
+      "color": "#00A88A",
+      "caption": "Clix is dying laughing on stream 😭\nWhat was so funny?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #funny #fyp #creatorsearchinsights",
+      "layout": "fill45cam",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-q-lmfao", "start": 0.0, "end": 16.9}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.0, "lines": [["w", "\"LET'S GO\""], ["y", "\"YES! LET'S GO\""]]},
+        {"from": 5.0, "to": 16.9, "lines": [["w", "CLIX LOST IT"], ["y", "LAUGHING"]]}
+      ]
     }
   ]
 }

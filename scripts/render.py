@@ -176,7 +176,7 @@ YCbCr Matrix: TV.709
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Big,{big},108,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,9,2,5,0,0,0,1
 Style: Flash,{cap},20,&H00FFFFFF,&H00FFFFFF,&H000000FF,&H000000FF,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
-Style: Story,{cap},64,&H00C82878,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,3,20,0,8,40,40,40,1
+Style: Story,{cap},86,&H00C82878,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,3,22,0,8,40,40,40,1
 Style: Cap,{cap},60,&H0000E5FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,9,3,2,60,60,400,1
 
 [Events]
@@ -229,7 +229,7 @@ def build_ass(clip, total, words_by_seg):
             )
 
     if clip.get("story"):
-        st = wrap_text(esc(str(clip.get("story"))), 21)[:2]
+        st = wrap_text(esc(str(clip.get("story"))), 16)[:2]
         col = str(clip.get("color", "#7828C8")).lstrip("#")
         bgr = (col[4:6] + col[2:4] + col[0:2]).upper() if len(col) == 6 else "C82878"
         lines.append(
@@ -397,8 +397,8 @@ def render_clip(clip):
 
         sw, sh = probe_size(src)
         if clip.get("story"):
-            n_lines = len(wrap_text(str(clip.get("story")), 21)[:2])
-            cam_y = 300 if n_lines == 1 else 380
+            n_lines = len(wrap_text(str(clip.get("story")), 16)[:2])
+            cam_y = 320 if n_lines == 1 else 430
         else:
             cam_y = 64
         graph = video_graph(clip.get("layout", "crop"), float(clip.get("cx", 0.5)), sw, sh, cam_y)
