@@ -1,17 +1,33 @@
 {
   "vod": "https://www.twitch.tv/videos/2973532741",
-  "sections": {
-    "q-intro": ["0:00", "3:00"],
-    "q-earlyctx": ["22:30", "25:30"],
-    "q-midctx": ["49:00", "52:00"],
-    "q-latectx": ["120:30", "124:30"],
-    "q-finalctx": ["126:30", "130:30"]
-  },
+  "sections": {},
   "clips": {
-    "q-bro": "https://clips.twitch.tv/SmilingKathishGuanacoDatBoi-qjq8xH767qmvvZ3c",
-    "q-dot": "https://clips.twitch.tv/SpineyAltruisticGoblinAMPTropPunch-TUW5yCqoe6c0WwsZ",
-    "q-20e": "https://clips.twitch.tv/UglyCleverPartridgeNotATK-xg3gmnbkoI1ZXo6w",
-    "q-lmfao": "https://clips.twitch.tv/AlertDependablePistachioOneHand-NhL6ZZPL5YqszDq0",
-    "q-omg": "https://clips.twitch.tv/ShinyKathishBisonBibleThump-xdqxCOfmfBRiay5S"
+    "r-made-what": "https://clips.twitch.tv/ExpensiveSpookyOcelotBigBrother-XvHwjCE1tfJq7fmk",
+    "r-peterbot": "https://clips.twitch.tv/LuckyKathishAsparagusKAPOW-uA1WYoC7DO242N5L",
+    "r-111": "https://clips.twitch.tv/GloriousCallousYakinikuMrDestructoid-IYhThu5UTkv5cLEo",
+    "r-drake": "https://clips.twitch.tv/GentleElatedTildeNerfBlueBlaster-giDRkUig7-7MpYqu",
+    "r-one": "https://clips.twitch.tv/CrazyOnerousKumquatFreakinStinkin-zCS1829mU6BvrsMK",
+    "r-a": "https://clips.twitch.tv/PrettiestWanderingDillCoolStoryBro-MHljRMlvXUoPN2es",
+    "r-petting-zoo": "https://clips.twitch.tv/ResilientInnocentPoxNerfBlueBlaster-12BiFtv27AK0P0rJ",
+    "r-token": "https://clips.twitch.tv/VastSuspiciousDonutPeoplesChamp-U2LpTYC7f0YWbeob",
+    "r-college": "https://clips.twitch.tv/SilkyImportantBottleRiPepperonis-76m8CJGrg8e0z__T",
+    "r-rapid-apology": "https://clips.twitch.tv/SlipperyLongKiwiKappaClaus-PMZC5TX1x46l_Xbe",
+    "r-tapcap-fans": "https://clips.twitch.tv/NiceLongBeanMingLee-AwAVczZXp7dJy2Pl",
+    "r-tfue-cup": "https://clips.twitch.tv/TenuousRichBisonSuperVinlin-vt-8jUKcr777xLxi",
+    "r-happy": "https://clips.twitch.tv/CrepuscularCovertClintFreakinStinkin-xsCN8sPCGtp_l7Zm",
+    "r-eval": "https://clips.twitch.tv/CrackyVenomousHyenaPRChase-h5mF8fb9kTaGnEQO",
+    "r-pc-winner": "https://clips.twitch.tv/VainRealCiderNerfBlueBlaster-PMvhdRcoJ_e3m_kT",
+    "r-baboo": "https://clips.twitch.tv/ApatheticAgileSpaghettiMoreCowbell-_Hxqh-aZqXnBgag9",
+    "r-reindeer": "https://clips.twitch.tv/HumbleAntediluvianGrasshopperPlanking-O5inC76RFTlIGkS-",
+    "r-nah": "https://clips.twitch.tv/ElegantGoldenJamDatBoi-jKHg4y7t65JUOKWr",
+    "r-raz-ban": "https://clips.twitch.tv/LazyBlatantDuckDatBoi-qea3n-C8Ugg-hmkQ",
+    "r-omg": "https://clips.twitch.tv/FitAbnegateCattleUWot-mCvLQTaUZvYEeZZ_",
+    "r-damn": "https://clips.twitch.tv/ImpartialDirtyEyeballTakeNRG--lv4jAF_v0OyXhyR",
+    "r-tfue-react": "https://clips.twitch.tv/NaivePleasantLocustCharlietheUnicorn-trH2fYg9ggig2rFP",
+    "r-cmonbruh": "https://clips.twitch.tv/DullYummyCarabeefGivePLZ-i2rKWNlm5fS6dIyb",
+    "r-wtf": "https://clips.twitch.tv/UnusualMoistSharkBIRB-Wlz2wmgaTOQAniKu",
+    "r-show-what": "https://clips.twitch.tv/GeniusCourageousJaguarBudBlast-eqCR2aQ92GuLyDq6",
+    "r-1v4": "https://clips.twitch.tv/TransparentTiredWheelVoteNay-aOOh_ZNCDpBA0HVc",
+    "r-her-face": "https://clips.twitch.tv/PoorBlitheBubbleteaPupper-mXhN-xLRd7GCex8f"
   }
 }
