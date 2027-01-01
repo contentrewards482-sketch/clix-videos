@@ -60,6 +60,7 @@ def hook_type(text):
 
 def clip_candidates():
     cands = []
+    views = SOURCES.get("views", {})
     for name in SOURCES.get("clips", {}):
         f = TR / f"clip-{name}.json"
         if not f.exists():
@@ -72,8 +73,19 @@ def clip_candidates():
             continue
         text = " ".join(s.get("text", "").strip() for s in segs).strip()
         dur = float(segs[-1].get("end", 0)) - float(segs[0].get("start", 0))
-        if dur < 4 or len(text) < 12:
+        if len(text) < 12:
             continue
+        dur = max(dur, 5.0)
+        vs = estimate(text, dur)
+        v = int(views.get(name, 0))
+        if v >= 20000:
+            vs += 12
+        elif v >= 5000:
+            vs += 8
+        elif v >= 500:
+            vs += 5
+        elif v >= 50:
+            vs += 3
         cands.append({
             "id": name,
             "src": f"clip-{name}",
@@ -82,7 +94,7 @@ def clip_candidates():
             "duration_s": round(dur, 1),
             "quote": text[:400],
             "hook_type": hook_type(text),
-            "virality_score": estimate(text, dur),
+            "virality_score": min(99, vs),
             "caption_suggestion": " ".join(text.split()[:8]),
         })
     return cands
