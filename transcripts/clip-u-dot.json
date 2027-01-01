@@ -1,0 +1,963 @@
+[
+ {
+  "start": 0.0,
+  "end": 12.16,
+  "text": "All the scam, it's not real. He does it for promotion. He does it for PR. You're not getting a PC. How do I tell you? You're not getting any money. He's a scammer. No, I'm not.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.48,
+    "word": " All",
+    "prob": 0.02
+   },
+   {
+    "start": 0.48,
+    "end": 0.48,
+    "word": " the",
+    "prob": 0.76
+   },
+   {
+    "start": 0.48,
+    "end": 2.04,
+    "word": " scam,",
+    "prob": 0.9
+   },
+   {
+    "start": 2.14,
+    "end": 2.28,
+    "word": " it's",
+    "prob": 0.96
+   },
+   {
+    "start": 2.28,
+    "end": 2.4,
+    "word": " not",
+    "prob": 0.99
+   },
+   {
+    "start": 2.4,
+    "end": 2.76,
+    "word": " real.",
+    "prob": 0.97
+   },
+   {
+    "start": 3.3,
+    "end": 3.54,
+    "word": " He",
+    "prob": 0.97
+   },
+   {
+    "start": 3.54,
+    "end": 3.76,
+    "word": " does",
+    "prob": 0.93
+   },
+   {
+    "start": 3.76,
+    "end": 3.92,
+    "word": " it",
+    "prob": 0.99
+   },
+   {
+    "start": 3.92,
+    "end": 4.06,
+    "word": " for",
+    "prob": 0.99
+   },
+   {
+    "start": 4.06,
+    "end": 4.46,
+    "word": " promotion.",
+    "prob": 0.96
+   },
+   {
+    "start": 4.76,
+    "end": 4.78,
+    "word": " He",
+    "prob": 0.98
+   },
+   {
+    "start": 4.78,
+    "end": 4.88,
+    "word": " does",
+    "prob": 0.93
+   },
+   {
+    "start": 4.88,
+    "end": 5.0,
+    "word": " it",
+    "prob": 0.99
+   },
+   {
+    "start": 5.0,
+    "end": 5.16,
+    "word": " for",
+    "prob": 1.0
+   },
+   {
+    "start": 5.16,
+    "end": 5.44,
+    "word": " PR.",
+    "prob": 0.97
+   },
+   {
+    "start": 6.16,
+    "end": 6.44,
+    "word": " You're",
+    "prob": 0.98
+   },
+   {
+    "start": 6.44,
+    "end": 6.6,
+    "word": " not",
+    "prob": 1.0
+   },
+   {
+    "start": 6.6,
+    "end": 6.86,
+    "word": " getting",
+    "prob": 0.97
+   },
+   {
+    "start": 6.86,
+    "end": 7.06,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 7.06,
+    "end": 7.24,
+    "word": " PC.",
+    "prob": 0.95
+   },
+   {
+    "start": 7.6,
+    "end": 7.6,
+    "word": " How",
+    "prob": 0.99
+   },
+   {
+    "start": 7.6,
+    "end": 7.7,
+    "word": " do",
+    "prob": 0.98
+   },
+   {
+    "start": 7.7,
+    "end": 7.82,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 7.82,
+    "end": 8.0,
+    "word": " tell",
+    "prob": 1.0
+   },
+   {
+    "start": 8.0,
+    "end": 8.2,
+    "word": " you?",
+    "prob": 0.99
+   },
+   {
+    "start": 8.38,
+    "end": 8.6,
+    "word": " You're",
+    "prob": 0.97
+   },
+   {
+    "start": 8.6,
+    "end": 8.8,
+    "word": " not",
+    "prob": 1.0
+   },
+   {
+    "start": 8.8,
+    "end": 9.02,
+    "word": " getting",
+    "prob": 0.98
+   },
+   {
+    "start": 9.02,
+    "end": 9.28,
+    "word": " any",
+    "prob": 1.0
+   },
+   {
+    "start": 9.28,
+    "end": 9.56,
+    "word": " money.",
+    "prob": 1.0
+   },
+   {
+    "start": 10.14,
+    "end": 10.52,
+    "word": " He's",
+    "prob": 0.99
+   },
+   {
+    "start": 10.52,
+    "end": 10.64,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 10.64,
+    "end": 11.32,
+    "word": " scammer.",
+    "prob": 0.97
+   },
+   {
+    "start": 11.48,
+    "end": 11.54,
+    "word": " No,",
+    "prob": 0.76
+   },
+   {
+    "start": 11.74,
+    "end": 11.76,
+    "word": " I'm",
+    "prob": 0.34
+   },
+   {
+    "start": 11.76,
+    "end": 12.16,
+    "word": " not.",
+    "prob": 0.17
+   }
+  ]
+ },
+ {
+  "start": 12.16,
+  "end": 17.24,
+  "text": "Clix Miss is fake. It's like fucking Santa Claus, but it's Clixa Claus. What?",
+  "words": [
+   {
+    "start": 12.16,
+    "end": 12.16,
+    "word": " Clix",
+    "prob": 0.0
+   },
+   {
+    "start": 12.16,
+    "end": 12.16,
+    "word": " Miss",
+    "prob": 0.02
+   },
+   {
+    "start": 12.16,
+    "end": 12.34,
+    "word": " is",
+    "prob": 0.97
+   },
+   {
+    "start": 12.34,
+    "end": 12.7,
+    "word": " fake.",
+    "prob": 0.99
+   },
+   {
+    "start": 13.56,
+    "end": 13.94,
+    "word": " It's",
+    "prob": 0.99
+   },
+   {
+    "start": 13.94,
+    "end": 14.06,
+    "word": " like",
+    "prob": 0.99
+   },
+   {
+    "start": 14.06,
+    "end": 14.48,
+    "word": " fucking",
+    "prob": 0.98
+   },
+   {
+    "start": 14.48,
+    "end": 14.8,
+    "word": " Santa",
+    "prob": 1.0
+   },
+   {
+    "start": 14.8,
+    "end": 15.22,
+    "word": " Claus,",
+    "prob": 0.98
+   },
+   {
+    "start": 15.56,
+    "end": 15.72,
+    "word": " but",
+    "prob": 0.99
+   },
+   {
+    "start": 15.72,
+    "end": 15.94,
+    "word": " it's",
+    "prob": 0.98
+   },
+   {
+    "start": 15.94,
+    "end": 16.38,
+    "word": " Clixa",
+    "prob": 0.41
+   },
+   {
+    "start": 16.38,
+    "end": 16.6,
+    "word": " Claus.",
+    "prob": 0.93
+   },
+   {
+    "start": 16.96,
+    "end": 17.24,
+    "word": " What?",
+    "prob": 0.84
+   }
+  ]
+ },
+ {
+  "start": 17.82,
+  "end": 26.5,
+  "text": "Clix Miss is not real. He scams you. He makes you guys all believe he's gonna give you a PC. He doesn't have any fucking PCs to give away. He's a fraud.",
+  "words": [
+   {
+    "start": 17.82,
+    "end": 17.92,
+    "word": " Clix",
+    "prob": 0.5
+   },
+   {
+    "start": 17.92,
+    "end": 18.1,
+    "word": " Miss",
+    "prob": 0.94
+   },
+   {
+    "start": 18.1,
+    "end": 18.28,
+    "word": " is",
+    "prob": 0.98
+   },
+   {
+    "start": 18.28,
+    "end": 18.6,
+    "word": " not",
+    "prob": 0.95
+   },
+   {
+    "start": 18.6,
+    "end": 18.98,
+    "word": " real.",
+    "prob": 0.98
+   },
+   {
+    "start": 19.38,
+    "end": 19.5,
+    "word": " He",
+    "prob": 0.53
+   },
+   {
+    "start": 19.5,
+    "end": 20.1,
+    "word": " scams",
+    "prob": 0.88
+   },
+   {
+    "start": 20.1,
+    "end": 20.48,
+    "word": " you.",
+    "prob": 0.99
+   },
+   {
+    "start": 20.7,
+    "end": 20.88,
+    "word": " He",
+    "prob": 0.86
+   },
+   {
+    "start": 20.88,
+    "end": 21.2,
+    "word": " makes",
+    "prob": 0.98
+   },
+   {
+    "start": 21.2,
+    "end": 21.36,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 21.36,
+    "end": 21.52,
+    "word": " guys",
+    "prob": 0.93
+   },
+   {
+    "start": 21.52,
+    "end": 21.8,
+    "word": " all",
+    "prob": 1.0
+   },
+   {
+    "start": 21.8,
+    "end": 22.12,
+    "word": " believe",
+    "prob": 0.99
+   },
+   {
+    "start": 22.12,
+    "end": 22.54,
+    "word": " he's",
+    "prob": 0.97
+   },
+   {
+    "start": 22.54,
+    "end": 22.66,
+    "word": " gonna",
+    "prob": 0.69
+   },
+   {
+    "start": 22.66,
+    "end": 22.84,
+    "word": " give",
+    "prob": 0.94
+   },
+   {
+    "start": 22.84,
+    "end": 22.98,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 22.98,
+    "end": 23.06,
+    "word": " a",
+    "prob": 1.0
+   },
+   {
+    "start": 23.06,
+    "end": 23.26,
+    "word": " PC.",
+    "prob": 0.99
+   },
+   {
+    "start": 23.82,
+    "end": 23.88,
+    "word": " He",
+    "prob": 0.99
+   },
+   {
+    "start": 23.88,
+    "end": 24.08,
+    "word": " doesn't",
+    "prob": 0.98
+   },
+   {
+    "start": 24.08,
+    "end": 24.2,
+    "word": " have",
+    "prob": 1.0
+   },
+   {
+    "start": 24.2,
+    "end": 24.32,
+    "word": " any",
+    "prob": 1.0
+   },
+   {
+    "start": 24.32,
+    "end": 24.56,
+    "word": " fucking",
+    "prob": 0.99
+   },
+   {
+    "start": 24.56,
+    "end": 24.94,
+    "word": " PCs",
+    "prob": 0.89
+   },
+   {
+    "start": 24.94,
+    "end": 25.14,
+    "word": " to",
+    "prob": 0.98
+   },
+   {
+    "start": 25.14,
+    "end": 25.22,
+    "word": " give",
+    "prob": 0.96
+   },
+   {
+    "start": 25.22,
+    "end": 25.42,
+    "word": " away.",
+    "prob": 0.99
+   },
+   {
+    "start": 25.76,
+    "end": 26.14,
+    "word": " He's",
+    "prob": 0.84
+   },
+   {
+    "start": 26.14,
+    "end": 26.2,
+    "word": " a",
+    "prob": 0.93
+   },
+   {
+    "start": 26.2,
+    "end": 26.5,
+    "word": " fraud.",
+    "prob": 0.96
+   }
+  ]
+ },
+ {
+  "start": 27.34,
+  "end": 32.48,
+  "text": "I will literally show you the fucking 80 PCs that I just bought. You fat obese fucking lard. Yep.",
+  "words": [
+   {
+    "start": 27.34,
+    "end": 27.74,
+    "word": " I",
+    "prob": 0.27
+   },
+   {
+    "start": 27.74,
+    "end": 28.14,
+    "word": " will",
+    "prob": 0.67
+   },
+   {
+    "start": 28.14,
+    "end": 28.38,
+    "word": " literally",
+    "prob": 0.95
+   },
+   {
+    "start": 28.38,
+    "end": 28.7,
+    "word": " show",
+    "prob": 0.99
+   },
+   {
+    "start": 28.7,
+    "end": 28.84,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 28.84,
+    "end": 28.98,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 28.98,
+    "end": 29.24,
+    "word": " fucking",
+    "prob": 0.93
+   },
+   {
+    "start": 29.24,
+    "end": 29.6,
+    "word": " 80",
+    "prob": 0.88
+   },
+   {
+    "start": 29.6,
+    "end": 29.96,
+    "word": " PCs",
+    "prob": 0.09
+   },
+   {
+    "start": 29.96,
+    "end": 30.22,
+    "word": " that",
+    "prob": 0.94
+   },
+   {
+    "start": 30.22,
+    "end": 30.32,
+    "word": " I",
+    "prob": 0.92
+   },
+   {
+    "start": 30.32,
+    "end": 30.46,
+    "word": " just",
+    "prob": 0.99
+   },
+   {
+    "start": 30.46,
+    "end": 30.66,
+    "word": " bought.",
+    "prob": 1.0
+   },
+   {
+    "start": 30.8,
+    "end": 30.84,
+    "word": " You",
+    "prob": 0.88
+   },
+   {
+    "start": 30.84,
+    "end": 31.2,
+    "word": " fat",
+    "prob": 0.95
+   },
+   {
+    "start": 31.2,
+    "end": 31.62,
+    "word": " obese",
+    "prob": 0.89
+   },
+   {
+    "start": 31.62,
+    "end": 32.06,
+    "word": " fucking",
+    "prob": 0.94
+   },
+   {
+    "start": 32.06,
+    "end": 32.3,
+    "word": " lard.",
+    "prob": 0.6
+   },
+   {
+    "start": 32.42,
+    "end": 32.48,
+    "word": " Yep.",
+    "prob": 0.73
+   }
+  ]
+ },
+ {
+  "start": 32.76,
+  "end": 36.6,
+  "text": "Of course he's fucking eating. Of course he's fucking eating. Yeah, yeah, of course he's eating.",
+  "words": [
+   {
+    "start": 32.76,
+    "end": 32.88,
+    "word": " Of",
+    "prob": 0.99
+   },
+   {
+    "start": 32.88,
+    "end": 33.0,
+    "word": " course",
+    "prob": 1.0
+   },
+   {
+    "start": 33.0,
+    "end": 33.22,
+    "word": " he's",
+    "prob": 0.75
+   },
+   {
+    "start": 33.22,
+    "end": 33.36,
+    "word": " fucking",
+    "prob": 0.96
+   },
+   {
+    "start": 33.36,
+    "end": 33.66,
+    "word": " eating.",
+    "prob": 0.98
+   },
+   {
+    "start": 34.1,
+    "end": 34.22,
+    "word": " Of",
+    "prob": 0.93
+   },
+   {
+    "start": 34.22,
+    "end": 34.38,
+    "word": " course",
+    "prob": 1.0
+   },
+   {
+    "start": 34.38,
+    "end": 34.64,
+    "word": " he's",
+    "prob": 0.86
+   },
+   {
+    "start": 34.64,
+    "end": 34.84,
+    "word": " fucking",
+    "prob": 0.98
+   },
+   {
+    "start": 34.84,
+    "end": 35.18,
+    "word": " eating.",
+    "prob": 0.99
+   },
+   {
+    "start": 35.58,
+    "end": 35.68,
+    "word": " Yeah,",
+    "prob": 0.42
+   },
+   {
+    "start": 35.78,
+    "end": 35.96,
+    "word": " yeah,",
+    "prob": 0.15
+   },
+   {
+    "start": 35.96,
+    "end": 36.12,
+    "word": " of",
+    "prob": 0.8
+   },
+   {
+    "start": 36.12,
+    "end": 36.28,
+    "word": " course",
+    "prob": 1.0
+   },
+   {
+    "start": 36.28,
+    "end": 36.52,
+    "word": " he's",
+    "prob": 0.48
+   },
+   {
+    "start": 36.52,
+    "end": 36.6,
+    "word": " eating.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 36.84,
+  "end": 41.72,
+  "text": "I'll literally show you the purchase of all the fucking PCs. This, this shit that pisses me the fuck off, bro.",
+  "words": [
+   {
+    "start": 36.84,
+    "end": 37.12,
+    "word": " I'll",
+    "prob": 0.68
+   },
+   {
+    "start": 37.12,
+    "end": 37.4,
+    "word": " literally",
+    "prob": 1.0
+   },
+   {
+    "start": 37.4,
+    "end": 37.7,
+    "word": " show",
+    "prob": 0.99
+   },
+   {
+    "start": 37.7,
+    "end": 37.92,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 37.92,
+    "end": 38.06,
+    "word": " the",
+    "prob": 0.97
+   },
+   {
+    "start": 38.06,
+    "end": 38.4,
+    "word": " purchase",
+    "prob": 0.91
+   },
+   {
+    "start": 38.4,
+    "end": 38.64,
+    "word": " of",
+    "prob": 1.0
+   },
+   {
+    "start": 38.64,
+    "end": 38.84,
+    "word": " all",
+    "prob": 1.0
+   },
+   {
+    "start": 38.84,
+    "end": 38.98,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 38.98,
+    "end": 39.22,
+    "word": " fucking",
+    "prob": 0.95
+   },
+   {
+    "start": 39.22,
+    "end": 39.54,
+    "word": " PCs.",
+    "prob": 0.86
+   },
+   {
+    "start": 40.04,
+    "end": 40.24,
+    "word": " This,",
+    "prob": 0.93
+   },
+   {
+    "start": 40.4,
+    "end": 40.44,
+    "word": " this",
+    "prob": 0.93
+   },
+   {
+    "start": 40.44,
+    "end": 40.6,
+    "word": " shit",
+    "prob": 0.44
+   },
+   {
+    "start": 40.6,
+    "end": 40.7,
+    "word": " that",
+    "prob": 0.9
+   },
+   {
+    "start": 40.7,
+    "end": 40.98,
+    "word": " pisses",
+    "prob": 0.99
+   },
+   {
+    "start": 40.98,
+    "end": 41.04,
+    "word": " me",
+    "prob": 1.0
+   },
+   {
+    "start": 41.04,
+    "end": 41.12,
+    "word": " the",
+    "prob": 0.94
+   },
+   {
+    "start": 41.12,
+    "end": 41.28,
+    "word": " fuck",
+    "prob": 0.98
+   },
+   {
+    "start": 41.28,
+    "end": 41.52,
+    "word": " off,",
+    "prob": 0.99
+   },
+   {
+    "start": 41.6,
+    "end": 41.72,
+    "word": " bro.",
+    "prob": 0.82
+   }
+  ]
+ },
+ {
+  "start": 42.14,
+  "end": 44.56,
+  "text": "This is actually this that pisses me the fuck off. Oh my god.",
+  "words": [
+   {
+    "start": 42.14,
+    "end": 42.24,
+    "word": " This",
+    "prob": 0.99
+   },
+   {
+    "start": 42.24,
+    "end": 42.36,
+    "word": " is",
+    "prob": 0.88
+   },
+   {
+    "start": 42.36,
+    "end": 42.5,
+    "word": " actually",
+    "prob": 0.75
+   },
+   {
+    "start": 42.5,
+    "end": 42.7,
+    "word": " this",
+    "prob": 0.43
+   },
+   {
+    "start": 42.7,
+    "end": 42.8,
+    "word": " that",
+    "prob": 0.75
+   },
+   {
+    "start": 42.8,
+    "end": 43.06,
+    "word": " pisses",
+    "prob": 0.91
+   },
+   {
+    "start": 43.06,
+    "end": 43.12,
+    "word": " me",
+    "prob": 1.0
+   },
+   {
+    "start": 43.12,
+    "end": 43.22,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 43.22,
+    "end": 43.36,
+    "word": " fuck",
+    "prob": 0.99
+   },
+   {
+    "start": 43.36,
+    "end": 43.58,
+    "word": " off.",
+    "prob": 1.0
+   },
+   {
+    "start": 43.82,
+    "end": 44.16,
+    "word": " Oh",
+    "prob": 0.98
+   },
+   {
+    "start": 44.16,
+    "end": 44.36,
+    "word": " my",
+    "prob": 0.93
+   },
+   {
+    "start": 44.36,
+    "end": 44.56,
+    "word": " god.",
+    "prob": 0.75
+   }
+  ]
+ }
+]

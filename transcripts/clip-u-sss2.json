@@ -1,0 +1,244 @@
+[
+ {
+  "start": 0.0,
+  "end": 43.55,
+  "text": "bro, are we, are we seeing this right? Look at the train",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.14,
+    "word": " bro,",
+    "prob": 0.01
+   },
+   {
+    "start": 0.36,
+    "end": 0.46,
+    "word": " are",
+    "prob": 0.95
+   },
+   {
+    "start": 0.46,
+    "end": 0.66,
+    "word": " we,",
+    "prob": 0.99
+   },
+   {
+    "start": 0.84,
+    "end": 1.82,
+    "word": " are",
+    "prob": 0.94
+   },
+   {
+    "start": 1.82,
+    "end": 1.98,
+    "word": " we",
+    "prob": 1.0
+   },
+   {
+    "start": 1.98,
+    "end": 2.2,
+    "word": " seeing",
+    "prob": 0.96
+   },
+   {
+    "start": 2.2,
+    "end": 2.42,
+    "word": " this",
+    "prob": 0.99
+   },
+   {
+    "start": 2.42,
+    "end": 2.62,
+    "word": " right?",
+    "prob": 0.86
+   },
+   {
+    "start": 3.04,
+    "end": 3.24,
+    "word": " Look",
+    "prob": 0.95
+   },
+   {
+    "start": 11.88,
+    "end": 38.62,
+    "word": " at",
+    "prob": 0.99
+   },
+   {
+    "start": 43.55,
+    "end": 43.55,
+    "word": " the",
+    "prob": 0.96
+   },
+   {
+    "start": 43.55,
+    "end": 43.55,
+    "word": " train",
+    "prob": 0.83
+   }
+  ]
+ },
+ {
+  "start": 43.55,
+  "end": 59.74,
+  "text": "bro, uh, alright? Here we go. No no no no no no no no no no, there's something, I'm not going to lie. There's something there.",
+  "words": [
+   {
+    "start": 43.55,
+    "end": 43.63,
+    "word": " bro,",
+    "prob": 0.0
+   },
+   {
+    "start": 43.83,
+    "end": 43.97,
+    "word": " uh,",
+    "prob": 0.15
+   },
+   {
+    "start": 47.09,
+    "end": 47.53,
+    "word": " alright?",
+    "prob": 0.63
+   },
+   {
+    "start": 47.73,
+    "end": 47.73,
+    "word": " Here",
+    "prob": 0.02
+   },
+   {
+    "start": 47.73,
+    "end": 47.73,
+    "word": " we",
+    "prob": 0.69
+   },
+   {
+    "start": 49.27,
+    "end": 50.71,
+    "word": " go.",
+    "prob": 0.92
+   },
+   {
+    "start": 51.11,
+    "end": 51.51,
+    "word": " No",
+    "prob": 0.17
+   },
+   {
+    "start": 51.51,
+    "end": 54.55,
+    "word": " no",
+    "prob": 0.3
+   },
+   {
+    "start": 56.12,
+    "end": 56.38,
+    "word": " no",
+    "prob": 0.92
+   },
+   {
+    "start": 56.38,
+    "end": 56.68,
+    "word": " no",
+    "prob": 0.89
+   },
+   {
+    "start": 56.68,
+    "end": 56.78,
+    "word": " no",
+    "prob": 0.83
+   },
+   {
+    "start": 56.78,
+    "end": 56.94,
+    "word": " no",
+    "prob": 0.82
+   },
+   {
+    "start": 56.94,
+    "end": 56.98,
+    "word": " no",
+    "prob": 0.69
+   },
+   {
+    "start": 56.98,
+    "end": 57.0,
+    "word": " no",
+    "prob": 0.66
+   },
+   {
+    "start": 57.0,
+    "end": 57.06,
+    "word": " no",
+    "prob": 0.58
+   },
+   {
+    "start": 57.06,
+    "end": 57.08,
+    "word": " no,",
+    "prob": 0.55
+   },
+   {
+    "start": 57.1,
+    "end": 57.28,
+    "word": " there's",
+    "prob": 0.91
+   },
+   {
+    "start": 57.28,
+    "end": 57.4,
+    "word": " something,",
+    "prob": 0.96
+   },
+   {
+    "start": 57.78,
+    "end": 57.84,
+    "word": " I'm",
+    "prob": 0.9
+   },
+   {
+    "start": 57.84,
+    "end": 57.96,
+    "word": " not",
+    "prob": 1.0
+   },
+   {
+    "start": 57.96,
+    "end": 58.06,
+    "word": " going",
+    "prob": 0.32
+   },
+   {
+    "start": 58.06,
+    "end": 58.24,
+    "word": " to",
+    "prob": 0.82
+   },
+   {
+    "start": 58.24,
+    "end": 58.24,
+    "word": " lie.",
+    "prob": 1.0
+   },
+   {
+    "start": 58.72,
+    "end": 59.12,
+    "word": " There's",
+    "prob": 0.91
+   },
+   {
+    "start": 59.12,
+    "end": 59.46,
+    "word": " something",
+    "prob": 0.69
+   },
+   {
+    "start": 59.46,
+    "end": 59.74,
+    "word": " there.",
+    "prob": 0.97
+   }
+  ]
+ }
+]

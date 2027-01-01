@@ -1,0 +1,581 @@
+[
+ {
+  "start": 0.0,
+  "end": 28.96,
+  "text": "I don't think there's a lot of- No, there's no lot. Whoa! Oh my- Yo, that's just jumping by. Wait, is that number real? Wait, wait, wait. Is that number real? Holy fuck! 20,000! Bro! 26,000! Oh, we're in trouble. We're getting in trouble. Oh my god, Lacey! They told us not to do this! Yes! Yo, it's-",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.1,
+    "word": " I",
+    "prob": 0.05
+   },
+   {
+    "start": 0.1,
+    "end": 0.2,
+    "word": " don't",
+    "prob": 0.75
+   },
+   {
+    "start": 0.2,
+    "end": 0.26,
+    "word": " think",
+    "prob": 0.27
+   },
+   {
+    "start": 0.26,
+    "end": 0.4,
+    "word": " there's",
+    "prob": 0.83
+   },
+   {
+    "start": 0.4,
+    "end": 0.48,
+    "word": " a",
+    "prob": 0.75
+   },
+   {
+    "start": 0.48,
+    "end": 0.48,
+    "word": " lot",
+    "prob": 0.94
+   },
+   {
+    "start": 0.48,
+    "end": 0.58,
+    "word": " of",
+    "prob": 0.29
+   },
+   {
+    "start": 0.58,
+    "end": 0.58,
+    "word": "-",
+    "prob": 0.09
+   },
+   {
+    "start": 0.58,
+    "end": 0.58,
+    "word": " No,",
+    "prob": 0.28
+   },
+   {
+    "start": 0.62,
+    "end": 0.66,
+    "word": " there's",
+    "prob": 0.59
+   },
+   {
+    "start": 0.66,
+    "end": 0.74,
+    "word": " no",
+    "prob": 0.48
+   },
+   {
+    "start": 0.74,
+    "end": 0.92,
+    "word": " lot.",
+    "prob": 0.38
+   },
+   {
+    "start": 1.44,
+    "end": 1.88,
+    "word": " Whoa!",
+    "prob": 0.88
+   },
+   {
+    "start": 2.22,
+    "end": 2.24,
+    "word": " Oh",
+    "prob": 0.25
+   },
+   {
+    "start": 2.24,
+    "end": 4.12,
+    "word": " my",
+    "prob": 0.71
+   },
+   {
+    "start": 4.12,
+    "end": 4.34,
+    "word": "-",
+    "prob": 0.63
+   },
+   {
+    "start": 4.34,
+    "end": 4.42,
+    "word": " Yo,",
+    "prob": 0.53
+   },
+   {
+    "start": 4.78,
+    "end": 4.98,
+    "word": " that's",
+    "prob": 0.86
+   },
+   {
+    "start": 4.98,
+    "end": 5.08,
+    "word": " just",
+    "prob": 0.96
+   },
+   {
+    "start": 5.08,
+    "end": 5.34,
+    "word": " jumping",
+    "prob": 0.98
+   },
+   {
+    "start": 5.34,
+    "end": 5.56,
+    "word": " by.",
+    "prob": 0.32
+   },
+   {
+    "start": 5.72,
+    "end": 6.02,
+    "word": " Wait,",
+    "prob": 0.68
+   },
+   {
+    "start": 6.12,
+    "end": 6.2,
+    "word": " is",
+    "prob": 1.0
+   },
+   {
+    "start": 6.2,
+    "end": 6.3,
+    "word": " that",
+    "prob": 1.0
+   },
+   {
+    "start": 6.3,
+    "end": 6.44,
+    "word": " number",
+    "prob": 0.76
+   },
+   {
+    "start": 6.44,
+    "end": 6.86,
+    "word": " real?",
+    "prob": 0.93
+   },
+   {
+    "start": 8.0,
+    "end": 8.44,
+    "word": " Wait,",
+    "prob": 0.88
+   },
+   {
+    "start": 8.54,
+    "end": 8.54,
+    "word": " wait,",
+    "prob": 0.69
+   },
+   {
+    "start": 8.7,
+    "end": 8.7,
+    "word": " wait.",
+    "prob": 0.8
+   },
+   {
+    "start": 10.12,
+    "end": 10.56,
+    "word": " Is",
+    "prob": 0.92
+   },
+   {
+    "start": 10.56,
+    "end": 10.7,
+    "word": " that",
+    "prob": 1.0
+   },
+   {
+    "start": 10.7,
+    "end": 10.98,
+    "word": " number",
+    "prob": 0.98
+   },
+   {
+    "start": 10.98,
+    "end": 11.36,
+    "word": " real?",
+    "prob": 0.99
+   },
+   {
+    "start": 11.7,
+    "end": 11.98,
+    "word": " Holy",
+    "prob": 0.69
+   },
+   {
+    "start": 11.98,
+    "end": 13.62,
+    "word": " fuck!",
+    "prob": 0.82
+   },
+   {
+    "start": 13.9,
+    "end": 14.34,
+    "word": " 20",
+    "prob": 0.13
+   },
+   {
+    "start": 14.34,
+    "end": 14.76,
+    "word": ",000!",
+    "prob": 0.57
+   },
+   {
+    "start": 16.68,
+    "end": 17.12,
+    "word": " Bro!",
+    "prob": 0.97
+   },
+   {
+    "start": 18.58,
+    "end": 19.02,
+    "word": " 26",
+    "prob": 0.6
+   },
+   {
+    "start": 19.02,
+    "end": 19.86,
+    "word": ",000!",
+    "prob": 0.98
+   },
+   {
+    "start": 20.14,
+    "end": 20.18,
+    "word": " Oh,",
+    "prob": 0.3
+   },
+   {
+    "start": 20.3,
+    "end": 20.3,
+    "word": " we're",
+    "prob": 0.82
+   },
+   {
+    "start": 20.3,
+    "end": 20.38,
+    "word": " in",
+    "prob": 0.75
+   },
+   {
+    "start": 20.38,
+    "end": 20.5,
+    "word": " trouble.",
+    "prob": 1.0
+   },
+   {
+    "start": 20.86,
+    "end": 20.9,
+    "word": " We're",
+    "prob": 0.99
+   },
+   {
+    "start": 20.9,
+    "end": 21.0,
+    "word": " getting",
+    "prob": 1.0
+   },
+   {
+    "start": 21.0,
+    "end": 21.12,
+    "word": " in",
+    "prob": 0.94
+   },
+   {
+    "start": 21.12,
+    "end": 21.24,
+    "word": " trouble.",
+    "prob": 1.0
+   },
+   {
+    "start": 21.52,
+    "end": 21.64,
+    "word": " Oh",
+    "prob": 0.98
+   },
+   {
+    "start": 21.64,
+    "end": 21.86,
+    "word": " my",
+    "prob": 0.86
+   },
+   {
+    "start": 21.86,
+    "end": 22.1,
+    "word": " god,",
+    "prob": 0.5
+   },
+   {
+    "start": 22.24,
+    "end": 22.48,
+    "word": " Lacey!",
+    "prob": 0.71
+   },
+   {
+    "start": 23.22,
+    "end": 23.28,
+    "word": " They",
+    "prob": 0.85
+   },
+   {
+    "start": 23.28,
+    "end": 23.48,
+    "word": " told",
+    "prob": 1.0
+   },
+   {
+    "start": 23.48,
+    "end": 23.66,
+    "word": " us",
+    "prob": 1.0
+   },
+   {
+    "start": 23.66,
+    "end": 23.84,
+    "word": " not",
+    "prob": 0.99
+   },
+   {
+    "start": 23.84,
+    "end": 24.04,
+    "word": " to",
+    "prob": 0.98
+   },
+   {
+    "start": 24.04,
+    "end": 24.16,
+    "word": " do",
+    "prob": 0.97
+   },
+   {
+    "start": 24.16,
+    "end": 24.48,
+    "word": " this!",
+    "prob": 0.93
+   },
+   {
+    "start": 25.14,
+    "end": 25.4,
+    "word": " Yes!",
+    "prob": 0.64
+   },
+   {
+    "start": 26.78,
+    "end": 27.18,
+    "word": " Yo,",
+    "prob": 0.9
+   },
+   {
+    "start": 28.46,
+    "end": 28.64,
+    "word": " it's",
+    "prob": 0.95
+   },
+   {
+    "start": 28.64,
+    "end": 28.96,
+    "word": "-",
+    "prob": 0.72
+   }
+  ]
+ },
+ {
+  "start": 28.96,
+  "end": 36.54,
+  "text": "I'm coming dude! Just me! Driver! I-I-Dot! That was live- I-I-Dot. That was live-",
+  "words": [
+   {
+    "start": 28.96,
+    "end": 29.62,
+    "word": " I'm",
+    "prob": 0.45
+   },
+   {
+    "start": 29.62,
+    "end": 29.76,
+    "word": " coming",
+    "prob": 0.29
+   },
+   {
+    "start": 29.76,
+    "end": 30.18,
+    "word": " dude!",
+    "prob": 0.01
+   },
+   {
+    "start": 30.74,
+    "end": 31.12,
+    "word": " Just",
+    "prob": 0.59
+   },
+   {
+    "start": 31.12,
+    "end": 31.26,
+    "word": " me!",
+    "prob": 0.58
+   },
+   {
+    "start": 31.84,
+    "end": 32.06,
+    "word": " Driver!",
+    "prob": 0.0
+   },
+   {
+    "start": 32.54,
+    "end": 32.7,
+    "word": " I",
+    "prob": 0.34
+   },
+   {
+    "start": 32.7,
+    "end": 32.9,
+    "word": "-I",
+    "prob": 0.51
+   },
+   {
+    "start": 32.9,
+    "end": 33.14,
+    "word": "-Dot!",
+    "prob": 0.28
+   },
+   {
+    "start": 34.44,
+    "end": 34.5,
+    "word": " That",
+    "prob": 0.07
+   },
+   {
+    "start": 34.5,
+    "end": 34.66,
+    "word": " was",
+    "prob": 0.98
+   },
+   {
+    "start": 34.66,
+    "end": 34.8,
+    "word": " live",
+    "prob": 0.28
+   },
+   {
+    "start": 34.8,
+    "end": 34.86,
+    "word": "-",
+    "prob": 0.12
+   },
+   {
+    "start": 34.86,
+    "end": 35.94,
+    "word": " I",
+    "prob": 0.08
+   },
+   {
+    "start": 35.94,
+    "end": 36.06,
+    "word": "-I",
+    "prob": 0.9
+   },
+   {
+    "start": 36.06,
+    "end": 36.12,
+    "word": "-Dot.",
+    "prob": 0.77
+   },
+   {
+    "start": 36.12,
+    "end": 36.12,
+    "word": " That",
+    "prob": 0.39
+   },
+   {
+    "start": 36.12,
+    "end": 36.34,
+    "word": " was",
+    "prob": 0.98
+   },
+   {
+    "start": 36.34,
+    "end": 36.54,
+    "word": " live",
+    "prob": 0.89
+   },
+   {
+    "start": 36.54,
+    "end": 36.54,
+    "word": "-",
+    "prob": 0.71
+   }
+  ]
+ },
+ {
+  "start": 38.7,
+  "end": 41.98,
+  "text": "I-I-Dot! That was live \u2013 I-I-Dot!",
+  "words": [
+   {
+    "start": 38.7,
+    "end": 39.12,
+    "word": " I",
+    "prob": 0.58
+   },
+   {
+    "start": 39.12,
+    "end": 39.24,
+    "word": "-I",
+    "prob": 0.96
+   },
+   {
+    "start": 39.24,
+    "end": 40.04,
+    "word": "-Dot!",
+    "prob": 0.88
+   },
+   {
+    "start": 40.04,
+    "end": 40.04,
+    "word": " That",
+    "prob": 0.54
+   },
+   {
+    "start": 40.04,
+    "end": 41.74,
+    "word": " was",
+    "prob": 0.99
+   },
+   {
+    "start": 41.74,
+    "end": 41.9,
+    "word": " live",
+    "prob": 0.88
+   },
+   {
+    "start": 41.9,
+    "end": 41.9,
+    "word": " \u2013",
+    "prob": 0.0
+   },
+   {
+    "start": 41.9,
+    "end": 41.98,
+    "word": " I",
+    "prob": 0.79
+   },
+   {
+    "start": 41.98,
+    "end": 41.98,
+    "word": "-I",
+    "prob": 0.95
+   },
+   {
+    "start": 41.98,
+    "end": 41.98,
+    "word": "-Dot!",
+    "prob": 0.91
+   }
+  ]
+ }
+]

@@ -1,0 +1,351 @@
+[
+ {
+  "start": 0.56,
+  "end": 19.64,
+  "text": "and the top right of the promo picture. Yep. And then scroll down to recent purchases, return clicking. Wait, is he going to leak anything? Wait, is he going to leak anything? No, he's not going to leak anything. Show it! Alright, bet. Oh. You, you just bought every- get a lighter! You bought it today!",
+  "words": [
+   {
+    "start": 0.56,
+    "end": 1.0,
+    "word": " and",
+    "prob": 0.0
+   },
+   {
+    "start": 1.0,
+    "end": 1.16,
+    "word": " the",
+    "prob": 0.09
+   },
+   {
+    "start": 1.16,
+    "end": 1.44,
+    "word": " top",
+    "prob": 0.94
+   },
+   {
+    "start": 1.44,
+    "end": 1.74,
+    "word": " right",
+    "prob": 0.89
+   },
+   {
+    "start": 1.74,
+    "end": 2.04,
+    "word": " of",
+    "prob": 0.17
+   },
+   {
+    "start": 2.04,
+    "end": 2.26,
+    "word": " the",
+    "prob": 0.63
+   },
+   {
+    "start": 2.26,
+    "end": 2.54,
+    "word": " promo",
+    "prob": 0.49
+   },
+   {
+    "start": 2.54,
+    "end": 2.94,
+    "word": " picture.",
+    "prob": 0.96
+   },
+   {
+    "start": 3.8,
+    "end": 4.24,
+    "word": " Yep.",
+    "prob": 0.51
+   },
+   {
+    "start": 4.4,
+    "end": 4.44,
+    "word": " And",
+    "prob": 0.77
+   },
+   {
+    "start": 4.44,
+    "end": 4.6,
+    "word": " then",
+    "prob": 0.99
+   },
+   {
+    "start": 4.6,
+    "end": 4.84,
+    "word": " scroll",
+    "prob": 0.7
+   },
+   {
+    "start": 4.84,
+    "end": 5.14,
+    "word": " down",
+    "prob": 0.99
+   },
+   {
+    "start": 5.14,
+    "end": 5.32,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 5.32,
+    "end": 5.62,
+    "word": " recent",
+    "prob": 0.83
+   },
+   {
+    "start": 5.62,
+    "end": 6.36,
+    "word": " purchases,",
+    "prob": 0.97
+   },
+   {
+    "start": 6.48,
+    "end": 6.8,
+    "word": " return",
+    "prob": 0.76
+   },
+   {
+    "start": 6.8,
+    "end": 7.1,
+    "word": " clicking.",
+    "prob": 0.71
+   },
+   {
+    "start": 7.7,
+    "end": 8.14,
+    "word": " Wait,",
+    "prob": 0.58
+   },
+   {
+    "start": 8.22,
+    "end": 8.3,
+    "word": " is",
+    "prob": 0.92
+   },
+   {
+    "start": 8.3,
+    "end": 8.36,
+    "word": " he",
+    "prob": 0.84
+   },
+   {
+    "start": 8.36,
+    "end": 8.42,
+    "word": " going",
+    "prob": 0.26
+   },
+   {
+    "start": 8.42,
+    "end": 8.52,
+    "word": " to",
+    "prob": 0.97
+   },
+   {
+    "start": 8.52,
+    "end": 8.64,
+    "word": " leak",
+    "prob": 0.58
+   },
+   {
+    "start": 8.64,
+    "end": 8.82,
+    "word": " anything?",
+    "prob": 0.08
+   },
+   {
+    "start": 8.98,
+    "end": 8.98,
+    "word": " Wait,",
+    "prob": 0.04
+   },
+   {
+    "start": 8.98,
+    "end": 8.98,
+    "word": " is",
+    "prob": 0.69
+   },
+   {
+    "start": 8.98,
+    "end": 9.06,
+    "word": " he",
+    "prob": 0.93
+   },
+   {
+    "start": 9.06,
+    "end": 9.06,
+    "word": " going",
+    "prob": 0.72
+   },
+   {
+    "start": 9.06,
+    "end": 9.06,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 9.06,
+    "end": 9.06,
+    "word": " leak",
+    "prob": 0.99
+   },
+   {
+    "start": 9.06,
+    "end": 9.06,
+    "word": " anything?",
+    "prob": 0.54
+   },
+   {
+    "start": 9.06,
+    "end": 9.38,
+    "word": " No,",
+    "prob": 0.16
+   },
+   {
+    "start": 9.58,
+    "end": 9.92,
+    "word": " he's",
+    "prob": 0.62
+   },
+   {
+    "start": 9.92,
+    "end": 10.04,
+    "word": " not",
+    "prob": 0.59
+   },
+   {
+    "start": 10.04,
+    "end": 10.18,
+    "word": " going",
+    "prob": 0.78
+   },
+   {
+    "start": 10.18,
+    "end": 10.2,
+    "word": " to",
+    "prob": 0.97
+   },
+   {
+    "start": 10.2,
+    "end": 10.34,
+    "word": " leak",
+    "prob": 1.0
+   },
+   {
+    "start": 10.34,
+    "end": 10.46,
+    "word": " anything.",
+    "prob": 0.96
+   },
+   {
+    "start": 10.72,
+    "end": 10.86,
+    "word": " Show",
+    "prob": 0.85
+   },
+   {
+    "start": 10.86,
+    "end": 11.1,
+    "word": " it!",
+    "prob": 0.74
+   },
+   {
+    "start": 11.4,
+    "end": 11.6,
+    "word": " Alright,",
+    "prob": 0.22
+   },
+   {
+    "start": 11.68,
+    "end": 11.76,
+    "word": " bet.",
+    "prob": 0.81
+   },
+   {
+    "start": 12.92,
+    "end": 13.36,
+    "word": " Oh.",
+    "prob": 0.59
+   },
+   {
+    "start": 13.76,
+    "end": 14.0,
+    "word": " You,",
+    "prob": 0.95
+   },
+   {
+    "start": 14.18,
+    "end": 14.54,
+    "word": " you",
+    "prob": 0.98
+   },
+   {
+    "start": 14.54,
+    "end": 14.74,
+    "word": " just",
+    "prob": 0.98
+   },
+   {
+    "start": 14.74,
+    "end": 14.96,
+    "word": " bought",
+    "prob": 0.99
+   },
+   {
+    "start": 14.96,
+    "end": 15.36,
+    "word": " every",
+    "prob": 0.73
+   },
+   {
+    "start": 15.36,
+    "end": 16.08,
+    "word": "-",
+    "prob": 0.23
+   },
+   {
+    "start": 16.08,
+    "end": 16.18,
+    "word": " get",
+    "prob": 0.14
+   },
+   {
+    "start": 16.18,
+    "end": 16.36,
+    "word": " a",
+    "prob": 0.82
+   },
+   {
+    "start": 16.36,
+    "end": 16.68,
+    "word": " lighter!",
+    "prob": 0.32
+   },
+   {
+    "start": 18.7,
+    "end": 18.9,
+    "word": " You",
+    "prob": 0.89
+   },
+   {
+    "start": 18.9,
+    "end": 19.22,
+    "word": " bought",
+    "prob": 0.99
+   },
+   {
+    "start": 19.22,
+    "end": 19.42,
+    "word": " it",
+    "prob": 0.95
+   },
+   {
+    "start": 19.42,
+    "end": 19.64,
+    "word": " today!",
+    "prob": 0.79
+   }
+  ]
+ }
+]

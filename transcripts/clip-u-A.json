@@ -1,0 +1,376 @@
+[
+ {
+  "start": 32.62,
+  "end": 49.32,
+  "text": "I got this all with free. It wasn't any v-bugs. It gives you v-bugs. It gives you v-bugs. No, it's a bug, bro. It's a bug, bro.",
+  "words": [
+   {
+    "start": 32.62,
+    "end": 33.16,
+    "word": " I",
+    "prob": 0.06
+   },
+   {
+    "start": 33.16,
+    "end": 33.7,
+    "word": " got",
+    "prob": 0.59
+   },
+   {
+    "start": 33.7,
+    "end": 33.96,
+    "word": " this",
+    "prob": 0.99
+   },
+   {
+    "start": 33.96,
+    "end": 34.28,
+    "word": " all",
+    "prob": 0.62
+   },
+   {
+    "start": 34.28,
+    "end": 34.52,
+    "word": " with",
+    "prob": 0.98
+   },
+   {
+    "start": 34.52,
+    "end": 34.84,
+    "word": " free.",
+    "prob": 0.91
+   },
+   {
+    "start": 35.1,
+    "end": 35.16,
+    "word": " It",
+    "prob": 0.24
+   },
+   {
+    "start": 35.16,
+    "end": 35.72,
+    "word": " wasn't",
+    "prob": 0.89
+   },
+   {
+    "start": 35.72,
+    "end": 35.84,
+    "word": " any",
+    "prob": 0.99
+   },
+   {
+    "start": 35.84,
+    "end": 35.98,
+    "word": " v",
+    "prob": 0.45
+   },
+   {
+    "start": 35.98,
+    "end": 36.44,
+    "word": "-bugs.",
+    "prob": 0.48
+   },
+   {
+    "start": 37.38,
+    "end": 37.38,
+    "word": " It",
+    "prob": 0.87
+   },
+   {
+    "start": 37.38,
+    "end": 43.06,
+    "word": " gives",
+    "prob": 0.99
+   },
+   {
+    "start": 43.06,
+    "end": 43.24,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 43.24,
+    "end": 43.34,
+    "word": " v",
+    "prob": 0.85
+   },
+   {
+    "start": 43.34,
+    "end": 43.8,
+    "word": "-bugs.",
+    "prob": 0.86
+   },
+   {
+    "start": 44.34,
+    "end": 44.6,
+    "word": " It",
+    "prob": 0.69
+   },
+   {
+    "start": 44.6,
+    "end": 44.78,
+    "word": " gives",
+    "prob": 0.98
+   },
+   {
+    "start": 44.78,
+    "end": 45.06,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 45.06,
+    "end": 45.2,
+    "word": " v",
+    "prob": 0.92
+   },
+   {
+    "start": 45.2,
+    "end": 45.62,
+    "word": "-bugs.",
+    "prob": 0.93
+   },
+   {
+    "start": 45.8,
+    "end": 45.8,
+    "word": " No,",
+    "prob": 0.87
+   },
+   {
+    "start": 47.32,
+    "end": 47.44,
+    "word": " it's",
+    "prob": 0.99
+   },
+   {
+    "start": 47.44,
+    "end": 47.52,
+    "word": " a",
+    "prob": 0.98
+   },
+   {
+    "start": 47.52,
+    "end": 47.8,
+    "word": " bug,",
+    "prob": 0.95
+   },
+   {
+    "start": 48.04,
+    "end": 48.12,
+    "word": " bro.",
+    "prob": 0.76
+   },
+   {
+    "start": 48.4,
+    "end": 48.5,
+    "word": " It's",
+    "prob": 0.99
+   },
+   {
+    "start": 48.5,
+    "end": 48.6,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 48.6,
+    "end": 48.88,
+    "word": " bug,",
+    "prob": 0.97
+   },
+   {
+    "start": 49.32,
+    "end": 49.32,
+    "word": " bro.",
+    "prob": 0.94
+   }
+  ]
+ },
+ {
+  "start": 49.82,
+  "end": 56.42,
+  "text": "Bro, it's a bug, bro. It's a bug, bro. Bro, you think I would buy? Do you think I would waste all my money on everything? Are you crazy, bro?",
+  "words": [
+   {
+    "start": 49.82,
+    "end": 50.14,
+    "word": " Bro,",
+    "prob": 0.82
+   },
+   {
+    "start": 50.5,
+    "end": 50.82,
+    "word": " it's",
+    "prob": 0.95
+   },
+   {
+    "start": 50.82,
+    "end": 50.9,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 50.9,
+    "end": 51.22,
+    "word": " bug,",
+    "prob": 0.95
+   },
+   {
+    "start": 51.22,
+    "end": 51.62,
+    "word": " bro.",
+    "prob": 0.94
+   },
+   {
+    "start": 51.88,
+    "end": 51.88,
+    "word": " It's",
+    "prob": 0.52
+   },
+   {
+    "start": 51.88,
+    "end": 51.98,
+    "word": " a",
+    "prob": 0.29
+   },
+   {
+    "start": 51.98,
+    "end": 52.06,
+    "word": " bug,",
+    "prob": 0.88
+   },
+   {
+    "start": 52.06,
+    "end": 52.18,
+    "word": " bro.",
+    "prob": 0.98
+   },
+   {
+    "start": 52.4,
+    "end": 52.56,
+    "word": " Bro,",
+    "prob": 0.58
+   },
+   {
+    "start": 52.88,
+    "end": 53.08,
+    "word": " you",
+    "prob": 0.77
+   },
+   {
+    "start": 53.08,
+    "end": 53.22,
+    "word": " think",
+    "prob": 0.95
+   },
+   {
+    "start": 53.22,
+    "end": 53.36,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 53.36,
+    "end": 53.44,
+    "word": " would",
+    "prob": 0.99
+   },
+   {
+    "start": 53.44,
+    "end": 53.82,
+    "word": " buy?",
+    "prob": 0.98
+   },
+   {
+    "start": 54.28,
+    "end": 54.34,
+    "word": " Do",
+    "prob": 0.28
+   },
+   {
+    "start": 54.34,
+    "end": 54.38,
+    "word": " you",
+    "prob": 0.74
+   },
+   {
+    "start": 54.38,
+    "end": 54.46,
+    "word": " think",
+    "prob": 0.8
+   },
+   {
+    "start": 54.46,
+    "end": 54.48,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 54.48,
+    "end": 54.54,
+    "word": " would",
+    "prob": 0.96
+   },
+   {
+    "start": 54.54,
+    "end": 54.68,
+    "word": " waste",
+    "prob": 0.99
+   },
+   {
+    "start": 54.68,
+    "end": 54.9,
+    "word": " all",
+    "prob": 1.0
+   },
+   {
+    "start": 54.9,
+    "end": 55.02,
+    "word": " my",
+    "prob": 0.95
+   },
+   {
+    "start": 55.02,
+    "end": 55.26,
+    "word": " money",
+    "prob": 1.0
+   },
+   {
+    "start": 55.26,
+    "end": 55.38,
+    "word": " on",
+    "prob": 1.0
+   },
+   {
+    "start": 55.38,
+    "end": 55.52,
+    "word": " everything?",
+    "prob": 0.99
+   },
+   {
+    "start": 55.52,
+    "end": 55.52,
+    "word": " Are",
+    "prob": 0.65
+   },
+   {
+    "start": 55.52,
+    "end": 55.84,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 55.84,
+    "end": 56.1,
+    "word": " crazy,",
+    "prob": 1.0
+   },
+   {
+    "start": 56.16,
+    "end": 56.42,
+    "word": " bro?",
+    "prob": 0.9
+   }
+  ]
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "start": 21.46,
+  "end": 22.86,
+  "text": "and",
+  "words": [
+   {
+    "start": 21.46,
+    "end": 22.86,
+    "word": " and",
+    "prob": 0.01
+   }
+  ]
+ },
+ {
+  "start": 22.86,
+  "end": 23.54,
+  "text": "Battle through.",
+  "words": [
+   {
+    "start": 22.86,
+    "end": 23.18,
+    "word": " Battle",
+    "prob": 0.15
+   },
+   {
+    "start": 23.18,
+    "end": 23.54,
+    "word": " through.",
+    "prob": 0.53
+   }
+  ]
+ }
+]

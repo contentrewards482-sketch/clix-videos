@@ -1,0 +1,532 @@
+[
+ {
+  "start": 0.69,
+  "end": 29.57,
+  "text": "Okay, honestly, I'm going to be biased myself, but the best one other than mine, I'm going to say he's Peely, or Coddle team leader, or fish stick, or Skulltrooper. Honestly, Loki meet us though, but ready to get ready to look, he hits too. Oh my god, this is why it's so hard! Fuck, daddy! Jay this, they've been tier two for twenty more months! Happy sub-annadors to the Clix. Appreciate the streams and content, being a good year. Thank you bro! Whatever!",
+  "words": [
+   {
+    "start": 0.69,
+    "end": 1.21,
+    "word": " Okay,",
+    "prob": 0.88
+   },
+   {
+    "start": 1.31,
+    "end": 1.53,
+    "word": " honestly,",
+    "prob": 0.95
+   },
+   {
+    "start": 1.93,
+    "end": 2.39,
+    "word": " I'm",
+    "prob": 0.99
+   },
+   {
+    "start": 2.39,
+    "end": 2.47,
+    "word": " going",
+    "prob": 0.06
+   },
+   {
+    "start": 2.47,
+    "end": 2.53,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 2.53,
+    "end": 2.59,
+    "word": " be",
+    "prob": 0.97
+   },
+   {
+    "start": 2.59,
+    "end": 2.89,
+    "word": " biased",
+    "prob": 0.66
+   },
+   {
+    "start": 2.89,
+    "end": 3.11,
+    "word": " myself,",
+    "prob": 0.96
+   },
+   {
+    "start": 3.11,
+    "end": 4.41,
+    "word": " but",
+    "prob": 0.79
+   },
+   {
+    "start": 4.41,
+    "end": 4.53,
+    "word": " the",
+    "prob": 0.97
+   },
+   {
+    "start": 4.53,
+    "end": 4.81,
+    "word": " best",
+    "prob": 1.0
+   },
+   {
+    "start": 4.81,
+    "end": 5.13,
+    "word": " one",
+    "prob": 1.0
+   },
+   {
+    "start": 5.13,
+    "end": 5.41,
+    "word": " other",
+    "prob": 0.98
+   },
+   {
+    "start": 5.41,
+    "end": 5.67,
+    "word": " than",
+    "prob": 1.0
+   },
+   {
+    "start": 5.67,
+    "end": 5.93,
+    "word": " mine,",
+    "prob": 1.0
+   },
+   {
+    "start": 6.33,
+    "end": 6.47,
+    "word": " I'm",
+    "prob": 0.99
+   },
+   {
+    "start": 6.47,
+    "end": 6.57,
+    "word": " going",
+    "prob": 0.29
+   },
+   {
+    "start": 6.57,
+    "end": 6.57,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 6.57,
+    "end": 6.71,
+    "word": " say",
+    "prob": 0.98
+   },
+   {
+    "start": 6.71,
+    "end": 6.81,
+    "word": " he's",
+    "prob": 0.66
+   },
+   {
+    "start": 6.81,
+    "end": 7.09,
+    "word": " Peely,",
+    "prob": 0.19
+   },
+   {
+    "start": 7.51,
+    "end": 8.27,
+    "word": " or",
+    "prob": 0.77
+   },
+   {
+    "start": 8.27,
+    "end": 8.47,
+    "word": " Coddle",
+    "prob": 0.41
+   },
+   {
+    "start": 8.47,
+    "end": 8.63,
+    "word": " team",
+    "prob": 0.51
+   },
+   {
+    "start": 8.63,
+    "end": 8.79,
+    "word": " leader,",
+    "prob": 0.98
+   },
+   {
+    "start": 8.99,
+    "end": 9.09,
+    "word": " or",
+    "prob": 0.99
+   },
+   {
+    "start": 9.09,
+    "end": 9.29,
+    "word": " fish",
+    "prob": 0.63
+   },
+   {
+    "start": 9.29,
+    "end": 9.51,
+    "word": " stick,",
+    "prob": 0.31
+   },
+   {
+    "start": 9.79,
+    "end": 10.11,
+    "word": " or",
+    "prob": 1.0
+   },
+   {
+    "start": 10.11,
+    "end": 10.69,
+    "word": " Skulltrooper.",
+    "prob": 0.46
+   },
+   {
+    "start": 11.17,
+    "end": 11.37,
+    "word": " Honestly,",
+    "prob": 0.98
+   },
+   {
+    "start": 11.55,
+    "end": 11.73,
+    "word": " Loki",
+    "prob": 0.79
+   },
+   {
+    "start": 11.73,
+    "end": 11.97,
+    "word": " meet",
+    "prob": 0.44
+   },
+   {
+    "start": 11.97,
+    "end": 12.15,
+    "word": " us",
+    "prob": 0.9
+   },
+   {
+    "start": 12.15,
+    "end": 12.33,
+    "word": " though,",
+    "prob": 0.9
+   },
+   {
+    "start": 12.33,
+    "end": 13.09,
+    "word": " but",
+    "prob": 0.99
+   },
+   {
+    "start": 13.09,
+    "end": 13.21,
+    "word": " ready",
+    "prob": 0.37
+   },
+   {
+    "start": 13.21,
+    "end": 13.37,
+    "word": " to",
+    "prob": 0.26
+   },
+   {
+    "start": 13.37,
+    "end": 13.41,
+    "word": " get",
+    "prob": 0.3
+   },
+   {
+    "start": 13.41,
+    "end": 13.51,
+    "word": " ready",
+    "prob": 0.43
+   },
+   {
+    "start": 13.51,
+    "end": 13.61,
+    "word": " to",
+    "prob": 0.92
+   },
+   {
+    "start": 13.61,
+    "end": 13.73,
+    "word": " look,",
+    "prob": 0.47
+   },
+   {
+    "start": 13.81,
+    "end": 13.81,
+    "word": " he",
+    "prob": 0.9
+   },
+   {
+    "start": 13.81,
+    "end": 14.01,
+    "word": " hits",
+    "prob": 0.87
+   },
+   {
+    "start": 14.01,
+    "end": 14.31,
+    "word": " too.",
+    "prob": 0.43
+   },
+   {
+    "start": 15.19,
+    "end": 15.59,
+    "word": " Oh",
+    "prob": 0.84
+   },
+   {
+    "start": 15.59,
+    "end": 15.85,
+    "word": " my",
+    "prob": 0.89
+   },
+   {
+    "start": 15.85,
+    "end": 16.13,
+    "word": " god,",
+    "prob": 0.47
+   },
+   {
+    "start": 16.15,
+    "end": 16.35,
+    "word": " this",
+    "prob": 0.67
+   },
+   {
+    "start": 16.35,
+    "end": 16.41,
+    "word": " is",
+    "prob": 0.29
+   },
+   {
+    "start": 16.41,
+    "end": 16.49,
+    "word": " why",
+    "prob": 0.41
+   },
+   {
+    "start": 16.49,
+    "end": 16.61,
+    "word": " it's",
+    "prob": 0.89
+   },
+   {
+    "start": 16.61,
+    "end": 17.39,
+    "word": " so",
+    "prob": 0.53
+   },
+   {
+    "start": 17.39,
+    "end": 17.97,
+    "word": " hard!",
+    "prob": 0.99
+   },
+   {
+    "start": 19.25,
+    "end": 19.39,
+    "word": " Fuck,",
+    "prob": 0.67
+   },
+   {
+    "start": 19.89,
+    "end": 20.03,
+    "word": " daddy!",
+    "prob": 0.67
+   },
+   {
+    "start": 20.63,
+    "end": 20.65,
+    "word": " Jay",
+    "prob": 0.26
+   },
+   {
+    "start": 20.65,
+    "end": 20.77,
+    "word": " this,",
+    "prob": 0.17
+   },
+   {
+    "start": 20.95,
+    "end": 20.99,
+    "word": " they've",
+    "prob": 0.68
+   },
+   {
+    "start": 20.99,
+    "end": 21.07,
+    "word": " been",
+    "prob": 0.96
+   },
+   {
+    "start": 21.07,
+    "end": 21.23,
+    "word": " tier",
+    "prob": 0.3
+   },
+   {
+    "start": 21.23,
+    "end": 21.39,
+    "word": " two",
+    "prob": 0.79
+   },
+   {
+    "start": 21.39,
+    "end": 21.51,
+    "word": " for",
+    "prob": 0.93
+   },
+   {
+    "start": 21.51,
+    "end": 21.67,
+    "word": " twenty",
+    "prob": 0.41
+   },
+   {
+    "start": 21.67,
+    "end": 21.79,
+    "word": " more",
+    "prob": 0.19
+   },
+   {
+    "start": 21.79,
+    "end": 21.93,
+    "word": " months!",
+    "prob": 0.99
+   },
+   {
+    "start": 22.17,
+    "end": 22.35,
+    "word": " Happy",
+    "prob": 0.76
+   },
+   {
+    "start": 22.35,
+    "end": 22.61,
+    "word": " sub",
+    "prob": 0.37
+   },
+   {
+    "start": 22.61,
+    "end": 23.15,
+    "word": "-annadors",
+    "prob": 0.22
+   },
+   {
+    "start": 23.15,
+    "end": 23.29,
+    "word": " to",
+    "prob": 0.2
+   },
+   {
+    "start": 23.29,
+    "end": 23.41,
+    "word": " the",
+    "prob": 0.45
+   },
+   {
+    "start": 23.41,
+    "end": 23.65,
+    "word": " Clix.",
+    "prob": 0.02
+   },
+   {
+    "start": 24.79,
+    "end": 25.19,
+    "word": " Appreciate",
+    "prob": 0.97
+   },
+   {
+    "start": 25.19,
+    "end": 25.35,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 25.35,
+    "end": 25.59,
+    "word": " streams",
+    "prob": 0.98
+   },
+   {
+    "start": 25.59,
+    "end": 25.99,
+    "word": " and",
+    "prob": 0.98
+   },
+   {
+    "start": 25.99,
+    "end": 26.33,
+    "word": " content,",
+    "prob": 0.99
+   },
+   {
+    "start": 26.33,
+    "end": 27.03,
+    "word": " being",
+    "prob": 0.81
+   },
+   {
+    "start": 27.03,
+    "end": 27.19,
+    "word": " a",
+    "prob": 1.0
+   },
+   {
+    "start": 27.19,
+    "end": 27.33,
+    "word": " good",
+    "prob": 1.0
+   },
+   {
+    "start": 27.33,
+    "end": 27.59,
+    "word": " year.",
+    "prob": 0.91
+   },
+   {
+    "start": 28.01,
+    "end": 28.17,
+    "word": " Thank",
+    "prob": 0.95
+   },
+   {
+    "start": 28.17,
+    "end": 28.43,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 28.43,
+    "end": 28.65,
+    "word": " bro!",
+    "prob": 0.65
+   },
+   {
+    "start": 29.17,
+    "end": 29.57,
+    "word": " Whatever!",
+    "prob": 0.86
+   }
+  ]
+ },
+ {
+  "start": 29.57,
+  "end": 29.87,
+  "text": "Whatever!",
+  "words": [
+   {
+    "start": 29.57,
+    "end": 29.87,
+    "word": " Whatever!",
+    "prob": 0.32
+   }
+  ]
+ }
+]
