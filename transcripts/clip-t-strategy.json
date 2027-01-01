@@ -1,0 +1,724 @@
+[
+ {
+  "start": 0.0,
+  "end": 31.41,
+  "text": "post it, and then it becomes a trickle effect, and before you know it, it's on your mom's for you page, your grandma's for you page, it's on your friends, your girlfriend, your boyfriend, your cousin, and before we know it, because of our initial push in the first hour, our TikTok becomes the most viewed TikTok of all time, at 2.5 billion views. That's right, 2.5 billion views is what we need y'all.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.28,
+    "word": " post",
+    "prob": 0.16
+   },
+   {
+    "start": 0.28,
+    "end": 0.54,
+    "word": " it,",
+    "prob": 0.77
+   },
+   {
+    "start": 1.08,
+    "end": 1.16,
+    "word": " and",
+    "prob": 0.84
+   },
+   {
+    "start": 1.16,
+    "end": 1.32,
+    "word": " then",
+    "prob": 0.92
+   },
+   {
+    "start": 1.32,
+    "end": 1.4,
+    "word": " it",
+    "prob": 0.95
+   },
+   {
+    "start": 1.4,
+    "end": 1.68,
+    "word": " becomes",
+    "prob": 0.99
+   },
+   {
+    "start": 1.68,
+    "end": 1.86,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 1.86,
+    "end": 2.18,
+    "word": " trickle",
+    "prob": 0.92
+   },
+   {
+    "start": 2.18,
+    "end": 2.6,
+    "word": " effect,",
+    "prob": 0.99
+   },
+   {
+    "start": 3.3,
+    "end": 3.42,
+    "word": " and",
+    "prob": 0.98
+   },
+   {
+    "start": 3.42,
+    "end": 3.68,
+    "word": " before",
+    "prob": 0.98
+   },
+   {
+    "start": 3.68,
+    "end": 3.9,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 3.9,
+    "end": 4.06,
+    "word": " know",
+    "prob": 0.99
+   },
+   {
+    "start": 4.06,
+    "end": 4.28,
+    "word": " it,",
+    "prob": 0.97
+   },
+   {
+    "start": 4.52,
+    "end": 4.8,
+    "word": " it's",
+    "prob": 0.97
+   },
+   {
+    "start": 4.8,
+    "end": 4.92,
+    "word": " on",
+    "prob": 0.99
+   },
+   {
+    "start": 4.92,
+    "end": 5.06,
+    "word": " your",
+    "prob": 0.99
+   },
+   {
+    "start": 5.06,
+    "end": 5.54,
+    "word": " mom's",
+    "prob": 0.82
+   },
+   {
+    "start": 5.54,
+    "end": 5.68,
+    "word": " for",
+    "prob": 0.55
+   },
+   {
+    "start": 5.68,
+    "end": 5.9,
+    "word": " you",
+    "prob": 0.89
+   },
+   {
+    "start": 5.9,
+    "end": 6.16,
+    "word": " page,",
+    "prob": 0.96
+   },
+   {
+    "start": 6.46,
+    "end": 6.62,
+    "word": " your",
+    "prob": 0.94
+   },
+   {
+    "start": 6.62,
+    "end": 7.26,
+    "word": " grandma's",
+    "prob": 0.96
+   },
+   {
+    "start": 7.26,
+    "end": 7.42,
+    "word": " for",
+    "prob": 1.0
+   },
+   {
+    "start": 7.42,
+    "end": 7.66,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 7.66,
+    "end": 7.94,
+    "word": " page,",
+    "prob": 0.99
+   },
+   {
+    "start": 8.26,
+    "end": 8.58,
+    "word": " it's",
+    "prob": 0.99
+   },
+   {
+    "start": 8.58,
+    "end": 8.7,
+    "word": " on",
+    "prob": 1.0
+   },
+   {
+    "start": 8.7,
+    "end": 8.86,
+    "word": " your",
+    "prob": 0.99
+   },
+   {
+    "start": 8.86,
+    "end": 9.24,
+    "word": " friends,",
+    "prob": 0.3
+   },
+   {
+    "start": 9.24,
+    "end": 9.58,
+    "word": " your",
+    "prob": 0.99
+   },
+   {
+    "start": 9.58,
+    "end": 10.0,
+    "word": " girlfriend,",
+    "prob": 0.96
+   },
+   {
+    "start": 10.26,
+    "end": 10.38,
+    "word": " your",
+    "prob": 0.99
+   },
+   {
+    "start": 10.38,
+    "end": 11.02,
+    "word": " boyfriend,",
+    "prob": 0.98
+   },
+   {
+    "start": 11.24,
+    "end": 11.44,
+    "word": " your",
+    "prob": 0.99
+   },
+   {
+    "start": 11.44,
+    "end": 11.92,
+    "word": " cousin,",
+    "prob": 1.0
+   },
+   {
+    "start": 12.18,
+    "end": 12.44,
+    "word": " and",
+    "prob": 0.99
+   },
+   {
+    "start": 12.44,
+    "end": 12.7,
+    "word": " before",
+    "prob": 1.0
+   },
+   {
+    "start": 12.7,
+    "end": 12.9,
+    "word": " we",
+    "prob": 0.99
+   },
+   {
+    "start": 12.9,
+    "end": 13.06,
+    "word": " know",
+    "prob": 1.0
+   },
+   {
+    "start": 13.06,
+    "end": 13.26,
+    "word": " it,",
+    "prob": 1.0
+   },
+   {
+    "start": 13.44,
+    "end": 13.76,
+    "word": " because",
+    "prob": 0.99
+   },
+   {
+    "start": 13.76,
+    "end": 13.94,
+    "word": " of",
+    "prob": 0.99
+   },
+   {
+    "start": 13.94,
+    "end": 14.3,
+    "word": " our",
+    "prob": 0.99
+   },
+   {
+    "start": 14.3,
+    "end": 14.62,
+    "word": " initial",
+    "prob": 1.0
+   },
+   {
+    "start": 14.62,
+    "end": 15.04,
+    "word": " push",
+    "prob": 1.0
+   },
+   {
+    "start": 15.04,
+    "end": 15.3,
+    "word": " in",
+    "prob": 0.96
+   },
+   {
+    "start": 15.3,
+    "end": 15.4,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 15.4,
+    "end": 15.64,
+    "word": " first",
+    "prob": 0.99
+   },
+   {
+    "start": 15.64,
+    "end": 16.08,
+    "word": " hour,",
+    "prob": 1.0
+   },
+   {
+    "start": 16.86,
+    "end": 17.08,
+    "word": " our",
+    "prob": 0.97
+   },
+   {
+    "start": 17.08,
+    "end": 17.64,
+    "word": " TikTok",
+    "prob": 0.75
+   },
+   {
+    "start": 17.64,
+    "end": 18.0,
+    "word": " becomes",
+    "prob": 0.99
+   },
+   {
+    "start": 18.0,
+    "end": 18.22,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 18.22,
+    "end": 18.48,
+    "word": " most",
+    "prob": 1.0
+   },
+   {
+    "start": 18.48,
+    "end": 18.68,
+    "word": " viewed",
+    "prob": 0.85
+   },
+   {
+    "start": 18.68,
+    "end": 19.2,
+    "word": " TikTok",
+    "prob": 0.98
+   },
+   {
+    "start": 19.2,
+    "end": 19.4,
+    "word": " of",
+    "prob": 0.99
+   },
+   {
+    "start": 19.4,
+    "end": 19.64,
+    "word": " all",
+    "prob": 1.0
+   },
+   {
+    "start": 19.64,
+    "end": 20.0,
+    "word": " time,",
+    "prob": 0.99
+   },
+   {
+    "start": 21.73,
+    "end": 22.29,
+    "word": " at",
+    "prob": 0.97
+   },
+   {
+    "start": 22.29,
+    "end": 22.55,
+    "word": " 2",
+    "prob": 0.98
+   },
+   {
+    "start": 22.55,
+    "end": 23.11,
+    "word": ".5",
+    "prob": 1.0
+   },
+   {
+    "start": 23.11,
+    "end": 23.47,
+    "word": " billion",
+    "prob": 0.92
+   },
+   {
+    "start": 23.47,
+    "end": 23.81,
+    "word": " views.",
+    "prob": 1.0
+   },
+   {
+    "start": 26.53,
+    "end": 27.05,
+    "word": " That's",
+    "prob": 0.98
+   },
+   {
+    "start": 27.05,
+    "end": 27.17,
+    "word": " right,",
+    "prob": 1.0
+   },
+   {
+    "start": 27.49,
+    "end": 28.15,
+    "word": " 2",
+    "prob": 0.99
+   },
+   {
+    "start": 28.15,
+    "end": 29.07,
+    "word": ".5",
+    "prob": 1.0
+   },
+   {
+    "start": 29.07,
+    "end": 29.81,
+    "word": " billion",
+    "prob": 0.99
+   },
+   {
+    "start": 29.81,
+    "end": 30.29,
+    "word": " views",
+    "prob": 0.99
+   },
+   {
+    "start": 30.29,
+    "end": 30.63,
+    "word": " is",
+    "prob": 0.95
+   },
+   {
+    "start": 30.63,
+    "end": 30.83,
+    "word": " what",
+    "prob": 1.0
+   },
+   {
+    "start": 30.83,
+    "end": 30.97,
+    "word": " we",
+    "prob": 1.0
+   },
+   {
+    "start": 30.97,
+    "end": 31.15,
+    "word": " need",
+    "prob": 0.98
+   },
+   {
+    "start": 31.15,
+    "end": 31.31,
+    "word": " y",
+    "prob": 0.43
+   },
+   {
+    "start": 31.31,
+    "end": 31.41,
+    "word": "'all.",
+    "prob": 0.95
+   }
+  ]
+ },
+ {
+  "start": 32.29,
+  "end": 48.29,
+  "text": "We need our TikTok to surpass 2.5 billion, and if all else fails, if we don't push it, if we don't get enough views, we're just gonna view body. We're just gonna view body and say we did it anyways.",
+  "words": [
+   {
+    "start": 32.29,
+    "end": 32.85,
+    "word": " We",
+    "prob": 0.64
+   },
+   {
+    "start": 32.85,
+    "end": 33.09,
+    "word": " need",
+    "prob": 0.99
+   },
+   {
+    "start": 33.09,
+    "end": 33.29,
+    "word": " our",
+    "prob": 0.98
+   },
+   {
+    "start": 33.29,
+    "end": 33.81,
+    "word": " TikTok",
+    "prob": 0.67
+   },
+   {
+    "start": 33.81,
+    "end": 34.79,
+    "word": " to",
+    "prob": 0.76
+   },
+   {
+    "start": 34.79,
+    "end": 35.13,
+    "word": " surpass",
+    "prob": 1.0
+   },
+   {
+    "start": 35.13,
+    "end": 35.59,
+    "word": " 2",
+    "prob": 0.76
+   },
+   {
+    "start": 35.59,
+    "end": 36.15,
+    "word": ".5",
+    "prob": 0.99
+   },
+   {
+    "start": 36.15,
+    "end": 36.47,
+    "word": " billion,",
+    "prob": 0.89
+   },
+   {
+    "start": 36.47,
+    "end": 37.19,
+    "word": " and",
+    "prob": 0.96
+   },
+   {
+    "start": 37.19,
+    "end": 37.39,
+    "word": " if",
+    "prob": 0.97
+   },
+   {
+    "start": 37.39,
+    "end": 37.71,
+    "word": " all",
+    "prob": 0.69
+   },
+   {
+    "start": 37.71,
+    "end": 38.27,
+    "word": " else",
+    "prob": 0.99
+   },
+   {
+    "start": 38.27,
+    "end": 38.87,
+    "word": " fails,",
+    "prob": 1.0
+   },
+   {
+    "start": 39.43,
+    "end": 40.23,
+    "word": " if",
+    "prob": 0.82
+   },
+   {
+    "start": 40.23,
+    "end": 40.45,
+    "word": " we",
+    "prob": 0.99
+   },
+   {
+    "start": 40.45,
+    "end": 40.75,
+    "word": " don't",
+    "prob": 1.0
+   },
+   {
+    "start": 40.75,
+    "end": 40.93,
+    "word": " push",
+    "prob": 0.98
+   },
+   {
+    "start": 40.93,
+    "end": 41.17,
+    "word": " it,",
+    "prob": 1.0
+   },
+   {
+    "start": 41.17,
+    "end": 41.35,
+    "word": " if",
+    "prob": 0.92
+   },
+   {
+    "start": 41.35,
+    "end": 41.49,
+    "word": " we",
+    "prob": 1.0
+   },
+   {
+    "start": 41.49,
+    "end": 41.71,
+    "word": " don't",
+    "prob": 1.0
+   },
+   {
+    "start": 41.71,
+    "end": 41.81,
+    "word": " get",
+    "prob": 0.99
+   },
+   {
+    "start": 41.81,
+    "end": 42.01,
+    "word": " enough",
+    "prob": 1.0
+   },
+   {
+    "start": 42.01,
+    "end": 42.39,
+    "word": " views,",
+    "prob": 1.0
+   },
+   {
+    "start": 43.65,
+    "end": 43.79,
+    "word": " we're",
+    "prob": 0.96
+   },
+   {
+    "start": 43.79,
+    "end": 43.97,
+    "word": " just",
+    "prob": 1.0
+   },
+   {
+    "start": 43.97,
+    "end": 44.21,
+    "word": " gonna",
+    "prob": 0.85
+   },
+   {
+    "start": 44.21,
+    "end": 44.49,
+    "word": " view",
+    "prob": 0.93
+   },
+   {
+    "start": 44.49,
+    "end": 44.81,
+    "word": " body.",
+    "prob": 0.58
+   },
+   {
+    "start": 45.71,
+    "end": 46.27,
+    "word": " We're",
+    "prob": 0.87
+   },
+   {
+    "start": 46.27,
+    "end": 46.43,
+    "word": " just",
+    "prob": 0.99
+   },
+   {
+    "start": 46.43,
+    "end": 46.65,
+    "word": " gonna",
+    "prob": 0.99
+   },
+   {
+    "start": 46.65,
+    "end": 46.85,
+    "word": " view",
+    "prob": 0.95
+   },
+   {
+    "start": 46.85,
+    "end": 47.19,
+    "word": " body",
+    "prob": 0.99
+   },
+   {
+    "start": 47.19,
+    "end": 47.43,
+    "word": " and",
+    "prob": 0.93
+   },
+   {
+    "start": 47.43,
+    "end": 47.61,
+    "word": " say",
+    "prob": 0.98
+   },
+   {
+    "start": 47.61,
+    "end": 47.75,
+    "word": " we",
+    "prob": 0.93
+   },
+   {
+    "start": 47.75,
+    "end": 47.91,
+    "word": " did",
+    "prob": 0.7
+   },
+   {
+    "start": 47.91,
+    "end": 48.01,
+    "word": " it",
+    "prob": 0.99
+   },
+   {
+    "start": 48.01,
+    "end": 48.29,
+    "word": " anyways.",
+    "prob": 0.92
+   }
+  ]
+ }
+]

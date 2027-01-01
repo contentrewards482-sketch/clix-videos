@@ -1,0 +1,351 @@
+[
+ {
+  "start": 0.0,
+  "end": 29.73,
+  "text": "The twitter clippers, the yachtsix, the scuba ryan's, the fearbucks, the snowy's, random dude, um, and, and, you guys are gonna be a pivotal piece, okay? Because, every TikTok that a clipper posts of the process of making this TikTok, anything talking about it, any, any like the, the process of filming it, me reacting to it?",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.4,
+    "word": " The",
+    "prob": 0.54
+   },
+   {
+    "start": 0.4,
+    "end": 0.66,
+    "word": " twitter",
+    "prob": 0.28
+   },
+   {
+    "start": 0.66,
+    "end": 1.22,
+    "word": " clippers,",
+    "prob": 0.92
+   },
+   {
+    "start": 1.46,
+    "end": 1.54,
+    "word": " the",
+    "prob": 0.93
+   },
+   {
+    "start": 1.54,
+    "end": 2.1,
+    "word": " yachtsix,",
+    "prob": 0.52
+   },
+   {
+    "start": 2.32,
+    "end": 2.32,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 2.32,
+    "end": 2.62,
+    "word": " scuba",
+    "prob": 0.9
+   },
+   {
+    "start": 2.62,
+    "end": 3.18,
+    "word": " ryan's,",
+    "prob": 0.58
+   },
+   {
+    "start": 3.32,
+    "end": 3.32,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 3.32,
+    "end": 3.9,
+    "word": " fearbucks,",
+    "prob": 0.65
+   },
+   {
+    "start": 4.32,
+    "end": 4.6,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 4.6,
+    "end": 5.5,
+    "word": " snowy's,",
+    "prob": 0.64
+   },
+   {
+    "start": 5.74,
+    "end": 6.1,
+    "word": " random",
+    "prob": 0.88
+   },
+   {
+    "start": 6.1,
+    "end": 6.28,
+    "word": " dude,",
+    "prob": 0.13
+   },
+   {
+    "start": 6.5,
+    "end": 8.56,
+    "word": " um,",
+    "prob": 0.4
+   },
+   {
+    "start": 11.49,
+    "end": 11.81,
+    "word": " and,",
+    "prob": 0.88
+   },
+   {
+    "start": 12.29,
+    "end": 12.79,
+    "word": " and,",
+    "prob": 0.94
+   },
+   {
+    "start": 13.01,
+    "end": 14.07,
+    "word": " you",
+    "prob": 0.81
+   },
+   {
+    "start": 14.07,
+    "end": 14.27,
+    "word": " guys",
+    "prob": 1.0
+   },
+   {
+    "start": 14.27,
+    "end": 14.43,
+    "word": " are",
+    "prob": 1.0
+   },
+   {
+    "start": 14.43,
+    "end": 14.53,
+    "word": " gonna",
+    "prob": 0.58
+   },
+   {
+    "start": 14.53,
+    "end": 14.69,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 14.69,
+    "end": 14.75,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 14.75,
+    "end": 14.99,
+    "word": " pivotal",
+    "prob": 0.97
+   },
+   {
+    "start": 14.99,
+    "end": 15.35,
+    "word": " piece,",
+    "prob": 0.98
+   },
+   {
+    "start": 15.35,
+    "end": 15.71,
+    "word": " okay?",
+    "prob": 0.89
+   },
+   {
+    "start": 16.63,
+    "end": 16.63,
+    "word": " Because,",
+    "prob": 0.95
+   },
+   {
+    "start": 17.25,
+    "end": 18.61,
+    "word": " every",
+    "prob": 0.93
+   },
+   {
+    "start": 18.61,
+    "end": 19.15,
+    "word": " TikTok",
+    "prob": 0.73
+   },
+   {
+    "start": 19.15,
+    "end": 19.33,
+    "word": " that",
+    "prob": 0.67
+   },
+   {
+    "start": 19.33,
+    "end": 19.41,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 19.41,
+    "end": 19.75,
+    "word": " clipper",
+    "prob": 0.96
+   },
+   {
+    "start": 19.75,
+    "end": 20.13,
+    "word": " posts",
+    "prob": 0.96
+   },
+   {
+    "start": 20.13,
+    "end": 20.65,
+    "word": " of",
+    "prob": 0.84
+   },
+   {
+    "start": 20.65,
+    "end": 20.85,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 20.85,
+    "end": 21.35,
+    "word": " process",
+    "prob": 1.0
+   },
+   {
+    "start": 21.35,
+    "end": 21.69,
+    "word": " of",
+    "prob": 0.93
+   },
+   {
+    "start": 21.69,
+    "end": 21.95,
+    "word": " making",
+    "prob": 1.0
+   },
+   {
+    "start": 21.95,
+    "end": 22.27,
+    "word": " this",
+    "prob": 1.0
+   },
+   {
+    "start": 22.27,
+    "end": 22.75,
+    "word": " TikTok,",
+    "prob": 0.96
+   },
+   {
+    "start": 23.17,
+    "end": 23.49,
+    "word": " anything",
+    "prob": 0.99
+   },
+   {
+    "start": 23.49,
+    "end": 24.05,
+    "word": " talking",
+    "prob": 0.97
+   },
+   {
+    "start": 24.05,
+    "end": 24.55,
+    "word": " about",
+    "prob": 1.0
+   },
+   {
+    "start": 24.55,
+    "end": 24.73,
+    "word": " it,",
+    "prob": 1.0
+   },
+   {
+    "start": 25.27,
+    "end": 25.45,
+    "word": " any,",
+    "prob": 0.94
+   },
+   {
+    "start": 25.59,
+    "end": 25.83,
+    "word": " any",
+    "prob": 0.86
+   },
+   {
+    "start": 25.83,
+    "end": 26.17,
+    "word": " like",
+    "prob": 0.67
+   },
+   {
+    "start": 26.17,
+    "end": 26.61,
+    "word": " the,",
+    "prob": 0.6
+   },
+   {
+    "start": 26.77,
+    "end": 26.91,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 26.91,
+    "end": 27.25,
+    "word": " process",
+    "prob": 1.0
+   },
+   {
+    "start": 27.25,
+    "end": 27.59,
+    "word": " of",
+    "prob": 1.0
+   },
+   {
+    "start": 27.59,
+    "end": 27.91,
+    "word": " filming",
+    "prob": 1.0
+   },
+   {
+    "start": 27.91,
+    "end": 28.29,
+    "word": " it,",
+    "prob": 0.99
+   },
+   {
+    "start": 28.69,
+    "end": 28.73,
+    "word": " me",
+    "prob": 1.0
+   },
+   {
+    "start": 28.73,
+    "end": 29.11,
+    "word": " reacting",
+    "prob": 0.99
+   },
+   {
+    "start": 29.11,
+    "end": 29.57,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 29.57,
+    "end": 29.73,
+    "word": " it?",
+    "prob": 1.0
+   }
+  ]
+ }
+]

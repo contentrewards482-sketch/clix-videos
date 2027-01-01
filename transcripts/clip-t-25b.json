@@ -1,0 +1,399 @@
+[
+ {
+  "start": 0.0,
+  "end": 29.0,
+  "text": "on top of the 35. This is a message for all my clippers. Not even all my clippers, just all clippers in general. You guys are going to be a pivotal piece in making this TikTok go viral. I'm talking about the TikTok clippers. You guys specifically, that I'm talking about the Twitter clippers, the Yoxics, the Scuba Ryans, the fearbucks, the Snowys, Random Jib.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.45,
+    "word": " on",
+    "prob": 1.0
+   },
+   {
+    "start": 0.45,
+    "end": 0.89,
+    "word": " top",
+    "prob": 1.0
+   },
+   {
+    "start": 0.89,
+    "end": 1.34,
+    "word": " of",
+    "prob": 1.0
+   },
+   {
+    "start": 1.34,
+    "end": 1.78,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 1.78,
+    "end": 2.23,
+    "word": " 35.",
+    "prob": 1.0
+   },
+   {
+    "start": 2.23,
+    "end": 2.68,
+    "word": " This",
+    "prob": 1.0
+   },
+   {
+    "start": 2.68,
+    "end": 3.12,
+    "word": " is",
+    "prob": 1.0
+   },
+   {
+    "start": 3.12,
+    "end": 3.57,
+    "word": " a",
+    "prob": 1.0
+   },
+   {
+    "start": 3.57,
+    "end": 4.02,
+    "word": " message",
+    "prob": 1.0
+   },
+   {
+    "start": 4.02,
+    "end": 4.46,
+    "word": " for",
+    "prob": 1.0
+   },
+   {
+    "start": 4.46,
+    "end": 4.91,
+    "word": " all",
+    "prob": 1.0
+   },
+   {
+    "start": 4.91,
+    "end": 5.35,
+    "word": " my",
+    "prob": 1.0
+   },
+   {
+    "start": 5.35,
+    "end": 5.8,
+    "word": " clippers.",
+    "prob": 1.0
+   },
+   {
+    "start": 5.8,
+    "end": 6.25,
+    "word": " Not",
+    "prob": 1.0
+   },
+   {
+    "start": 6.25,
+    "end": 6.69,
+    "word": " even",
+    "prob": 1.0
+   },
+   {
+    "start": 6.69,
+    "end": 7.14,
+    "word": " all",
+    "prob": 1.0
+   },
+   {
+    "start": 7.14,
+    "end": 7.58,
+    "word": " my",
+    "prob": 1.0
+   },
+   {
+    "start": 7.58,
+    "end": 8.03,
+    "word": " clippers,",
+    "prob": 1.0
+   },
+   {
+    "start": 8.03,
+    "end": 8.48,
+    "word": " just",
+    "prob": 1.0
+   },
+   {
+    "start": 8.48,
+    "end": 8.92,
+    "word": " all",
+    "prob": 1.0
+   },
+   {
+    "start": 8.92,
+    "end": 9.37,
+    "word": " clippers",
+    "prob": 1.0
+   },
+   {
+    "start": 9.37,
+    "end": 9.82,
+    "word": " in",
+    "prob": 1.0
+   },
+   {
+    "start": 9.82,
+    "end": 10.26,
+    "word": " general.",
+    "prob": 1.0
+   },
+   {
+    "start": 10.26,
+    "end": 10.71,
+    "word": " You",
+    "prob": 1.0
+   },
+   {
+    "start": 10.71,
+    "end": 11.15,
+    "word": " guys",
+    "prob": 1.0
+   },
+   {
+    "start": 11.15,
+    "end": 11.6,
+    "word": " are",
+    "prob": 1.0
+   },
+   {
+    "start": 11.6,
+    "end": 12.05,
+    "word": " going",
+    "prob": 1.0
+   },
+   {
+    "start": 12.05,
+    "end": 12.49,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 12.49,
+    "end": 12.94,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 12.94,
+    "end": 13.38,
+    "word": " a",
+    "prob": 1.0
+   },
+   {
+    "start": 13.38,
+    "end": 13.83,
+    "word": " pivotal",
+    "prob": 1.0
+   },
+   {
+    "start": 13.83,
+    "end": 14.28,
+    "word": " piece",
+    "prob": 1.0
+   },
+   {
+    "start": 14.28,
+    "end": 14.72,
+    "word": " in",
+    "prob": 1.0
+   },
+   {
+    "start": 14.72,
+    "end": 15.17,
+    "word": " making",
+    "prob": 1.0
+   },
+   {
+    "start": 15.17,
+    "end": 15.62,
+    "word": " this",
+    "prob": 1.0
+   },
+   {
+    "start": 15.62,
+    "end": 16.06,
+    "word": " TikTok",
+    "prob": 1.0
+   },
+   {
+    "start": 16.06,
+    "end": 16.51,
+    "word": " go",
+    "prob": 1.0
+   },
+   {
+    "start": 16.51,
+    "end": 16.95,
+    "word": " viral.",
+    "prob": 1.0
+   },
+   {
+    "start": 16.95,
+    "end": 17.4,
+    "word": " I'm",
+    "prob": 1.0
+   },
+   {
+    "start": 17.4,
+    "end": 17.85,
+    "word": " talking",
+    "prob": 1.0
+   },
+   {
+    "start": 17.85,
+    "end": 18.29,
+    "word": " about",
+    "prob": 1.0
+   },
+   {
+    "start": 18.29,
+    "end": 18.74,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 18.74,
+    "end": 19.18,
+    "word": " TikTok",
+    "prob": 1.0
+   },
+   {
+    "start": 19.18,
+    "end": 19.63,
+    "word": " clippers.",
+    "prob": 1.0
+   },
+   {
+    "start": 19.63,
+    "end": 20.08,
+    "word": " You",
+    "prob": 1.0
+   },
+   {
+    "start": 20.08,
+    "end": 20.52,
+    "word": " guys",
+    "prob": 1.0
+   },
+   {
+    "start": 20.52,
+    "end": 20.97,
+    "word": " specifically,",
+    "prob": 1.0
+   },
+   {
+    "start": 20.97,
+    "end": 21.42,
+    "word": " that",
+    "prob": 1.0
+   },
+   {
+    "start": 21.42,
+    "end": 21.86,
+    "word": " I'm",
+    "prob": 1.0
+   },
+   {
+    "start": 21.86,
+    "end": 22.31,
+    "word": " talking",
+    "prob": 1.0
+   },
+   {
+    "start": 22.31,
+    "end": 22.75,
+    "word": " about",
+    "prob": 1.0
+   },
+   {
+    "start": 22.75,
+    "end": 23.2,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 23.2,
+    "end": 23.65,
+    "word": " Twitter",
+    "prob": 1.0
+   },
+   {
+    "start": 23.65,
+    "end": 24.09,
+    "word": " clippers,",
+    "prob": 1.0
+   },
+   {
+    "start": 24.09,
+    "end": 24.54,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 24.54,
+    "end": 24.98,
+    "word": " Yoxics,",
+    "prob": 1.0
+   },
+   {
+    "start": 24.98,
+    "end": 25.43,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 25.43,
+    "end": 25.88,
+    "word": " Scuba",
+    "prob": 1.0
+   },
+   {
+    "start": 25.88,
+    "end": 26.32,
+    "word": " Ryans,",
+    "prob": 1.0
+   },
+   {
+    "start": 26.32,
+    "end": 26.77,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 26.77,
+    "end": 27.22,
+    "word": " fearbucks,",
+    "prob": 1.0
+   },
+   {
+    "start": 27.22,
+    "end": 27.66,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 27.66,
+    "end": 28.11,
+    "word": " Snowys,",
+    "prob": 1.0
+   },
+   {
+    "start": 28.11,
+    "end": 28.55,
+    "word": " Random",
+    "prob": 1.0
+   },
+   {
+    "start": 28.55,
+    "end": 29.0,
+    "word": " Jib.",
+    "prob": 1.0
+   }
+  ]
+ }
+]

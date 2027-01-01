@@ -1,0 +1,231 @@
+[
+ {
+  "start": 0.0,
+  "end": 17.12,
+  "text": "hero friend, your boyfriend, your cousin. And before we know it, because of our initial push in the first hour, our TikTok becomes the most viewed TikTok of all time at 2.5 billion views. That's it.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.0,
+    "word": " hero",
+    "prob": 0.0
+   },
+   {
+    "start": 0.0,
+    "end": 0.28,
+    "word": " friend,",
+    "prob": 0.83
+   },
+   {
+    "start": 0.38,
+    "end": 0.44,
+    "word": " your",
+    "prob": 0.94
+   },
+   {
+    "start": 0.44,
+    "end": 0.86,
+    "word": " boyfriend,",
+    "prob": 0.94
+   },
+   {
+    "start": 1.28,
+    "end": 1.5,
+    "word": " your",
+    "prob": 0.99
+   },
+   {
+    "start": 1.5,
+    "end": 1.94,
+    "word": " cousin.",
+    "prob": 0.99
+   },
+   {
+    "start": 2.46,
+    "end": 2.48,
+    "word": " And",
+    "prob": 0.95
+   },
+   {
+    "start": 2.48,
+    "end": 2.74,
+    "word": " before",
+    "prob": 0.98
+   },
+   {
+    "start": 2.74,
+    "end": 2.94,
+    "word": " we",
+    "prob": 0.99
+   },
+   {
+    "start": 2.94,
+    "end": 3.1,
+    "word": " know",
+    "prob": 1.0
+   },
+   {
+    "start": 3.1,
+    "end": 3.3,
+    "word": " it,",
+    "prob": 0.99
+   },
+   {
+    "start": 3.5,
+    "end": 3.82,
+    "word": " because",
+    "prob": 1.0
+   },
+   {
+    "start": 3.82,
+    "end": 3.98,
+    "word": " of",
+    "prob": 0.99
+   },
+   {
+    "start": 3.98,
+    "end": 4.34,
+    "word": " our",
+    "prob": 0.99
+   },
+   {
+    "start": 4.34,
+    "end": 4.64,
+    "word": " initial",
+    "prob": 0.98
+   },
+   {
+    "start": 4.64,
+    "end": 5.12,
+    "word": " push",
+    "prob": 1.0
+   },
+   {
+    "start": 5.12,
+    "end": 5.34,
+    "word": " in",
+    "prob": 0.97
+   },
+   {
+    "start": 5.34,
+    "end": 5.46,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 5.46,
+    "end": 5.66,
+    "word": " first",
+    "prob": 0.98
+   },
+   {
+    "start": 5.66,
+    "end": 6.12,
+    "word": " hour,",
+    "prob": 0.99
+   },
+   {
+    "start": 6.94,
+    "end": 7.12,
+    "word": " our",
+    "prob": 0.94
+   },
+   {
+    "start": 7.12,
+    "end": 7.7,
+    "word": " TikTok",
+    "prob": 0.72
+   },
+   {
+    "start": 7.7,
+    "end": 8.04,
+    "word": " becomes",
+    "prob": 0.98
+   },
+   {
+    "start": 8.04,
+    "end": 8.26,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 8.26,
+    "end": 8.54,
+    "word": " most",
+    "prob": 1.0
+   },
+   {
+    "start": 8.54,
+    "end": 8.72,
+    "word": " viewed",
+    "prob": 0.87
+   },
+   {
+    "start": 8.72,
+    "end": 9.24,
+    "word": " TikTok",
+    "prob": 0.96
+   },
+   {
+    "start": 9.24,
+    "end": 9.44,
+    "word": " of",
+    "prob": 0.99
+   },
+   {
+    "start": 9.44,
+    "end": 9.66,
+    "word": " all",
+    "prob": 1.0
+   },
+   {
+    "start": 9.66,
+    "end": 10.04,
+    "word": " time",
+    "prob": 0.99
+   },
+   {
+    "start": 10.04,
+    "end": 10.98,
+    "word": " at",
+    "prob": 0.66
+   },
+   {
+    "start": 12.32,
+    "end": 12.58,
+    "word": " 2",
+    "prob": 0.96
+   },
+   {
+    "start": 12.58,
+    "end": 13.12,
+    "word": ".5",
+    "prob": 0.99
+   },
+   {
+    "start": 13.12,
+    "end": 13.6,
+    "word": " billion",
+    "prob": 0.94
+   },
+   {
+    "start": 13.6,
+    "end": 13.9,
+    "word": " views.",
+    "prob": 1.0
+   },
+   {
+    "start": 16.56,
+    "end": 17.12,
+    "word": " That's",
+    "prob": 0.95
+   },
+   {
+    "start": 17.12,
+    "end": 17.12,
+    "word": " it.",
+    "prob": 0.22
+   }
+  ]
+ }
+]
