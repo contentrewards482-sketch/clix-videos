@@ -1,3 +1,185 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "out": "15-nba-1v1",
+      "title": "Clix Calls Out NBA Players — \"1v1 Any Amount, I Don't Care!\" 😳",
+      "story": "Clix vs the NBA?",
+      "color": "#FF3B3B",
+      "virality": 8.7,
+      "caption": "Clix says no NBA player can mess with him and offers a 1v1 😳\nWho you got?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #nba #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-w-nba", "start": 17.5, "end": 29.4}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.0, "lines": [["w", "\"HEY, EDWARD\""], ["y", "\"THERE'S A REASON YOU'RE NOT HERE\""]]},
+        {"from": 3.0, "to": 5.7, "lines": [["w", "\"IF YOU WERE HERE\""], ["y", "\"I'D DUNK ON YOU\""]]},
+        {"from": 5.7, "to": 8.6, "lines": [["w", "\"NO NBA PLAYERS\""], ["r", "\"MESS WITH ME\""]]},
+        {"from": 8.6, "to": 11.9, "lines": [["w", "\"1V1, ANY AMOUNT\""], ["y", "\"I DON'T CARE!\""]]}
+      ]
+    },
+    {
+      "out": "16-marlon",
+      "title": "Clix Picks Miami GTA Over Reload — \"I'm Touching Marlon's Abs\" 😭",
+      "story": "Touching Marlon's abs?",
+      "color": "#E0218A",
+      "virality": 8.6,
+      "caption": "Clix would rather play GTA in Miami than reload 😭\nWould you go?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #gta #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-w-gta", "start": 0.0, "end": 24.6}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 2.5, "lines": [["w", "\"I DON'T GIVE A FUCK\""], ["y", "\"WE'RE ABOUT TO BE IN MIAMI\""]]},
+        {"from": 2.5, "to": 8.0, "lines": [["w", "\"PLAY GTA\""], ["y", "\"WITH THE BOYS\""]]},
+        {"from": 8.0, "to": 13.0, "lines": [["w", "\"I'M GONNA BE\""], ["y", "\"SLEEPING WITH RON\""]]},
+        {"from": 13.0, "to": 17.5, "lines": [["w", "\"I'M GONNA BE\""], ["r", "\"TOUCHING MARLON'S ABS\""]]},
+        {"from": 17.5, "to": 24.6, "lines": [["w", "\"WHY SHOULD I GIVE A FUCK\""], ["y", "\"ABOUT RELOAD?\""]]}
+      ]
+    },
+    {
+      "out": "17-rapid-pay-me",
+      "title": "Clix: \"If I Play With Rapid Again, He Pays Me\" 😳",
+      "story": "Rapid has to pay Clix?",
+      "color": "#7828C8",
+      "virality": 9.0,
+      "caption": "Clix says Rapid would have to pay him to duo again 😳\nWho's right?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #rapid #drama #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-w-rapid", "start": 10.6, "end": 39.8}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.0, "lines": [["w", "\"IF I PLAY WITH RAPID AGAIN\""], ["r", "\"HE PAYS ME\""]]},
+        {"from": 5.0, "to": 10.5, "lines": [["w", "\"NOT ME PAY HIM\""], ["y", "\"I'VE NEVER PAID ANYONE\""]]},
+        {"from": 10.5, "to": 14.4, "lines": [["w", "\"I'M BETTER THAN\""], ["y", "\"ALL THESE FUCKERS\""]]},
+        {"from": 14.4, "to": 19.0, "lines": [["w", "\"I'M NOT DOING\""], ["y", "\"THIS HUMBLE SHIT\""]]},
+        {"from": 19.0, "to": 29.2, "lines": [["w", "\"IN A REAL GRAND FINALS\""], ["r", "\"I'M BETTER THAN ALL OF THEM\""]]}
+      ]
+    },
+    {
+      "out": "18-tfue-won",
+      "title": "Clix Defends Tfue — \"He Won a Million Dollars in Skirmishes\" 😳",
+      "story": "Did you forget Tfue?",
+      "color": "#FF6B00",
+      "virality": 9.0,
+      "caption": "Clix goes off defending Tfue's legacy 😳\nDid you forget?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #tfue #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-u-tfue2", "start": 11.6, "end": 35.6}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.4, "lines": [["w", "\"THE CHAT CAN'T\""], ["y", "\"EVEN NAME HALF\""]]},
+        {"from": 3.4, "to": 8.8, "lines": [["w", "\"WHAT DID TFUE WIN?\""], ["y", "\"DO YOU GUYS NOT KNOW?\""]]},
+        {"from": 8.8, "to": 13.2, "lines": [["w", "\"YOU DON'T EVEN\""], ["y", "\"REMEMBER NINE YEARS AGO\""]]},
+        {"from": 13.2, "to": 17.5, "lines": [["w", "\"TFUE RAN SHIT\""], ["r", "\"A MILLION DOLLARS IN SKIRMISHES\""]]},
+        {"from": 17.5, "to": 24.0, "lines": [["w", "\"HE WON SKIRMISHES\""], ["y", "\"FOR YEARS BRO\""]]}
+      ]
+    },
+    {
+      "out": "19-cheating-irl",
+      "title": "Clix: \"I Was Cheating in Real Life\" — Neurogum Ad Goes Off Script 😳",
+      "story": "Cheating in real life?",
+      "color": "#1DB954",
+      "virality": 8.4,
+      "caption": "Clix says Neurogum had him cheating in real life 😳\nWould you try it?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #neurogum #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-u-neuro", "start": 15.0, "end": 32.1}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.0, "lines": [["w", "\"I WAS SEEING PEOPLE\""], ["r", "\"THROUGH THE WALLS\""]]},
+        {"from": 3.0, "to": 8.4, "lines": [["w", "\"IT'S LIKE I HAD\""], ["y", "\"AN UNREAL LIFE HACK\""]]},
+        {"from": 8.4, "to": 14.3, "lines": [["w", "\"I WAS CHEATING AT FORTNITE\""], ["y", "\"BUT BECAUSE OF NEUROGUM\""]]},
+        {"from": 14.3, "to": 17.1, "lines": [["w", "\"I WAS CHEATING\""], ["r", "\"IN REAL LIFE\""]]}
+      ]
+    },
+    {
+      "out": "20-likes-pc",
+      "title": "Clix: \"If This Video Gets 15,000 Likes I'll Buy You a PC\" 😳",
+      "story": "15,000 likes for a PC?",
+      "color": "#FF4D8D",
+      "virality": 8.3,
+      "caption": "Clix says he's never scammed anyone and promises a PC at 15K likes 😳\nWould you trust him?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #giveaway #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-w-scammed", "start": 3.2, "end": 14.2}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.3, "lines": [["w", "\"I'M NOT A SCAMMER\""], ["y", "\"I'VE NEVER SCAMMED ONCE\""]]},
+        {"from": 3.3, "to": 7.8, "lines": [["w", "\"15,000 LIKES\""], ["y", "\"AND I'LL BUY YOU A PC\""]]},
+        {"from": 7.8, "to": 11.0, "lines": [["w", "\"WAIT... DID I\""], ["r", "\"GET 15,000 LIKES?\""]]}
+      ]
+    },
+    {
+      "out": "21-eomzo-argument",
+      "title": "Clix and Eomzo Argue — \"Why Are We Going Between a Staircase?!\" 😭",
+      "story": "Between a staircase?!",
+      "color": "#F59E0B",
+      "virality": 8.2,
+      "caption": "Clix and Eomzo can't agree on the call and it gets heated 😭\nWho's right?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #eomzo #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-u-eomzo", "start": 4.2, "end": 33.2}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 2.5, "lines": [["w", "\"BRO, ARE YOU REAL?\""]]},
+        {"from": 2.5, "to": 4.6, "lines": [["w", "\"WHY ARE WE GOING\""], ["y", "\"BETWEEN A STAIRCASE?\""]]},
+        {"from": 4.6, "to": 9.0, "lines": [["w", "\"WE HAVE BUNKERS\""], ["y", "\"AND BUBBLES\""]]},
+        {"from": 9.0, "to": 12.6, "lines": [["w", "\"WE'RE DEAD\""], ["r", "\"YOU'RE A MANIAC\""]]},
+        {"from": 12.6, "to": 18.5, "lines": [["w", "\"WHY DON'T WE JUST LAND\""], ["y", "\"UNDER THE KIDS ON THE ROOF\""]]},
+        {"from": 18.5, "to": 29.0, "lines": [["w", "\"WHY DO WE WANT TO\""], ["y", "\"BE CLOSE TO A TEAM?\""]]}
+      ]
+    },
+    {
+      "out": "22-girlfriend-gift",
+      "title": "Clix Found the Perfect Gift for His Girlfriend 😭",
+      "story": "What did he find?",
+      "color": "#00A88A",
+      "virality": 8.2,
+      "caption": "Clix finds a Christmas gift for his girlfriend and can't leave without it 😭\nWhat would you get her?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #irl #christmas #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-w-clixclip", "start": 0.0, "end": 24.9}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 2.0, "lines": [["w", "\"CHRISTMAS GIFT\""], ["y", "\"TO MY GIRLFRIEND\""]]},
+        {"from": 2.0, "to": 13.5, "lines": [["w", "\"OH MY GOSH\""], ["y", "\"LOOK AT THIS\""]]},
+        {"from": 13.5, "to": 17.0, "lines": [["w", "\"THAT'S NOT IT\""], ["y", "\"WAIT...\""]]},
+        {"from": 17.0, "to": 22.0, "lines": [["w", "\"TELL ME\""], ["y", "\"HOW CUTE HE IS\""]]},
+        {"from": 22.0, "to": 24.9, "lines": [["w", "\"I HAVE TO GET THIS\""], ["r", "\"TO MY GIRLFRIEND\""]]}
+      ]
+    }
+  ]
 }
