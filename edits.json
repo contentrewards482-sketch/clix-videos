@@ -1,3 +1,265 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "out": "01-moving",
+      "title": "Clix Can't Believe It's Moving — \"Why Is It Moving Bro?\" 😳",
+      "story": "Why is it moving??",
+      "color": "#FF8A00",
+      "virality": 7.1,
+      "caption": "Clix sees something moving and can't believe his eyes 😳\nWait... is it moving?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #fyp #viral #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-cmonbruh", "start": 3.6, "end": 9.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.4, "lines": [["w", "\"WHY IS IT MOVING\""], ["y", "\"BRO?\""]]}
+      ]
+    },
+    {
+      "out": "02-show-what",
+      "title": "Clix Reads One Comment and Goes \"Show The What?\" 😳",
+      "story": "Show the what?",
+      "color": "#00A88A",
+      "virality": 8.1,
+      "caption": "Clix reads a comment out loud and instantly regrets it 😳\nWhat did they mean?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #fyp #viral #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-show-what", "start": 0.0, "end": 8.5}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.4, "lines": [["w", "\"MOVE YOUR HAIR\""], ["y", "\"SHOW THE...\""]]},
+        {"from": 3.4, "to": 8.5, "lines": [["w", "\"SHOW THE\""], ["r", "\"WHAT?\""]]}
+      ]
+    },
+    {
+      "out": "03-1v4-clutch",
+      "title": "Clix Pulls Off a 1v4 Clutch With No Heals 😳",
+      "story": "1v4 clutch with no heals?",
+      "color": "#FF3B3B",
+      "virality": 8.6,
+      "caption": "Clix clutches a 1v4 with no heals 😳\nCould you win that fight?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #clutch #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-1v4", "start": 37.0, "end": 57.9}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.7, "lines": [["w", "\"NO HEALS\""], ["y", "\"1V4 CLUTCH\""]]},
+        {"from": 3.7, "to": 7.6, "lines": [["w", "\"WHO KILLED YOU?\""], ["y", "\"HE'S UP TOP\""]]},
+        {"from": 7.6, "to": 15.1, "lines": [["w", "\"HE'S IN THE MIDDLE\""], ["y", "\"RUNNING THROUGH THE TOP\""]]},
+        {"from": 15.1, "to": 20.9, "lines": [["w", "\"OH, I JUST BEAT IT\""], ["r", "\"1V4 CLUTCH\""]]}
+      ]
+    },
+    {
+      "out": "04-her-face",
+      "title": "Clix Reacts — \"Her Face Looks So Realistic\" 😳",
+      "story": "Wait... is that real?",
+      "color": "#E0218A",
+      "virality": 6.9,
+      "caption": "Clix can't believe how real her face looks 😳\nAre you fooled?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #fyp #viral #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-her-face", "start": 0.0, "end": 5.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.0, "lines": [["w", "\"HER FACE LOOKS\""], ["y", "\"SO REALISTIC\""]]}
+      ]
+    },
+    {
+      "out": "05-daytona",
+      "title": "Clix Flexes His First Rolex Daytona Next to a Shotgun 😳",
+      "story": "Where does he keep his watch?",
+      "color": "#D9A400",
+      "virality": 8.4,
+      "caption": "Clix finally shows off his first Daytona 😳\nWhere would you keep it?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #rolex #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-111", "start": 43.5, "end": 59.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.2, "lines": [["w", "\"DON'T FUCK WITH IT\""], ["y", "\"IT'S PRETTY\""]]},
+        {"from": 3.2, "to": 6.0, "lines": [["w", "\"HEY, IT'S MY FIRST\""], ["y", "\"DAYTONA\""]]},
+        {"from": 6.0, "to": 11.5, "lines": [["w", "\"LET ME PUT IT\""], ["y", "\"NEXT TO MY SHOTGUN\""]]},
+        {"from": 11.5, "to": 15.5, "lines": [["w", "\"AND MY\""], ["r", "\"BULLETPROOF VEST\""]]}
+      ]
+    },
+    {
+      "out": "06-10k-1v1",
+      "title": "Clix Offers $10,000 1v1 on the Spot 😳",
+      "story": "Would you take the $10K 1v1?",
+      "color": "#3B82F6",
+      "virality": 8.3,
+      "caption": "Clix says he'd run up $10,000 on a 1v1 😳\nWould you take the challenge?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #1v1 #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-a", "start": 38.5, "end": 58.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.0, "lines": [["w", "\"YO, YOU'RE 16\""], ["y", "\"YOU'RE NOT GETTING PAST HIM\""]]},
+        {"from": 4.0, "to": 6.9, "lines": [["w", "\"THERE'S\""], ["y", "\"NO CHANCE\""]]},
+        {"from": 6.9, "to": 12.3, "lines": [["w", "\"YOU'RE LIKE\""], ["y", "\"TO HIS STOMACH BRO\""]]},
+        {"from": 12.3, "to": 15.9, "lines": [["w", "\"IF I HAD A COURT\""], ["y", "\"$10,000 1V1\""]]},
+        {"from": 15.9, "to": 19.5, "lines": [["w", "\"YOU DON'T\""], ["y", "\"THINK SO?\""]]}
+      ]
+    },
+    {
+      "out": "07-barber-roast",
+      "title": "Clix Roasts a Barber and It Gets Personal 😭",
+      "story": "What does his barber do?",
+      "color": "#B14BFF",
+      "virality": 9.0,
+      "caption": "Clix isn't holding back about this barber 😭\nRate the cut out of 10\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #barber #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-damn", "start": 0.0, "end": 16.1}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 2.8, "lines": [["w", "\"FIRE BARBER\""], ["y", "\"FIRE FUCKING\""]]},
+        {"from": 2.8, "to": 6.0, "lines": [["w", "\"OH MY GOD\""], ["y", "\"HE PISSED ME OFF BRO\""]]},
+        {"from": 6.0, "to": 11.4, "lines": [["w", "\"CAN'T EVEN SAY\""], ["y", "\"YOUR PERSONAL GYM HELPER\""]]},
+        {"from": 11.4, "to": 16.1, "lines": [["w", "\"YOU'RE JUST FAT, BRANDO\""], ["r", "\"WHAT DOES YOUR BARBER DO?\""]]}
+      ]
+    },
+    {
+      "out": "08-clipper-army",
+      "title": "Lacy Calls Out Every Clipper — \"You're a Pivotal Piece\" 😳",
+      "story": "Who's this message for?",
+      "color": "#00B8D9",
+      "virality": 8.0,
+      "caption": "Lacy says clippers are the key to making this TikTok go viral 😳\nAre you posting one?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #clipping #fortnite #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-t-25b", "start": 2.2, "end": 29.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.6, "lines": [["w", "\"THIS IS A MESSAGE\""], ["y", "\"FOR ALL MY CLIPPERS\""]]},
+        {"from": 3.6, "to": 8.4, "lines": [["w", "\"NOT EVEN ALL MY CLIPPERS\""], ["y", "\"JUST ALL CLIPPERS\""]]},
+        {"from": 8.4, "to": 14.7, "lines": [["w", "\"YOU GUYS ARE GONNA BE\""], ["y", "\"A PIVOTAL PIECE\""]]},
+        {"from": 14.7, "to": 18.5, "lines": [["w", "\"IN MAKING THIS TIKTOK\""], ["r", "\"GO VIRAL\""]]},
+        {"from": 18.5, "to": 26.8, "lines": [["w", "\"THE TIKTOK CLIPPERS\""], ["y", "\"THE TWITTER CLIPPERS\""]]}
+      ]
+    },
+    {
+      "out": "09-2500-contest",
+      "title": "Lacy Announces a $2,500 Contest — \"Not a Pot, Not a CPM\" 😳",
+      "story": "Is it a pot or a CPM?",
+      "color": "#1DB954",
+      "virality": 8.1,
+      "caption": "Lacy drops a $2,500 contest for the top three clips 😳\nAre you entering?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #clipping #fortnite #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-t-prize", "start": 0.0, "end": 28.6}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.0, "lines": [["w", "\"SEPARATE CAMPAIGN\""], ["y", "\"ON TOP OF THE $35,000\""]]},
+        {"from": 5.0, "to": 12.8, "lines": [["w", "\"TOP THREE MOST\""], ["y", "\"VIEWED CLIPS GET PAID\""]]},
+        {"from": 12.8, "to": 17.2, "lines": [["w", "\"NOT A POT\""], ["y", "\"NOT A CPM — A CONTEST\""]]},
+        {"from": 17.2, "to": 22.7, "lines": [["w", "\"THE TOP THREE\""], ["y", "\"WILL GET PAID\""]]},
+        {"from": 22.7, "to": 28.6, "lines": [["w", "\"IT CAN'T BE\""], ["r", "\"ANY RANDOM SHIT\""]]}
+      ]
+    },
+    {
+      "out": "10-25-billion",
+      "title": "Lacy's Plan for the Most Viewed TikTok of All Time 😳",
+      "story": "Can it hit 2.5 billion views?",
+      "color": "#7828C8",
+      "virality": 7.9,
+      "caption": "Lacy wants 2.5 billion views on one TikTok 😳\nIs that possible?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #tiktok #clipping #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-t-strategy", "start": 0.0, "end": 31.4}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.0, "lines": [["w", "\"POST IT\""], ["y", "\"IT BECOMES A TRICKLE EFFECT\""]]},
+        {"from": 3.0, "to": 8.0, "lines": [["w", "\"BEFORE YOU KNOW IT\""], ["y", "\"IT'S ON YOUR MOM'S FYP\""]]},
+        {"from": 8.0, "to": 12.4, "lines": [["w", "\"YOUR FRIENDS\""], ["y", "\"YOUR GIRLFRIEND, YOUR COUSIN\""]]},
+        {"from": 12.4, "to": 16.4, "lines": [["w", "\"BECAUSE OF OUR\""], ["y", "\"INITIAL PUSH\""]]},
+        {"from": 16.4, "to": 25.0, "lines": [["w", "\"MOST VIEWED TIKTOK\""], ["y", "\"OF ALL TIME\""]]},
+        {"from": 25.0, "to": 31.4, "lines": [["w", "\"2.5 BILLION VIEWS\""], ["r", "\"THAT'S WHAT WE NEED\""]]}
+      ]
+    },
+    {
+      "out": "11-viewbot-plan",
+      "title": "Lacy's Backup Plan: \"We're Just Gonna View Bot\" 😭",
+      "story": "What's the backup plan?",
+      "color": "#FF4D8D",
+      "virality": 7.9,
+      "caption": "Lacy's backup plan if 2.5 billion fails: view bot 😭\nWould you notice?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #tiktok #clipping #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-t-strategy", "start": 32.3, "end": 48.3}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 6.0, "lines": [["w", "\"WE NEED TO SURPASS\""], ["y", "\"2.5 BILLION\""]]},
+        {"from": 6.0, "to": 10.8, "lines": [["w", "\"IF ALL ELSE FAILS\""], ["y", "\"IF WE DON'T GET ENOUGH VIEWS\""]]},
+        {"from": 10.8, "to": 16.0, "lines": [["w", "\"WE'RE JUST GONNA\""], ["r", "\"VIEW BOT AND SAY WE DID IT\""]]}
+      ]
+    },
+    {
+      "out": "12-miami-stream",
+      "title": "Clix Is Moving His Stream to Miami Tomorrow 😳",
+      "story": "Miami or Dallas?",
+      "color": "#F59E0B",
+      "virality": 8.1,
+      "caption": "Clix is moving the stream to Miami tomorrow 😳\nMiami or Dallas?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #fyp #viral #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-one", "start": 0.0, "end": 30.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.8, "lines": [["w", "\"I WANT TO GO\""], ["y", "\"TO MIAMI TOMORROW\""]]},
+        {"from": 3.8, "to": 9.2, "lines": [["w", "\"I'M GOING TO BE LIVE\""], ["y", "\"7-8 HOURS STRAIGHT\""]]},
+        {"from": 9.2, "to": 14.6, "lines": [["w", "\"I CAN'T BE IN DALLAS\""], ["y", "\"AND PLAY IT\""]]},
+        {"from": 14.6, "to": 20.0, "lines": [["w", "\"I CAN BE IN MIAMI\""], ["y", "\"AND PLAY IT\""]]},
+        {"from": 20.0, "to": 30.0, "lines": [["w", "\"I'M ALREADY IN\""], ["r", "\"THE TROLL MINDSET BRO\""]]}
+      ]
+    }
+  ]
 }
