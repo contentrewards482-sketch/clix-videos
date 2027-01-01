@@ -1,5 +1,6 @@
 yt-dlp
-faster-whisper
+faster-whisper==1.2.1
+av<17
 pillow
 numpy
 edge-tts
