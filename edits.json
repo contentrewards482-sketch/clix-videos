@@ -1,3 +1,139 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "out": "09-newsea",
+      "title": "Clix Absolutely Shits On Them — First Person 2 UNREAL 😳",
+      "story": "First person 2 UNREAL?!",
+      "color": "#FF8A00",
+      "virality": 8.4,
+      "caption": "Clix absolutely dominates and hits First Person 2 Unreal 😳\nAre you Unreal yet?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #unreal #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-u-newsea", "start": 10.5, "end": 32.6}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.0, "lines": [["w", "\"ABSOLUTELY\""], ["r", "\"SHIT ON\""]]},
+        {"from": 3.0, "to": 7.5, "lines": [["w", "\"OH MY GOD\""], ["y", "\"ABSOLUTELY SHIT ON\""]]},
+        {"from": 7.5, "to": 14.0, "lines": [["w", "\"HOLY SHIT\""], ["y", "\"I'LL TAKE THAT\""]]},
+        {"from": 14.0, "to": 16.7, "lines": [["w", "\"COME ON,\""], ["y", "\"COME ON, COME ON\""]]},
+        {"from": 16.7, "to": 22.1, "lines": [["w", "\"FIRST PERSON\""], ["r", "\"UNREAL!\""]]}
+      ]
+    },
+    {
+      "out": "10-mammoth",
+      "title": "Clix Cooks With the NEW Mammoth Shotgun 😳",
+      "story": "New Mammoth shotgun?!",
+      "color": "#FF3B3B",
+      "virality": 8.0,
+      "caption": "Clix takes the new Mammoth shotgun for a spin and cooks 😳\nHave you tried it?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #mammoth #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-u-mammoth", "start": 25.0, "end": 48.3}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.5, "lines": [["w", "\"CHECK OUT\""], ["y", "\"THAT SWING\""]]},
+        {"from": 4.5, "to": 8.2, "lines": [["w", "\"SHOOT THIS\""], ["y", "\"AGAIN\""]]},
+        {"from": 8.2, "to": 13.4, "lines": [["w", "\"GET ON THE LEFT\""], ["y", "\"GET ON THE RIGHT\""]]},
+        {"from": 13.4, "to": 17.2, "lines": [["w", "\"100 DEAD\""], ["r", "\"I'LL BE KILLED AT 150\""]]},
+        {"from": 17.2, "to": 23.3, "lines": [["w", "\"I WENT ON THEM\""], ["y", "\"THAT WAS NICE\""]]}
+      ]
+    },
+    {
+      "out": "11-steal-win",
+      "title": "Casters Go Wild — \"They Played It Perfect to Steal the Win\" 😳",
+      "story": "Did they steal the win?",
+      "color": "#7828C8",
+      "virality": 8.2,
+      "caption": "The casters lose it as this team steals the win at the perfect moment 😳\nDid they deserve it?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #fncs #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-u-leak2", "start": 13.0, "end": 29.9}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.6, "lines": [["w", "\"3V2, RIGHT?\""], ["y", "\"I NEED A 3RD GAME\""]]},
+        {"from": 5.6, "to": 8.3, "lines": [["w", "\"THEY DON'T GO OUT\""], ["y", "\"HUNTING FOR THESE GAMES\""]]},
+        {"from": 8.3, "to": 11.5, "lines": [["w", "\"FOR THE PERFECT MOMENT\""], ["y", "\"THEY PLAYED IT PERFECT\""]]},
+        {"from": 11.5, "to": 14.4, "lines": [["w", "\"TO STEAL AWAY\""], ["r", "\"THAT WIN\""]]},
+        {"from": 14.4, "to": 16.9, "lines": [["w", "\"FROM FRAN\""], ["y", "\"AND NITA\""]]}
+      ]
+    },
+    {
+      "out": "12-1v4-clutch",
+      "title": "Clix Pulls Off an Insane 1v4 Clutch With No Heals 😳",
+      "story": "1v4 clutch with no heals?",
+      "color": "#1DB954",
+      "virality": 8.6,
+      "caption": "Clix clutches a 1v4 with no heals 😳\nCould you win that fight?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #clutch #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-1v4", "start": 37.0, "end": 57.9}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.7, "lines": [["w", "\"NO HEALS\""], ["y", "\"1V4 CLUTCH\""]]},
+        {"from": 3.7, "to": 7.6, "lines": [["w", "\"WHO KILLED YOU?\""], ["y", "\"HE'S UP TOP\""]]},
+        {"from": 7.6, "to": 15.1, "lines": [["w", "\"HE'S IN THE MIDDLE\""], ["y", "\"RUNNING THROUGH THE TOP\""]]},
+        {"from": 15.1, "to": 20.9, "lines": [["w", "\"OH, I JUST BEAT IT\""], ["r", "\"1V4 CLUTCH\""]]}
+      ]
+    },
+    {
+      "out": "13-1v1-fight",
+      "title": "Clix Fights a Guy on Height — \"He's Full Work\" 😳",
+      "story": "Can he win the 1v1?",
+      "color": "#F59E0B",
+      "virality": 7.9,
+      "caption": "Clix takes a 1v1 on height and it gets close 😳\nWho wins?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #1v1 #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-r-nah", "start": 5.0, "end": 35.5}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.6, "lines": [["w", "\"I'M GONNA GET HIM\""], ["y", "\"HE'S ON HIGH NOW\""]]},
+        {"from": 4.6, "to": 11.4, "lines": [["w", "\"HE'S TOUGH NOW\""], ["y", "\"HE'S TOUGH NOW\""]]},
+        {"from": 11.4, "to": 25.1, "lines": [["w", "\"HE'S FULL WORK\""], ["y", "\"HE'S ON HIGH NOW\""]]},
+        {"from": 25.1, "to": 30.5, "lines": [["w", "\"OH, HE HIT ME\""], ["r", "\"I DIDN'T EVEN KNOW I GOT HIT\""]]}
+      ]
+    },
+    {
+      "out": "14-first-shot",
+      "title": "Clix Hits a 50 Touch — \"First Shot 30\" 😳",
+      "story": "First shot 30?!",
+      "color": "#E0218A",
+      "virality": 7.5,
+      "caption": "Clix calls his own shot and hits a 50 touch 😳\nCan you hit that?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #fyp #viral #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-u-hxsb", "start": 0.4, "end": 12.9}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 1.4, "lines": [["w", "\"THAT GUY SHOULD BE\""], ["y", "\"MY FIRST SHOT\""]]},
+        {"from": 1.4, "to": 2.8, "lines": [["w", "\"30\""], ["y", "\"50 TOUCH\""]]},
+        {"from": 2.8, "to": 10.5, "lines": [["w", "\"23 ON THE OTHER HAND\""], ["y", "\"WE'RE ALREADY ON HIM\""]]},
+        {"from": 10.5, "to": 12.5, "lines": [["w", "\"GOING TO PULL\""], ["r", "\"MYSELF THROUGH THERE\""]]}
+      ]
+    }
+  ]
 }
