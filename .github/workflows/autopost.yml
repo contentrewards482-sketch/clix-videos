@@ -1,0 +1,51 @@
+name: Auto-post to TikTok
+on:
+  schedule:
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      count:
+        description: How many approved clips to schedule
+        default: '1'
+      send_now:
+        description: Post immediately instead of scheduling at a best hour
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Schedule approved clips
+        env:
+          UPLOAD_POST_KEY: ${{ secrets.UPLOAD_POST_KEY }}
+          UPLOAD_POST_USER: ${{ secrets.UPLOAD_POST_USER }}
+          COUNT: ${{ github.event.inputs.count || '1' }}
+          SEND_NOW: ${{ github.event.inputs.send_now }}
+        run: |
+          EXTRA=""
+          if [ "$SEND_NOW" = "true" ]; then EXTRA="--send-now"; fi
+          python scripts/post_tiktok.py --count "$COUNT" $EXTRA
+      - name: Save autopost state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add autopost/autopost.json
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "Update autopost schedule [skip ci]"
+            git pull --rebase --autostash origin master
+            git push
+          fi
