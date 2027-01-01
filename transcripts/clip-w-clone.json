@@ -1,0 +1,370 @@
+[
+ {
+  "start": 1.2,
+  "end": 45.12,
+  "text": "Switching to my clicks clone. Switching to my clicks clone. Three... Oh... What? Welcome in. We're in New York for Clixness. We're out of Times Square and we're gonna head over to the Disney store. And obviously on clicksless clone we and him look identical. Same, you know,",
+  "words": [
+   {
+    "start": 1.2,
+    "end": 1.68,
+    "word": " Switching",
+    "prob": 0.76
+   },
+   {
+    "start": 1.68,
+    "end": 1.8,
+    "word": " to",
+    "prob": 0.29
+   },
+   {
+    "start": 1.8,
+    "end": 2.36,
+    "word": " my",
+    "prob": 0.96
+   },
+   {
+    "start": 2.36,
+    "end": 2.5,
+    "word": " clicks",
+    "prob": 0.49
+   },
+   {
+    "start": 2.5,
+    "end": 2.76,
+    "word": " clone.",
+    "prob": 0.15
+   },
+   {
+    "start": 3.08,
+    "end": 3.56,
+    "word": " Switching",
+    "prob": 0.94
+   },
+   {
+    "start": 3.56,
+    "end": 3.66,
+    "word": " to",
+    "prob": 0.98
+   },
+   {
+    "start": 3.66,
+    "end": 3.78,
+    "word": " my",
+    "prob": 0.98
+   },
+   {
+    "start": 3.78,
+    "end": 3.96,
+    "word": " clicks",
+    "prob": 0.95
+   },
+   {
+    "start": 3.96,
+    "end": 4.2,
+    "word": " clone.",
+    "prob": 0.98
+   },
+   {
+    "start": 17.54,
+    "end": 18.02,
+    "word": " Three...",
+    "prob": 0.41
+   },
+   {
+    "start": 18.02,
+    "end": 21.0,
+    "word": " Oh...",
+    "prob": 0.25
+   },
+   {
+    "start": 21.0,
+    "end": 21.0,
+    "word": " What?",
+    "prob": 0.12
+   },
+   {
+    "start": 28.56,
+    "end": 29.04,
+    "word": " Welcome",
+    "prob": 0.55
+   },
+   {
+    "start": 29.04,
+    "end": 29.24,
+    "word": " in.",
+    "prob": 0.98
+   },
+   {
+    "start": 29.98,
+    "end": 30.24,
+    "word": " We're",
+    "prob": 0.98
+   },
+   {
+    "start": 30.24,
+    "end": 30.36,
+    "word": " in",
+    "prob": 0.97
+   },
+   {
+    "start": 30.36,
+    "end": 30.52,
+    "word": " New",
+    "prob": 0.99
+   },
+   {
+    "start": 30.52,
+    "end": 30.8,
+    "word": " York",
+    "prob": 1.0
+   },
+   {
+    "start": 30.8,
+    "end": 31.04,
+    "word": " for",
+    "prob": 0.96
+   },
+   {
+    "start": 31.04,
+    "end": 31.58,
+    "word": " Clixness.",
+    "prob": 0.18
+   },
+   {
+    "start": 33.34,
+    "end": 33.82,
+    "word": " We're",
+    "prob": 0.89
+   },
+   {
+    "start": 33.82,
+    "end": 33.86,
+    "word": " out",
+    "prob": 0.03
+   },
+   {
+    "start": 33.86,
+    "end": 34.04,
+    "word": " of",
+    "prob": 0.89
+   },
+   {
+    "start": 34.04,
+    "end": 34.18,
+    "word": " Times",
+    "prob": 0.81
+   },
+   {
+    "start": 34.18,
+    "end": 34.4,
+    "word": " Square",
+    "prob": 0.98
+   },
+   {
+    "start": 34.4,
+    "end": 35.52,
+    "word": " and",
+    "prob": 0.48
+   },
+   {
+    "start": 35.52,
+    "end": 35.64,
+    "word": " we're",
+    "prob": 0.99
+   },
+   {
+    "start": 35.64,
+    "end": 35.76,
+    "word": " gonna",
+    "prob": 0.7
+   },
+   {
+    "start": 35.76,
+    "end": 35.94,
+    "word": " head",
+    "prob": 1.0
+   },
+   {
+    "start": 35.94,
+    "end": 36.12,
+    "word": " over",
+    "prob": 1.0
+   },
+   {
+    "start": 36.12,
+    "end": 36.26,
+    "word": " to",
+    "prob": 0.41
+   },
+   {
+    "start": 36.26,
+    "end": 37.52,
+    "word": " the",
+    "prob": 0.84
+   },
+   {
+    "start": 37.52,
+    "end": 37.74,
+    "word": " Disney",
+    "prob": 0.82
+   },
+   {
+    "start": 37.74,
+    "end": 38.06,
+    "word": " store.",
+    "prob": 0.69
+   },
+   {
+    "start": 40.86,
+    "end": 40.88,
+    "word": " And",
+    "prob": 0.89
+   },
+   {
+    "start": 40.88,
+    "end": 41.22,
+    "word": " obviously",
+    "prob": 0.97
+   },
+   {
+    "start": 41.22,
+    "end": 41.46,
+    "word": " on",
+    "prob": 0.61
+   },
+   {
+    "start": 41.46,
+    "end": 41.8,
+    "word": " clicksless",
+    "prob": 0.04
+   },
+   {
+    "start": 41.8,
+    "end": 42.0,
+    "word": " clone",
+    "prob": 0.94
+   },
+   {
+    "start": 42.0,
+    "end": 42.28,
+    "word": " we",
+    "prob": 0.46
+   },
+   {
+    "start": 42.28,
+    "end": 42.42,
+    "word": " and",
+    "prob": 0.61
+   },
+   {
+    "start": 42.42,
+    "end": 42.52,
+    "word": " him",
+    "prob": 0.99
+   },
+   {
+    "start": 42.52,
+    "end": 42.68,
+    "word": " look",
+    "prob": 0.96
+   },
+   {
+    "start": 42.68,
+    "end": 43.32,
+    "word": " identical.",
+    "prob": 0.98
+   },
+   {
+    "start": 44.18,
+    "end": 44.6,
+    "word": " Same,",
+    "prob": 0.82
+   },
+   {
+    "start": 44.9,
+    "end": 44.98,
+    "word": " you",
+    "prob": 0.98
+   },
+   {
+    "start": 44.98,
+    "end": 45.12,
+    "word": " know,",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 45.12,
+  "end": 49.8,
+  "text": "physical features look exactly like you know clicks go to Conrad",
+  "words": [
+   {
+    "start": 45.12,
+    "end": 45.94,
+    "word": " physical",
+    "prob": 0.42
+   },
+   {
+    "start": 45.94,
+    "end": 46.52,
+    "word": " features",
+    "prob": 0.99
+   },
+   {
+    "start": 46.52,
+    "end": 47.48,
+    "word": " look",
+    "prob": 0.28
+   },
+   {
+    "start": 47.48,
+    "end": 48.3,
+    "word": " exactly",
+    "prob": 0.97
+   },
+   {
+    "start": 48.3,
+    "end": 48.84,
+    "word": " like",
+    "prob": 0.82
+   },
+   {
+    "start": 48.84,
+    "end": 48.84,
+    "word": " you",
+    "prob": 0.78
+   },
+   {
+    "start": 48.84,
+    "end": 48.96,
+    "word": " know",
+    "prob": 0.99
+   },
+   {
+    "start": 48.96,
+    "end": 49.34,
+    "word": " clicks",
+    "prob": 0.2
+   },
+   {
+    "start": 49.34,
+    "end": 49.58,
+    "word": " go",
+    "prob": 0.9
+   },
+   {
+    "start": 49.58,
+    "end": 49.66,
+    "word": " to",
+    "prob": 0.95
+   },
+   {
+    "start": 49.66,
+    "end": 49.8,
+    "word": " Conrad",
+    "prob": 0.66
+   }
+  ]
+ }
+]

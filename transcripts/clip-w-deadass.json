@@ -1,0 +1,99 @@
+[
+ {
+  "start": 0.91,
+  "end": 4.29,
+  "text": "and he saw it, the both of the crew that goes further down the shoulder.",
+  "words": [
+   {
+    "start": 0.91,
+    "end": 1.01,
+    "word": " and",
+    "prob": 0.01
+   },
+   {
+    "start": 1.01,
+    "end": 1.11,
+    "word": " he",
+    "prob": 0.26
+   },
+   {
+    "start": 1.11,
+    "end": 1.33,
+    "word": " saw",
+    "prob": 0.95
+   },
+   {
+    "start": 1.33,
+    "end": 1.67,
+    "word": " it,",
+    "prob": 0.57
+   },
+   {
+    "start": 1.81,
+    "end": 2.15,
+    "word": " the",
+    "prob": 0.16
+   },
+   {
+    "start": 2.15,
+    "end": 2.39,
+    "word": " both",
+    "prob": 0.13
+   },
+   {
+    "start": 2.39,
+    "end": 2.63,
+    "word": " of",
+    "prob": 0.42
+   },
+   {
+    "start": 2.63,
+    "end": 2.77,
+    "word": " the",
+    "prob": 0.46
+   },
+   {
+    "start": 2.77,
+    "end": 2.83,
+    "word": " crew",
+    "prob": 0.01
+   },
+   {
+    "start": 2.83,
+    "end": 3.05,
+    "word": " that",
+    "prob": 0.08
+   },
+   {
+    "start": 3.05,
+    "end": 3.23,
+    "word": " goes",
+    "prob": 0.44
+   },
+   {
+    "start": 3.23,
+    "end": 3.49,
+    "word": " further",
+    "prob": 0.46
+   },
+   {
+    "start": 3.49,
+    "end": 3.91,
+    "word": " down",
+    "prob": 0.99
+   },
+   {
+    "start": 3.91,
+    "end": 4.03,
+    "word": " the",
+    "prob": 0.65
+   },
+   {
+    "start": 4.03,
+    "end": 4.29,
+    "word": " shoulder.",
+    "prob": 0.53
+   }
+  ]
+ }
+]

@@ -1,0 +1,213 @@
+[
+ {
+  "start": 4.56,
+  "end": 26.12,
+  "text": "I mean this is embarrassing, this is embarrassing, Nina and Fran, first by 50, no 70 points, they're running this shape, they are running this, WX said Nina WX said Fran, we're winning this",
+  "words": [
+   {
+    "start": 4.56,
+    "end": 4.96,
+    "word": " I",
+    "prob": 0.52
+   },
+   {
+    "start": 4.96,
+    "end": 5.04,
+    "word": " mean",
+    "prob": 0.99
+   },
+   {
+    "start": 5.04,
+    "end": 5.2,
+    "word": " this",
+    "prob": 0.44
+   },
+   {
+    "start": 5.2,
+    "end": 5.34,
+    "word": " is",
+    "prob": 0.99
+   },
+   {
+    "start": 5.34,
+    "end": 5.6,
+    "word": " embarrassing,",
+    "prob": 1.0
+   },
+   {
+    "start": 5.6,
+    "end": 6.96,
+    "word": " this",
+    "prob": 0.91
+   },
+   {
+    "start": 9.1,
+    "end": 9.24,
+    "word": " is",
+    "prob": 1.0
+   },
+   {
+    "start": 9.24,
+    "end": 9.72,
+    "word": " embarrassing,",
+    "prob": 0.99
+   },
+   {
+    "start": 10.54,
+    "end": 11.16,
+    "word": " Nina",
+    "prob": 0.93
+   },
+   {
+    "start": 11.16,
+    "end": 11.52,
+    "word": " and",
+    "prob": 0.99
+   },
+   {
+    "start": 11.52,
+    "end": 11.8,
+    "word": " Fran,",
+    "prob": 0.95
+   },
+   {
+    "start": 12.82,
+    "end": 13.22,
+    "word": " first",
+    "prob": 0.91
+   },
+   {
+    "start": 13.22,
+    "end": 13.48,
+    "word": " by",
+    "prob": 0.96
+   },
+   {
+    "start": 13.48,
+    "end": 13.94,
+    "word": " 50,",
+    "prob": 0.9
+   },
+   {
+    "start": 14.54,
+    "end": 14.72,
+    "word": " no",
+    "prob": 0.97
+   },
+   {
+    "start": 14.72,
+    "end": 15.48,
+    "word": " 70",
+    "prob": 0.51
+   },
+   {
+    "start": 15.48,
+    "end": 15.88,
+    "word": " points,",
+    "prob": 0.89
+   },
+   {
+    "start": 18.46,
+    "end": 18.74,
+    "word": " they're",
+    "prob": 0.97
+   },
+   {
+    "start": 18.74,
+    "end": 19.08,
+    "word": " running",
+    "prob": 1.0
+   },
+   {
+    "start": 19.08,
+    "end": 19.4,
+    "word": " this",
+    "prob": 0.99
+   },
+   {
+    "start": 19.4,
+    "end": 19.72,
+    "word": " shape,",
+    "prob": 0.6
+   },
+   {
+    "start": 20.3,
+    "end": 21.0,
+    "word": " they",
+    "prob": 0.99
+   },
+   {
+    "start": 21.0,
+    "end": 21.24,
+    "word": " are",
+    "prob": 0.99
+   },
+   {
+    "start": 21.24,
+    "end": 21.6,
+    "word": " running",
+    "prob": 1.0
+   },
+   {
+    "start": 21.6,
+    "end": 22.0,
+    "word": " this,",
+    "prob": 1.0
+   },
+   {
+    "start": 22.52,
+    "end": 23.12,
+    "word": " WX",
+    "prob": 0.66
+   },
+   {
+    "start": 23.12,
+    "end": 23.38,
+    "word": " said",
+    "prob": 0.5
+   },
+   {
+    "start": 23.38,
+    "end": 23.58,
+    "word": " Nina",
+    "prob": 0.92
+   },
+   {
+    "start": 23.58,
+    "end": 24.32,
+    "word": " WX",
+    "prob": 0.69
+   },
+   {
+    "start": 24.32,
+    "end": 24.52,
+    "word": " said",
+    "prob": 0.75
+   },
+   {
+    "start": 24.52,
+    "end": 24.74,
+    "word": " Fran,",
+    "prob": 0.99
+   },
+   {
+    "start": 25.32,
+    "end": 25.68,
+    "word": " we're",
+    "prob": 0.98
+   },
+   {
+    "start": 25.68,
+    "end": 25.86,
+    "word": " winning",
+    "prob": 0.99
+   },
+   {
+    "start": 25.86,
+    "end": 26.12,
+    "word": " this",
+    "prob": 0.99
+   }
+  ]
+ }
+]

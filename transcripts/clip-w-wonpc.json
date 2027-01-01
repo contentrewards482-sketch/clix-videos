@@ -1,0 +1,129 @@
+[
+ {
+  "start": 0.0,
+  "end": 15.04,
+  "text": "5, 4, 3, 2, 1, Ethan Mayo. Congratulations, Ethan. You have just won yourself a brand new Clicksmith's Nirogum computer.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.42,
+    "word": " 5,",
+    "prob": 0.11
+   },
+   {
+    "start": 0.42,
+    "end": 1.4,
+    "word": " 4,",
+    "prob": 0.88
+   },
+   {
+    "start": 2.46,
+    "end": 2.58,
+    "word": " 3,",
+    "prob": 0.99
+   },
+   {
+    "start": 3.16,
+    "end": 3.76,
+    "word": " 2,",
+    "prob": 0.99
+   },
+   {
+    "start": 5.06,
+    "end": 5.06,
+    "word": " 1,",
+    "prob": 0.99
+   },
+   {
+    "start": 6.34,
+    "end": 6.6,
+    "word": " Ethan",
+    "prob": 0.99
+   },
+   {
+    "start": 6.6,
+    "end": 7.52,
+    "word": " Mayo.",
+    "prob": 0.83
+   },
+   {
+    "start": 9.68,
+    "end": 10.52,
+    "word": " Congratulations,",
+    "prob": 0.93
+   },
+   {
+    "start": 10.88,
+    "end": 11.0,
+    "word": " Ethan.",
+    "prob": 1.0
+   },
+   {
+    "start": 11.46,
+    "end": 11.48,
+    "word": " You",
+    "prob": 1.0
+   },
+   {
+    "start": 11.48,
+    "end": 11.64,
+    "word": " have",
+    "prob": 0.98
+   },
+   {
+    "start": 11.64,
+    "end": 11.78,
+    "word": " just",
+    "prob": 0.99
+   },
+   {
+    "start": 11.78,
+    "end": 11.94,
+    "word": " won",
+    "prob": 0.59
+   },
+   {
+    "start": 11.94,
+    "end": 12.2,
+    "word": " yourself",
+    "prob": 0.98
+   },
+   {
+    "start": 12.2,
+    "end": 12.48,
+    "word": " a",
+    "prob": 1.0
+   },
+   {
+    "start": 12.48,
+    "end": 12.82,
+    "word": " brand",
+    "prob": 1.0
+   },
+   {
+    "start": 12.82,
+    "end": 13.24,
+    "word": " new",
+    "prob": 0.9
+   },
+   {
+    "start": 13.24,
+    "end": 14.1,
+    "word": " Clicksmith's",
+    "prob": 0.41
+   },
+   {
+    "start": 14.1,
+    "end": 14.68,
+    "word": " Nirogum",
+    "prob": 0.64
+   },
+   {
+    "start": 14.68,
+    "end": 15.04,
+    "word": " computer.",
+    "prob": 0.54
+   }
+  ]
+ }
+]

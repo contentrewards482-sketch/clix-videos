@@ -1,0 +1,1474 @@
+[
+ {
+  "start": 0.0,
+  "end": 29.98,
+  "text": "and get him $100,000. This is just like watch it in. Bro, Clix is treating himself like me. He's acting like he's ass or some shit. This is some shit that I would do. Oh my god. Oh my god. Guys, if I were to play with Rapid again, Rapid would have to fucking pay me. Not me pay him. Let's just keep that clear. Okay. I've never paid anyone to fucking play with me and I never will. What the fuck? I'm better than all these fuckers and a story. I don't even give a shit. Bro, I'm being realistic nowadays. I'm not doing this humble shit. I'm not doing this humble shit.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.66,
+    "word": " and",
+    "prob": 0.01
+   },
+   {
+    "start": 0.66,
+    "end": 0.76,
+    "word": " get",
+    "prob": 0.72
+   },
+   {
+    "start": 0.76,
+    "end": 0.86,
+    "word": " him",
+    "prob": 0.8
+   },
+   {
+    "start": 0.86,
+    "end": 2.04,
+    "word": " $100",
+    "prob": 0.54
+   },
+   {
+    "start": 2.04,
+    "end": 2.68,
+    "word": ",000.",
+    "prob": 0.97
+   },
+   {
+    "start": 2.78,
+    "end": 3.14,
+    "word": " This",
+    "prob": 0.26
+   },
+   {
+    "start": 3.14,
+    "end": 3.26,
+    "word": " is",
+    "prob": 0.97
+   },
+   {
+    "start": 3.26,
+    "end": 3.56,
+    "word": " just",
+    "prob": 0.66
+   },
+   {
+    "start": 3.56,
+    "end": 3.74,
+    "word": " like",
+    "prob": 0.72
+   },
+   {
+    "start": 3.74,
+    "end": 4.02,
+    "word": " watch",
+    "prob": 0.71
+   },
+   {
+    "start": 4.02,
+    "end": 4.28,
+    "word": " it",
+    "prob": 0.83
+   },
+   {
+    "start": 4.28,
+    "end": 4.46,
+    "word": " in.",
+    "prob": 0.85
+   },
+   {
+    "start": 4.7,
+    "end": 4.78,
+    "word": " Bro,",
+    "prob": 0.72
+   },
+   {
+    "start": 4.94,
+    "end": 5.1,
+    "word": " Clix",
+    "prob": 0.23
+   },
+   {
+    "start": 5.1,
+    "end": 5.24,
+    "word": " is",
+    "prob": 0.78
+   },
+   {
+    "start": 5.24,
+    "end": 5.44,
+    "word": " treating",
+    "prob": 0.57
+   },
+   {
+    "start": 5.44,
+    "end": 5.76,
+    "word": " himself",
+    "prob": 0.99
+   },
+   {
+    "start": 5.76,
+    "end": 6.0,
+    "word": " like",
+    "prob": 0.99
+   },
+   {
+    "start": 6.0,
+    "end": 6.26,
+    "word": " me.",
+    "prob": 0.99
+   },
+   {
+    "start": 6.48,
+    "end": 6.52,
+    "word": " He's",
+    "prob": 0.93
+   },
+   {
+    "start": 6.52,
+    "end": 6.6,
+    "word": " acting",
+    "prob": 0.99
+   },
+   {
+    "start": 6.6,
+    "end": 6.82,
+    "word": " like",
+    "prob": 1.0
+   },
+   {
+    "start": 6.82,
+    "end": 7.02,
+    "word": " he's",
+    "prob": 1.0
+   },
+   {
+    "start": 7.02,
+    "end": 7.28,
+    "word": " ass",
+    "prob": 0.83
+   },
+   {
+    "start": 7.28,
+    "end": 7.48,
+    "word": " or",
+    "prob": 0.97
+   },
+   {
+    "start": 7.48,
+    "end": 7.7,
+    "word": " some",
+    "prob": 0.93
+   },
+   {
+    "start": 7.7,
+    "end": 7.86,
+    "word": " shit.",
+    "prob": 0.96
+   },
+   {
+    "start": 7.92,
+    "end": 7.96,
+    "word": " This",
+    "prob": 0.88
+   },
+   {
+    "start": 7.96,
+    "end": 8.02,
+    "word": " is",
+    "prob": 0.93
+   },
+   {
+    "start": 8.02,
+    "end": 8.1,
+    "word": " some",
+    "prob": 0.94
+   },
+   {
+    "start": 8.1,
+    "end": 8.28,
+    "word": " shit",
+    "prob": 0.99
+   },
+   {
+    "start": 8.28,
+    "end": 8.36,
+    "word": " that",
+    "prob": 0.97
+   },
+   {
+    "start": 8.36,
+    "end": 8.52,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 8.52,
+    "end": 8.68,
+    "word": " would",
+    "prob": 1.0
+   },
+   {
+    "start": 8.68,
+    "end": 8.86,
+    "word": " do.",
+    "prob": 0.99
+   },
+   {
+    "start": 8.96,
+    "end": 9.04,
+    "word": " Oh",
+    "prob": 0.98
+   },
+   {
+    "start": 9.04,
+    "end": 9.2,
+    "word": " my",
+    "prob": 0.94
+   },
+   {
+    "start": 9.2,
+    "end": 9.4,
+    "word": " god.",
+    "prob": 0.59
+   },
+   {
+    "start": 9.56,
+    "end": 9.64,
+    "word": " Oh",
+    "prob": 0.98
+   },
+   {
+    "start": 9.64,
+    "end": 9.78,
+    "word": " my",
+    "prob": 1.0
+   },
+   {
+    "start": 9.78,
+    "end": 10.04,
+    "word": " god.",
+    "prob": 0.95
+   },
+   {
+    "start": 10.24,
+    "end": 10.54,
+    "word": " Guys,",
+    "prob": 0.99
+   },
+   {
+    "start": 10.86,
+    "end": 11.2,
+    "word": " if",
+    "prob": 0.93
+   },
+   {
+    "start": 11.2,
+    "end": 11.36,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 11.36,
+    "end": 11.52,
+    "word": " were",
+    "prob": 0.96
+   },
+   {
+    "start": 11.52,
+    "end": 11.6,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 11.6,
+    "end": 11.74,
+    "word": " play",
+    "prob": 0.99
+   },
+   {
+    "start": 11.74,
+    "end": 11.84,
+    "word": " with",
+    "prob": 0.58
+   },
+   {
+    "start": 11.84,
+    "end": 12.02,
+    "word": " Rapid",
+    "prob": 0.09
+   },
+   {
+    "start": 12.02,
+    "end": 12.32,
+    "word": " again,",
+    "prob": 0.75
+   },
+   {
+    "start": 12.4,
+    "end": 12.56,
+    "word": " Rapid",
+    "prob": 0.72
+   },
+   {
+    "start": 12.56,
+    "end": 12.94,
+    "word": " would",
+    "prob": 0.5
+   },
+   {
+    "start": 12.94,
+    "end": 13.06,
+    "word": " have",
+    "prob": 0.97
+   },
+   {
+    "start": 13.06,
+    "end": 13.18,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 13.18,
+    "end": 13.44,
+    "word": " fucking",
+    "prob": 0.92
+   },
+   {
+    "start": 13.44,
+    "end": 13.7,
+    "word": " pay",
+    "prob": 0.99
+   },
+   {
+    "start": 13.7,
+    "end": 13.92,
+    "word": " me.",
+    "prob": 1.0
+   },
+   {
+    "start": 15.2,
+    "end": 15.56,
+    "word": " Not",
+    "prob": 0.98
+   },
+   {
+    "start": 15.56,
+    "end": 15.78,
+    "word": " me",
+    "prob": 0.96
+   },
+   {
+    "start": 15.78,
+    "end": 15.98,
+    "word": " pay",
+    "prob": 0.52
+   },
+   {
+    "start": 15.98,
+    "end": 16.24,
+    "word": " him.",
+    "prob": 1.0
+   },
+   {
+    "start": 16.46,
+    "end": 16.62,
+    "word": " Let's",
+    "prob": 0.99
+   },
+   {
+    "start": 16.62,
+    "end": 16.7,
+    "word": " just",
+    "prob": 0.96
+   },
+   {
+    "start": 16.7,
+    "end": 16.84,
+    "word": " keep",
+    "prob": 1.0
+   },
+   {
+    "start": 16.84,
+    "end": 16.98,
+    "word": " that",
+    "prob": 1.0
+   },
+   {
+    "start": 16.98,
+    "end": 17.2,
+    "word": " clear.",
+    "prob": 1.0
+   },
+   {
+    "start": 17.54,
+    "end": 17.68,
+    "word": " Okay.",
+    "prob": 0.87
+   },
+   {
+    "start": 18.42,
+    "end": 18.78,
+    "word": " I've",
+    "prob": 0.99
+   },
+   {
+    "start": 18.78,
+    "end": 19.0,
+    "word": " never",
+    "prob": 1.0
+   },
+   {
+    "start": 19.0,
+    "end": 19.3,
+    "word": " paid",
+    "prob": 0.99
+   },
+   {
+    "start": 19.3,
+    "end": 19.6,
+    "word": " anyone",
+    "prob": 0.98
+   },
+   {
+    "start": 19.6,
+    "end": 19.86,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 19.86,
+    "end": 20.1,
+    "word": " fucking",
+    "prob": 0.99
+   },
+   {
+    "start": 20.1,
+    "end": 20.32,
+    "word": " play",
+    "prob": 0.97
+   },
+   {
+    "start": 20.32,
+    "end": 20.42,
+    "word": " with",
+    "prob": 0.98
+   },
+   {
+    "start": 20.42,
+    "end": 20.52,
+    "word": " me",
+    "prob": 0.99
+   },
+   {
+    "start": 20.52,
+    "end": 20.56,
+    "word": " and",
+    "prob": 0.64
+   },
+   {
+    "start": 20.56,
+    "end": 20.64,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 20.64,
+    "end": 20.8,
+    "word": " never",
+    "prob": 0.99
+   },
+   {
+    "start": 20.8,
+    "end": 21.02,
+    "word": " will.",
+    "prob": 1.0
+   },
+   {
+    "start": 21.2,
+    "end": 21.24,
+    "word": " What",
+    "prob": 0.99
+   },
+   {
+    "start": 21.24,
+    "end": 21.36,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 21.36,
+    "end": 21.54,
+    "word": " fuck?",
+    "prob": 0.99
+   },
+   {
+    "start": 21.9,
+    "end": 22.08,
+    "word": " I'm",
+    "prob": 1.0
+   },
+   {
+    "start": 22.08,
+    "end": 22.26,
+    "word": " better",
+    "prob": 1.0
+   },
+   {
+    "start": 22.26,
+    "end": 22.44,
+    "word": " than",
+    "prob": 1.0
+   },
+   {
+    "start": 22.44,
+    "end": 22.64,
+    "word": " all",
+    "prob": 1.0
+   },
+   {
+    "start": 22.64,
+    "end": 22.86,
+    "word": " these",
+    "prob": 0.98
+   },
+   {
+    "start": 22.86,
+    "end": 23.28,
+    "word": " fuckers",
+    "prob": 0.96
+   },
+   {
+    "start": 23.28,
+    "end": 23.48,
+    "word": " and",
+    "prob": 0.77
+   },
+   {
+    "start": 23.48,
+    "end": 23.62,
+    "word": " a",
+    "prob": 0.82
+   },
+   {
+    "start": 23.62,
+    "end": 23.96,
+    "word": " story.",
+    "prob": 1.0
+   },
+   {
+    "start": 24.5,
+    "end": 24.66,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 24.66,
+    "end": 24.72,
+    "word": " don't",
+    "prob": 0.98
+   },
+   {
+    "start": 24.72,
+    "end": 24.82,
+    "word": " even",
+    "prob": 0.84
+   },
+   {
+    "start": 24.82,
+    "end": 24.96,
+    "word": " give",
+    "prob": 0.96
+   },
+   {
+    "start": 24.96,
+    "end": 25.08,
+    "word": " a",
+    "prob": 0.93
+   },
+   {
+    "start": 25.08,
+    "end": 25.4,
+    "word": " shit.",
+    "prob": 0.97
+   },
+   {
+    "start": 25.84,
+    "end": 26.02,
+    "word": " Bro,",
+    "prob": 0.88
+   },
+   {
+    "start": 26.58,
+    "end": 26.96,
+    "word": " I'm",
+    "prob": 0.93
+   },
+   {
+    "start": 26.96,
+    "end": 27.12,
+    "word": " being",
+    "prob": 0.99
+   },
+   {
+    "start": 27.12,
+    "end": 27.38,
+    "word": " realistic",
+    "prob": 0.98
+   },
+   {
+    "start": 27.38,
+    "end": 27.78,
+    "word": " nowadays.",
+    "prob": 0.88
+   },
+   {
+    "start": 27.98,
+    "end": 28.02,
+    "word": " I'm",
+    "prob": 1.0
+   },
+   {
+    "start": 28.02,
+    "end": 28.12,
+    "word": " not",
+    "prob": 1.0
+   },
+   {
+    "start": 28.12,
+    "end": 28.26,
+    "word": " doing",
+    "prob": 0.99
+   },
+   {
+    "start": 28.26,
+    "end": 28.42,
+    "word": " this",
+    "prob": 0.99
+   },
+   {
+    "start": 28.42,
+    "end": 28.6,
+    "word": " humble",
+    "prob": 0.96
+   },
+   {
+    "start": 28.6,
+    "end": 28.94,
+    "word": " shit.",
+    "prob": 0.98
+   },
+   {
+    "start": 29.26,
+    "end": 29.46,
+    "word": " I'm",
+    "prob": 1.0
+   },
+   {
+    "start": 29.46,
+    "end": 29.58,
+    "word": " not",
+    "prob": 0.98
+   },
+   {
+    "start": 29.58,
+    "end": 29.68,
+    "word": " doing",
+    "prob": 0.96
+   },
+   {
+    "start": 29.68,
+    "end": 29.86,
+    "word": " this",
+    "prob": 0.99
+   },
+   {
+    "start": 29.86,
+    "end": 29.94,
+    "word": " humble",
+    "prob": 0.99
+   },
+   {
+    "start": 29.94,
+    "end": 29.98,
+    "word": " shit.",
+    "prob": 0.91
+   }
+  ]
+ },
+ {
+  "start": 29.98,
+  "end": 59.24,
+  "text": "I'm better than every single person that you guys have ever fucking named in game. Sure. People can be faster than me. They can look faster. They can look better at fighting. But at the end of the day in a real game in a real grand finals, I'm better than every single one of them. That's a fact. Y'all can take cap or whatever, but I'm just gonna let my placements and my skill in a real tournament speak for itself. It's true. It is true. It literally is true. I have no nerves. I play every tournament without giving a fuck. People are saying, Peter, Peter has to go shit in a year. Peter has to go shit in the past year and a half.",
+  "words": [
+   {
+    "start": 29.98,
+    "end": 30.34,
+    "word": " I'm",
+    "prob": 0.88
+   },
+   {
+    "start": 30.34,
+    "end": 30.64,
+    "word": " better",
+    "prob": 0.96
+   },
+   {
+    "start": 30.64,
+    "end": 30.8,
+    "word": " than",
+    "prob": 0.96
+   },
+   {
+    "start": 30.8,
+    "end": 31.08,
+    "word": " every",
+    "prob": 0.98
+   },
+   {
+    "start": 31.08,
+    "end": 31.3,
+    "word": " single",
+    "prob": 1.0
+   },
+   {
+    "start": 31.3,
+    "end": 31.5,
+    "word": " person",
+    "prob": 1.0
+   },
+   {
+    "start": 31.5,
+    "end": 31.62,
+    "word": " that",
+    "prob": 0.8
+   },
+   {
+    "start": 31.62,
+    "end": 31.7,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 31.7,
+    "end": 31.78,
+    "word": " guys",
+    "prob": 0.99
+   },
+   {
+    "start": 31.78,
+    "end": 31.9,
+    "word": " have",
+    "prob": 0.96
+   },
+   {
+    "start": 31.9,
+    "end": 32.1,
+    "word": " ever",
+    "prob": 0.99
+   },
+   {
+    "start": 32.1,
+    "end": 32.32,
+    "word": " fucking",
+    "prob": 0.95
+   },
+   {
+    "start": 32.32,
+    "end": 32.52,
+    "word": " named",
+    "prob": 0.97
+   },
+   {
+    "start": 32.52,
+    "end": 32.84,
+    "word": " in",
+    "prob": 0.94
+   },
+   {
+    "start": 32.84,
+    "end": 33.08,
+    "word": " game.",
+    "prob": 0.81
+   },
+   {
+    "start": 33.34,
+    "end": 33.5,
+    "word": " Sure.",
+    "prob": 0.94
+   },
+   {
+    "start": 33.72,
+    "end": 33.72,
+    "word": " People",
+    "prob": 0.97
+   },
+   {
+    "start": 33.72,
+    "end": 33.84,
+    "word": " can",
+    "prob": 0.57
+   },
+   {
+    "start": 33.84,
+    "end": 33.94,
+    "word": " be",
+    "prob": 0.99
+   },
+   {
+    "start": 33.94,
+    "end": 34.14,
+    "word": " faster",
+    "prob": 0.64
+   },
+   {
+    "start": 34.14,
+    "end": 34.36,
+    "word": " than",
+    "prob": 0.8
+   },
+   {
+    "start": 34.36,
+    "end": 34.42,
+    "word": " me.",
+    "prob": 0.97
+   },
+   {
+    "start": 34.5,
+    "end": 34.5,
+    "word": " They",
+    "prob": 0.98
+   },
+   {
+    "start": 34.5,
+    "end": 34.6,
+    "word": " can",
+    "prob": 0.63
+   },
+   {
+    "start": 34.6,
+    "end": 34.72,
+    "word": " look",
+    "prob": 0.99
+   },
+   {
+    "start": 34.72,
+    "end": 34.9,
+    "word": " faster.",
+    "prob": 0.73
+   },
+   {
+    "start": 35.2,
+    "end": 35.28,
+    "word": " They",
+    "prob": 0.97
+   },
+   {
+    "start": 35.28,
+    "end": 35.38,
+    "word": " can",
+    "prob": 0.83
+   },
+   {
+    "start": 35.38,
+    "end": 35.5,
+    "word": " look",
+    "prob": 0.99
+   },
+   {
+    "start": 35.5,
+    "end": 35.68,
+    "word": " better",
+    "prob": 1.0
+   },
+   {
+    "start": 35.68,
+    "end": 35.82,
+    "word": " at",
+    "prob": 0.97
+   },
+   {
+    "start": 35.82,
+    "end": 36.06,
+    "word": " fighting.",
+    "prob": 0.98
+   },
+   {
+    "start": 36.22,
+    "end": 36.22,
+    "word": " But",
+    "prob": 0.47
+   },
+   {
+    "start": 36.22,
+    "end": 36.32,
+    "word": " at",
+    "prob": 0.95
+   },
+   {
+    "start": 36.32,
+    "end": 36.38,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 36.38,
+    "end": 36.46,
+    "word": " end",
+    "prob": 0.98
+   },
+   {
+    "start": 36.46,
+    "end": 36.52,
+    "word": " of",
+    "prob": 0.99
+   },
+   {
+    "start": 36.52,
+    "end": 36.58,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 36.58,
+    "end": 36.74,
+    "word": " day",
+    "prob": 1.0
+   },
+   {
+    "start": 36.74,
+    "end": 36.86,
+    "word": " in",
+    "prob": 0.62
+   },
+   {
+    "start": 36.86,
+    "end": 36.88,
+    "word": " a",
+    "prob": 0.98
+   },
+   {
+    "start": 36.88,
+    "end": 37.08,
+    "word": " real",
+    "prob": 1.0
+   },
+   {
+    "start": 37.08,
+    "end": 37.32,
+    "word": " game",
+    "prob": 0.99
+   },
+   {
+    "start": 37.32,
+    "end": 37.44,
+    "word": " in",
+    "prob": 0.64
+   },
+   {
+    "start": 37.44,
+    "end": 37.46,
+    "word": " a",
+    "prob": 0.98
+   },
+   {
+    "start": 37.46,
+    "end": 37.6,
+    "word": " real",
+    "prob": 0.99
+   },
+   {
+    "start": 37.6,
+    "end": 37.82,
+    "word": " grand",
+    "prob": 0.83
+   },
+   {
+    "start": 37.82,
+    "end": 38.08,
+    "word": " finals,",
+    "prob": 0.65
+   },
+   {
+    "start": 38.08,
+    "end": 38.1,
+    "word": " I'm",
+    "prob": 0.94
+   },
+   {
+    "start": 38.1,
+    "end": 38.28,
+    "word": " better",
+    "prob": 1.0
+   },
+   {
+    "start": 38.28,
+    "end": 38.44,
+    "word": " than",
+    "prob": 1.0
+   },
+   {
+    "start": 38.44,
+    "end": 38.56,
+    "word": " every",
+    "prob": 0.64
+   },
+   {
+    "start": 38.56,
+    "end": 38.68,
+    "word": " single",
+    "prob": 0.97
+   },
+   {
+    "start": 38.68,
+    "end": 38.8,
+    "word": " one",
+    "prob": 0.99
+   },
+   {
+    "start": 38.8,
+    "end": 38.86,
+    "word": " of",
+    "prob": 1.0
+   },
+   {
+    "start": 38.86,
+    "end": 38.96,
+    "word": " them.",
+    "prob": 1.0
+   },
+   {
+    "start": 39.3,
+    "end": 39.5,
+    "word": " That's",
+    "prob": 0.77
+   },
+   {
+    "start": 39.5,
+    "end": 39.54,
+    "word": " a",
+    "prob": 0.94
+   },
+   {
+    "start": 39.54,
+    "end": 39.72,
+    "word": " fact.",
+    "prob": 1.0
+   },
+   {
+    "start": 40.06,
+    "end": 40.36,
+    "word": " Y",
+    "prob": 0.53
+   },
+   {
+    "start": 40.36,
+    "end": 40.44,
+    "word": "'all",
+    "prob": 0.99
+   },
+   {
+    "start": 40.44,
+    "end": 40.56,
+    "word": " can",
+    "prob": 0.79
+   },
+   {
+    "start": 40.56,
+    "end": 40.7,
+    "word": " take",
+    "prob": 0.75
+   },
+   {
+    "start": 40.7,
+    "end": 40.96,
+    "word": " cap",
+    "prob": 0.79
+   },
+   {
+    "start": 40.96,
+    "end": 41.12,
+    "word": " or",
+    "prob": 0.92
+   },
+   {
+    "start": 41.12,
+    "end": 41.24,
+    "word": " whatever,",
+    "prob": 1.0
+   },
+   {
+    "start": 41.24,
+    "end": 41.58,
+    "word": " but",
+    "prob": 0.99
+   },
+   {
+    "start": 41.58,
+    "end": 41.9,
+    "word": " I'm",
+    "prob": 0.96
+   },
+   {
+    "start": 41.9,
+    "end": 41.96,
+    "word": " just",
+    "prob": 0.82
+   },
+   {
+    "start": 41.96,
+    "end": 42.04,
+    "word": " gonna",
+    "prob": 0.85
+   },
+   {
+    "start": 42.04,
+    "end": 42.16,
+    "word": " let",
+    "prob": 0.98
+   },
+   {
+    "start": 42.16,
+    "end": 42.3,
+    "word": " my",
+    "prob": 1.0
+   },
+   {
+    "start": 42.3,
+    "end": 42.64,
+    "word": " placements",
+    "prob": 0.96
+   },
+   {
+    "start": 42.64,
+    "end": 42.78,
+    "word": " and",
+    "prob": 0.91
+   },
+   {
+    "start": 42.78,
+    "end": 42.88,
+    "word": " my",
+    "prob": 0.99
+   },
+   {
+    "start": 42.88,
+    "end": 43.52,
+    "word": " skill",
+    "prob": 0.83
+   },
+   {
+    "start": 43.52,
+    "end": 43.7,
+    "word": " in",
+    "prob": 0.8
+   },
+   {
+    "start": 43.7,
+    "end": 43.76,
+    "word": " a",
+    "prob": 0.9
+   },
+   {
+    "start": 43.76,
+    "end": 43.94,
+    "word": " real",
+    "prob": 0.99
+   },
+   {
+    "start": 43.94,
+    "end": 44.14,
+    "word": " tournament",
+    "prob": 0.99
+   },
+   {
+    "start": 44.14,
+    "end": 44.4,
+    "word": " speak",
+    "prob": 0.92
+   },
+   {
+    "start": 44.4,
+    "end": 44.54,
+    "word": " for",
+    "prob": 1.0
+   },
+   {
+    "start": 44.54,
+    "end": 44.68,
+    "word": " itself.",
+    "prob": 1.0
+   },
+   {
+    "start": 45.34,
+    "end": 45.46,
+    "word": " It's",
+    "prob": 1.0
+   },
+   {
+    "start": 45.46,
+    "end": 45.56,
+    "word": " true.",
+    "prob": 1.0
+   },
+   {
+    "start": 45.78,
+    "end": 45.82,
+    "word": " It",
+    "prob": 0.99
+   },
+   {
+    "start": 45.82,
+    "end": 45.92,
+    "word": " is",
+    "prob": 0.97
+   },
+   {
+    "start": 45.92,
+    "end": 46.08,
+    "word": " true.",
+    "prob": 1.0
+   },
+   {
+    "start": 48.4,
+    "end": 48.7,
+    "word": " It",
+    "prob": 0.85
+   },
+   {
+    "start": 48.7,
+    "end": 48.84,
+    "word": " literally",
+    "prob": 0.73
+   },
+   {
+    "start": 48.84,
+    "end": 49.04,
+    "word": " is",
+    "prob": 0.98
+   },
+   {
+    "start": 49.04,
+    "end": 49.26,
+    "word": " true.",
+    "prob": 1.0
+   },
+   {
+    "start": 49.8,
+    "end": 50.12,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 50.12,
+    "end": 50.24,
+    "word": " have",
+    "prob": 0.99
+   },
+   {
+    "start": 50.24,
+    "end": 50.44,
+    "word": " no",
+    "prob": 1.0
+   },
+   {
+    "start": 50.44,
+    "end": 50.74,
+    "word": " nerves.",
+    "prob": 0.98
+   },
+   {
+    "start": 50.94,
+    "end": 50.94,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 50.94,
+    "end": 51.06,
+    "word": " play",
+    "prob": 0.99
+   },
+   {
+    "start": 51.06,
+    "end": 51.26,
+    "word": " every",
+    "prob": 0.98
+   },
+   {
+    "start": 51.26,
+    "end": 51.46,
+    "word": " tournament",
+    "prob": 1.0
+   },
+   {
+    "start": 51.46,
+    "end": 51.74,
+    "word": " without",
+    "prob": 0.97
+   },
+   {
+    "start": 51.74,
+    "end": 52.1,
+    "word": " giving",
+    "prob": 0.96
+   },
+   {
+    "start": 52.1,
+    "end": 52.26,
+    "word": " a",
+    "prob": 0.95
+   },
+   {
+    "start": 52.26,
+    "end": 52.42,
+    "word": " fuck.",
+    "prob": 0.91
+   },
+   {
+    "start": 52.86,
+    "end": 52.92,
+    "word": " People",
+    "prob": 0.95
+   },
+   {
+    "start": 52.92,
+    "end": 53.0,
+    "word": " are",
+    "prob": 0.79
+   },
+   {
+    "start": 53.0,
+    "end": 53.14,
+    "word": " saying,",
+    "prob": 0.91
+   },
+   {
+    "start": 53.28,
+    "end": 53.4,
+    "word": " Peter,",
+    "prob": 0.18
+   },
+   {
+    "start": 53.9,
+    "end": 54.16,
+    "word": " Peter",
+    "prob": 0.97
+   },
+   {
+    "start": 54.16,
+    "end": 54.34,
+    "word": " has",
+    "prob": 0.9
+   },
+   {
+    "start": 54.34,
+    "end": 54.42,
+    "word": " to",
+    "prob": 0.58
+   },
+   {
+    "start": 54.42,
+    "end": 54.52,
+    "word": " go",
+    "prob": 0.85
+   },
+   {
+    "start": 54.52,
+    "end": 54.84,
+    "word": " shit",
+    "prob": 0.45
+   },
+   {
+    "start": 54.84,
+    "end": 55.1,
+    "word": " in",
+    "prob": 0.62
+   },
+   {
+    "start": 55.1,
+    "end": 55.14,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 55.14,
+    "end": 55.38,
+    "word": " year.",
+    "prob": 1.0
+   },
+   {
+    "start": 56.84,
+    "end": 57.16,
+    "word": " Peter",
+    "prob": 0.99
+   },
+   {
+    "start": 57.16,
+    "end": 57.38,
+    "word": " has",
+    "prob": 0.72
+   },
+   {
+    "start": 57.38,
+    "end": 57.5,
+    "word": " to",
+    "prob": 0.8
+   },
+   {
+    "start": 57.5,
+    "end": 57.66,
+    "word": " go",
+    "prob": 0.87
+   },
+   {
+    "start": 57.66,
+    "end": 58.02,
+    "word": " shit",
+    "prob": 0.95
+   },
+   {
+    "start": 58.02,
+    "end": 58.2,
+    "word": " in",
+    "prob": 0.99
+   },
+   {
+    "start": 58.2,
+    "end": 58.28,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 58.28,
+    "end": 58.46,
+    "word": " past",
+    "prob": 1.0
+   },
+   {
+    "start": 58.46,
+    "end": 58.84,
+    "word": " year",
+    "prob": 0.92
+   },
+   {
+    "start": 58.84,
+    "end": 59.0,
+    "word": " and",
+    "prob": 0.99
+   },
+   {
+    "start": 59.0,
+    "end": 59.06,
+    "word": " a",
+    "prob": 0.98
+   },
+   {
+    "start": 59.06,
+    "end": 59.24,
+    "word": " half.",
+    "prob": 0.92
+   }
+  ]
+ }
+]

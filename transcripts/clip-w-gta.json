@@ -1,0 +1,459 @@
+[
+ {
+  "start": 0.0,
+  "end": 24.56,
+  "text": "I actually really don't give a fuck. Because all I'm gonna say, bro, we're about to be in Miami. We're about to be in Miami, play GZA with the fucking boys. Oh, I'm gonna be sleeping with Ron. I'm gonna be on Jesse's with Lacey. I'm gonna be touching Marlon's abs. Bro, this is the real shit. Why should I give a fuck about reload when I can be with Marlon? Be honest. Be honest.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.2,
+    "word": " I",
+    "prob": 0.08
+   },
+   {
+    "start": 0.2,
+    "end": 0.2,
+    "word": " actually",
+    "prob": 0.06
+   },
+   {
+    "start": 0.2,
+    "end": 0.2,
+    "word": " really",
+    "prob": 0.91
+   },
+   {
+    "start": 0.2,
+    "end": 0.34,
+    "word": " don't",
+    "prob": 0.99
+   },
+   {
+    "start": 0.34,
+    "end": 0.42,
+    "word": " give",
+    "prob": 0.95
+   },
+   {
+    "start": 0.42,
+    "end": 0.52,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 0.52,
+    "end": 0.64,
+    "word": " fuck.",
+    "prob": 0.89
+   },
+   {
+    "start": 1.18,
+    "end": 1.54,
+    "word": " Because",
+    "prob": 0.56
+   },
+   {
+    "start": 1.54,
+    "end": 1.78,
+    "word": " all",
+    "prob": 0.81
+   },
+   {
+    "start": 1.78,
+    "end": 1.9,
+    "word": " I'm",
+    "prob": 0.92
+   },
+   {
+    "start": 1.9,
+    "end": 1.94,
+    "word": " gonna",
+    "prob": 0.77
+   },
+   {
+    "start": 1.94,
+    "end": 2.12,
+    "word": " say,",
+    "prob": 0.99
+   },
+   {
+    "start": 2.2,
+    "end": 2.3,
+    "word": " bro,",
+    "prob": 0.87
+   },
+   {
+    "start": 2.3,
+    "end": 2.48,
+    "word": " we're",
+    "prob": 0.95
+   },
+   {
+    "start": 2.48,
+    "end": 2.56,
+    "word": " about",
+    "prob": 0.86
+   },
+   {
+    "start": 2.56,
+    "end": 2.68,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 2.68,
+    "end": 2.76,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 2.76,
+    "end": 2.86,
+    "word": " in",
+    "prob": 1.0
+   },
+   {
+    "start": 2.86,
+    "end": 3.02,
+    "word": " Miami.",
+    "prob": 1.0
+   },
+   {
+    "start": 4.5,
+    "end": 4.86,
+    "word": " We're",
+    "prob": 0.86
+   },
+   {
+    "start": 4.86,
+    "end": 4.98,
+    "word": " about",
+    "prob": 0.81
+   },
+   {
+    "start": 4.98,
+    "end": 5.38,
+    "word": " to",
+    "prob": 0.83
+   },
+   {
+    "start": 5.38,
+    "end": 5.38,
+    "word": " be",
+    "prob": 0.91
+   },
+   {
+    "start": 5.38,
+    "end": 5.52,
+    "word": " in",
+    "prob": 0.98
+   },
+   {
+    "start": 5.52,
+    "end": 5.68,
+    "word": " Miami,",
+    "prob": 1.0
+   },
+   {
+    "start": 6.26,
+    "end": 6.26,
+    "word": " play",
+    "prob": 0.81
+   },
+   {
+    "start": 6.26,
+    "end": 6.7,
+    "word": " GZA",
+    "prob": 0.66
+   },
+   {
+    "start": 6.7,
+    "end": 6.84,
+    "word": " with",
+    "prob": 0.98
+   },
+   {
+    "start": 6.84,
+    "end": 6.94,
+    "word": " the",
+    "prob": 0.95
+   },
+   {
+    "start": 6.94,
+    "end": 7.32,
+    "word": " fucking",
+    "prob": 0.87
+   },
+   {
+    "start": 7.32,
+    "end": 7.64,
+    "word": " boys.",
+    "prob": 0.99
+   },
+   {
+    "start": 8.54,
+    "end": 8.58,
+    "word": " Oh,",
+    "prob": 0.26
+   },
+   {
+    "start": 8.76,
+    "end": 9.06,
+    "word": " I'm",
+    "prob": 0.92
+   },
+   {
+    "start": 9.06,
+    "end": 9.14,
+    "word": " gonna",
+    "prob": 0.78
+   },
+   {
+    "start": 9.14,
+    "end": 9.2,
+    "word": " be",
+    "prob": 0.99
+   },
+   {
+    "start": 9.2,
+    "end": 9.46,
+    "word": " sleeping",
+    "prob": 0.94
+   },
+   {
+    "start": 9.46,
+    "end": 9.78,
+    "word": " with",
+    "prob": 0.55
+   },
+   {
+    "start": 9.78,
+    "end": 9.98,
+    "word": " Ron.",
+    "prob": 0.97
+   },
+   {
+    "start": 10.42,
+    "end": 10.42,
+    "word": " I'm",
+    "prob": 0.98
+   },
+   {
+    "start": 10.42,
+    "end": 10.88,
+    "word": " gonna",
+    "prob": 0.96
+   },
+   {
+    "start": 10.88,
+    "end": 11.06,
+    "word": " be",
+    "prob": 0.99
+   },
+   {
+    "start": 11.06,
+    "end": 11.2,
+    "word": " on",
+    "prob": 0.98
+   },
+   {
+    "start": 11.2,
+    "end": 11.96,
+    "word": " Jesse's",
+    "prob": 0.53
+   },
+   {
+    "start": 11.96,
+    "end": 12.06,
+    "word": " with",
+    "prob": 0.1
+   },
+   {
+    "start": 12.06,
+    "end": 12.42,
+    "word": " Lacey.",
+    "prob": 0.74
+   },
+   {
+    "start": 13.28,
+    "end": 13.28,
+    "word": " I'm",
+    "prob": 0.77
+   },
+   {
+    "start": 13.28,
+    "end": 13.38,
+    "word": " gonna",
+    "prob": 0.95
+   },
+   {
+    "start": 13.38,
+    "end": 13.56,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 13.56,
+    "end": 13.8,
+    "word": " touching",
+    "prob": 0.99
+   },
+   {
+    "start": 13.8,
+    "end": 14.34,
+    "word": " Marlon's",
+    "prob": 0.73
+   },
+   {
+    "start": 14.34,
+    "end": 14.56,
+    "word": " abs.",
+    "prob": 0.99
+   },
+   {
+    "start": 15.4,
+    "end": 15.44,
+    "word": " Bro,",
+    "prob": 0.89
+   },
+   {
+    "start": 15.72,
+    "end": 15.86,
+    "word": " this",
+    "prob": 1.0
+   },
+   {
+    "start": 15.86,
+    "end": 16.0,
+    "word": " is",
+    "prob": 0.99
+   },
+   {
+    "start": 16.0,
+    "end": 16.12,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 16.12,
+    "end": 16.36,
+    "word": " real",
+    "prob": 1.0
+   },
+   {
+    "start": 16.36,
+    "end": 16.68,
+    "word": " shit.",
+    "prob": 0.98
+   },
+   {
+    "start": 17.92,
+    "end": 18.06,
+    "word": " Why",
+    "prob": 0.27
+   },
+   {
+    "start": 18.06,
+    "end": 18.28,
+    "word": " should",
+    "prob": 0.51
+   },
+   {
+    "start": 18.28,
+    "end": 18.4,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 18.4,
+    "end": 18.48,
+    "word": " give",
+    "prob": 0.98
+   },
+   {
+    "start": 18.48,
+    "end": 18.6,
+    "word": " a",
+    "prob": 0.94
+   },
+   {
+    "start": 18.6,
+    "end": 20.0,
+    "word": " fuck",
+    "prob": 0.96
+   },
+   {
+    "start": 20.0,
+    "end": 20.26,
+    "word": " about",
+    "prob": 0.99
+   },
+   {
+    "start": 20.26,
+    "end": 20.62,
+    "word": " reload",
+    "prob": 0.9
+   },
+   {
+    "start": 20.62,
+    "end": 21.18,
+    "word": " when",
+    "prob": 0.81
+   },
+   {
+    "start": 21.18,
+    "end": 21.3,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 21.3,
+    "end": 21.38,
+    "word": " can",
+    "prob": 0.87
+   },
+   {
+    "start": 21.38,
+    "end": 21.46,
+    "word": " be",
+    "prob": 0.99
+   },
+   {
+    "start": 21.46,
+    "end": 21.58,
+    "word": " with",
+    "prob": 0.99
+   },
+   {
+    "start": 21.58,
+    "end": 21.98,
+    "word": " Marlon?",
+    "prob": 0.99
+   },
+   {
+    "start": 23.28,
+    "end": 23.34,
+    "word": " Be",
+    "prob": 0.83
+   },
+   {
+    "start": 23.34,
+    "end": 23.54,
+    "word": " honest.",
+    "prob": 1.0
+   },
+   {
+    "start": 24.2,
+    "end": 24.36,
+    "word": " Be",
+    "prob": 0.99
+   },
+   {
+    "start": 24.36,
+    "end": 24.56,
+    "word": " honest.",
+    "prob": 1.0
+   }
+  ]
+ }
+]

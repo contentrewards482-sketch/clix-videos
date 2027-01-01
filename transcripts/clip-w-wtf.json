@@ -1,0 +1,285 @@
+[
+ {
+  "start": 0.27,
+  "end": 22.66,
+  "text": "I don't know why. I'll put the reading sketch goodbye and I'm in the right number. Are you guys sure I can still win? Cause I'm gonna keep on trying hard even but- Oh my- One bad round doesn't write your legacy. Fuck you.",
+  "words": [
+   {
+    "start": 0.27,
+    "end": 0.71,
+    "word": " I",
+    "prob": 0.29
+   },
+   {
+    "start": 0.71,
+    "end": 0.73,
+    "word": " don't",
+    "prob": 0.63
+   },
+   {
+    "start": 0.73,
+    "end": 0.79,
+    "word": " know",
+    "prob": 0.97
+   },
+   {
+    "start": 0.79,
+    "end": 0.95,
+    "word": " why.",
+    "prob": 0.65
+   },
+   {
+    "start": 1.87,
+    "end": 2.23,
+    "word": " I'll",
+    "prob": 0.49
+   },
+   {
+    "start": 2.23,
+    "end": 2.33,
+    "word": " put",
+    "prob": 0.54
+   },
+   {
+    "start": 2.33,
+    "end": 2.43,
+    "word": " the",
+    "prob": 0.52
+   },
+   {
+    "start": 2.43,
+    "end": 2.53,
+    "word": " reading",
+    "prob": 0.39
+   },
+   {
+    "start": 2.53,
+    "end": 2.71,
+    "word": " sketch",
+    "prob": 0.58
+   },
+   {
+    "start": 2.71,
+    "end": 2.95,
+    "word": " goodbye",
+    "prob": 0.45
+   },
+   {
+    "start": 2.95,
+    "end": 3.09,
+    "word": " and",
+    "prob": 0.21
+   },
+   {
+    "start": 3.09,
+    "end": 3.25,
+    "word": " I'm",
+    "prob": 0.92
+   },
+   {
+    "start": 3.25,
+    "end": 3.33,
+    "word": " in",
+    "prob": 0.78
+   },
+   {
+    "start": 3.33,
+    "end": 3.37,
+    "word": " the",
+    "prob": 0.26
+   },
+   {
+    "start": 3.37,
+    "end": 3.45,
+    "word": " right",
+    "prob": 0.23
+   },
+   {
+    "start": 3.45,
+    "end": 3.63,
+    "word": " number.",
+    "prob": 0.9
+   },
+   {
+    "start": 5.93,
+    "end": 6.29,
+    "word": " Are",
+    "prob": 0.89
+   },
+   {
+    "start": 6.29,
+    "end": 6.39,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 6.39,
+    "end": 6.51,
+    "word": " guys",
+    "prob": 0.61
+   },
+   {
+    "start": 6.51,
+    "end": 6.69,
+    "word": " sure",
+    "prob": 1.0
+   },
+   {
+    "start": 6.69,
+    "end": 6.75,
+    "word": " I",
+    "prob": 0.9
+   },
+   {
+    "start": 6.75,
+    "end": 6.83,
+    "word": " can",
+    "prob": 0.81
+   },
+   {
+    "start": 6.83,
+    "end": 7.03,
+    "word": " still",
+    "prob": 0.98
+   },
+   {
+    "start": 7.03,
+    "end": 7.21,
+    "word": " win?",
+    "prob": 1.0
+   },
+   {
+    "start": 8.45,
+    "end": 8.47,
+    "word": " Cause",
+    "prob": 0.2
+   },
+   {
+    "start": 8.47,
+    "end": 8.93,
+    "word": " I'm",
+    "prob": 0.97
+   },
+   {
+    "start": 8.93,
+    "end": 9.03,
+    "word": " gonna",
+    "prob": 0.89
+   },
+   {
+    "start": 9.03,
+    "end": 9.13,
+    "word": " keep",
+    "prob": 0.82
+   },
+   {
+    "start": 9.13,
+    "end": 9.23,
+    "word": " on",
+    "prob": 0.98
+   },
+   {
+    "start": 9.23,
+    "end": 9.33,
+    "word": " trying",
+    "prob": 0.66
+   },
+   {
+    "start": 9.33,
+    "end": 9.51,
+    "word": " hard",
+    "prob": 0.13
+   },
+   {
+    "start": 9.51,
+    "end": 9.59,
+    "word": " even",
+    "prob": 0.7
+   },
+   {
+    "start": 9.59,
+    "end": 9.81,
+    "word": " but",
+    "prob": 0.42
+   },
+   {
+    "start": 9.81,
+    "end": 10.05,
+    "word": "-",
+    "prob": 0.19
+   },
+   {
+    "start": 10.05,
+    "end": 10.47,
+    "word": " Oh",
+    "prob": 0.43
+   },
+   {
+    "start": 18.82,
+    "end": 19.18,
+    "word": " my",
+    "prob": 0.56
+   },
+   {
+    "start": 19.18,
+    "end": 19.54,
+    "word": "-",
+    "prob": 0.62
+   },
+   {
+    "start": 19.54,
+    "end": 20.12,
+    "word": " One",
+    "prob": 0.41
+   },
+   {
+    "start": 20.12,
+    "end": 20.34,
+    "word": " bad",
+    "prob": 0.9
+   },
+   {
+    "start": 20.34,
+    "end": 20.66,
+    "word": " round",
+    "prob": 0.96
+   },
+   {
+    "start": 20.66,
+    "end": 21.02,
+    "word": " doesn't",
+    "prob": 0.98
+   },
+   {
+    "start": 21.02,
+    "end": 21.2,
+    "word": " write",
+    "prob": 0.75
+   },
+   {
+    "start": 21.2,
+    "end": 21.4,
+    "word": " your",
+    "prob": 0.99
+   },
+   {
+    "start": 21.4,
+    "end": 21.66,
+    "word": " legacy.",
+    "prob": 0.99
+   },
+   {
+    "start": 22.12,
+    "end": 22.48,
+    "word": " Fuck",
+    "prob": 0.96
+   },
+   {
+    "start": 22.48,
+    "end": 22.66,
+    "word": " you.",
+    "prob": 1.0
+   }
+  ]
+ }
+]
