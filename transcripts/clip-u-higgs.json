@@ -1,0 +1,339 @@
+[
+ {
+  "start": 6.86,
+  "end": 34.63,
+  "text": "Oh my gosh! Oh my gosh! Yo, no wonder! I'm not gonna lie! Hey, Higgs needs a Nirogum! Hey, Higgs needs a Nirogum! Oh man, I'm not gonna lie! Guys, the whole reason I'm flying right now? Guys, you guys know the whole reason I'm flying right now, right? Hey, jump the reason! Nirogum, yep!",
+  "words": [
+   {
+    "start": 6.86,
+    "end": 7.42,
+    "word": " Oh",
+    "prob": 0.52
+   },
+   {
+    "start": 7.42,
+    "end": 7.66,
+    "word": " my",
+    "prob": 0.87
+   },
+   {
+    "start": 7.66,
+    "end": 8.24,
+    "word": " gosh!",
+    "prob": 0.97
+   },
+   {
+    "start": 8.74,
+    "end": 9.18,
+    "word": " Oh",
+    "prob": 0.86
+   },
+   {
+    "start": 9.18,
+    "end": 9.54,
+    "word": " my",
+    "prob": 0.94
+   },
+   {
+    "start": 9.54,
+    "end": 10.04,
+    "word": " gosh!",
+    "prob": 0.99
+   },
+   {
+    "start": 10.36,
+    "end": 10.6,
+    "word": " Yo,",
+    "prob": 0.9
+   },
+   {
+    "start": 10.78,
+    "end": 10.84,
+    "word": " no",
+    "prob": 0.95
+   },
+   {
+    "start": 10.84,
+    "end": 11.2,
+    "word": " wonder!",
+    "prob": 0.87
+   },
+   {
+    "start": 11.74,
+    "end": 11.74,
+    "word": " I'm",
+    "prob": 0.93
+   },
+   {
+    "start": 11.74,
+    "end": 11.78,
+    "word": " not",
+    "prob": 0.99
+   },
+   {
+    "start": 11.78,
+    "end": 11.86,
+    "word": " gonna",
+    "prob": 0.76
+   },
+   {
+    "start": 11.86,
+    "end": 12.08,
+    "word": " lie!",
+    "prob": 1.0
+   },
+   {
+    "start": 12.34,
+    "end": 12.56,
+    "word": " Hey,",
+    "prob": 0.72
+   },
+   {
+    "start": 13.1,
+    "end": 13.1,
+    "word": " Higgs",
+    "prob": 0.71
+   },
+   {
+    "start": 13.1,
+    "end": 13.24,
+    "word": " needs",
+    "prob": 0.99
+   },
+   {
+    "start": 13.24,
+    "end": 13.42,
+    "word": " a",
+    "prob": 0.98
+   },
+   {
+    "start": 13.42,
+    "end": 13.94,
+    "word": " Nirogum!",
+    "prob": 0.6
+   },
+   {
+    "start": 14.26,
+    "end": 14.6,
+    "word": " Hey,",
+    "prob": 0.31
+   },
+   {
+    "start": 15.72,
+    "end": 16.38,
+    "word": " Higgs",
+    "prob": 0.78
+   },
+   {
+    "start": 16.38,
+    "end": 16.58,
+    "word": " needs",
+    "prob": 0.99
+   },
+   {
+    "start": 16.58,
+    "end": 16.76,
+    "word": " a",
+    "prob": 0.98
+   },
+   {
+    "start": 16.76,
+    "end": 17.24,
+    "word": " Nirogum!",
+    "prob": 0.99
+   },
+   {
+    "start": 18.66,
+    "end": 19.1,
+    "word": " Oh",
+    "prob": 0.69
+   },
+   {
+    "start": 19.1,
+    "end": 19.66,
+    "word": " man,",
+    "prob": 0.64
+   },
+   {
+    "start": 19.8,
+    "end": 19.84,
+    "word": " I'm",
+    "prob": 0.99
+   },
+   {
+    "start": 19.84,
+    "end": 19.96,
+    "word": " not",
+    "prob": 1.0
+   },
+   {
+    "start": 19.96,
+    "end": 20.06,
+    "word": " gonna",
+    "prob": 0.96
+   },
+   {
+    "start": 20.06,
+    "end": 20.26,
+    "word": " lie!",
+    "prob": 1.0
+   },
+   {
+    "start": 20.7,
+    "end": 20.86,
+    "word": " Guys,",
+    "prob": 0.97
+   },
+   {
+    "start": 21.12,
+    "end": 21.26,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 21.26,
+    "end": 21.38,
+    "word": " whole",
+    "prob": 1.0
+   },
+   {
+    "start": 21.38,
+    "end": 21.58,
+    "word": " reason",
+    "prob": 0.93
+   },
+   {
+    "start": 21.58,
+    "end": 21.8,
+    "word": " I'm",
+    "prob": 0.97
+   },
+   {
+    "start": 21.8,
+    "end": 22.06,
+    "word": " flying",
+    "prob": 0.97
+   },
+   {
+    "start": 22.06,
+    "end": 22.32,
+    "word": " right",
+    "prob": 0.99
+   },
+   {
+    "start": 22.32,
+    "end": 22.48,
+    "word": " now?",
+    "prob": 1.0
+   },
+   {
+    "start": 22.82,
+    "end": 23.26,
+    "word": " Guys,",
+    "prob": 0.98
+   },
+   {
+    "start": 23.44,
+    "end": 23.52,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 23.52,
+    "end": 23.62,
+    "word": " guys",
+    "prob": 0.99
+   },
+   {
+    "start": 23.62,
+    "end": 23.76,
+    "word": " know",
+    "prob": 1.0
+   },
+   {
+    "start": 23.76,
+    "end": 23.86,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 23.86,
+    "end": 23.98,
+    "word": " whole",
+    "prob": 0.99
+   },
+   {
+    "start": 23.98,
+    "end": 24.18,
+    "word": " reason",
+    "prob": 1.0
+   },
+   {
+    "start": 24.18,
+    "end": 24.28,
+    "word": " I'm",
+    "prob": 0.99
+   },
+   {
+    "start": 24.28,
+    "end": 24.48,
+    "word": " flying",
+    "prob": 1.0
+   },
+   {
+    "start": 24.48,
+    "end": 24.68,
+    "word": " right",
+    "prob": 1.0
+   },
+   {
+    "start": 24.68,
+    "end": 24.84,
+    "word": " now,",
+    "prob": 1.0
+   },
+   {
+    "start": 24.88,
+    "end": 25.02,
+    "word": " right?",
+    "prob": 0.98
+   },
+   {
+    "start": 26.26,
+    "end": 26.7,
+    "word": " Hey,",
+    "prob": 0.82
+   },
+   {
+    "start": 26.96,
+    "end": 27.14,
+    "word": " jump",
+    "prob": 0.7
+   },
+   {
+    "start": 27.14,
+    "end": 27.32,
+    "word": " the",
+    "prob": 0.88
+   },
+   {
+    "start": 27.32,
+    "end": 27.5,
+    "word": " reason!",
+    "prob": 0.93
+   },
+   {
+    "start": 34.01,
+    "end": 34.31,
+    "word": " Nirogum,",
+    "prob": 0.94
+   },
+   {
+    "start": 34.63,
+    "end": 34.63,
+    "word": " yep!",
+    "prob": 0.68
+   }
+  ]
+ }
+]

@@ -1,0 +1,219 @@
+[
+ {
+  "start": 2.06,
+  "end": 32.99,
+  "text": "Yeah, fucking, I thought they released the odds. Is that true? Where? Oh my god. What does this even mean? One and every 137k? One that's cat, there's no way. It has to be-",
+  "words": [
+   {
+    "start": 2.06,
+    "end": 2.5,
+    "word": " Yeah,",
+    "prob": 0.17
+   },
+   {
+    "start": 2.5,
+    "end": 2.94,
+    "word": " fucking,",
+    "prob": 0.44
+   },
+   {
+    "start": 3.1,
+    "end": 3.34,
+    "word": " I",
+    "prob": 0.37
+   },
+   {
+    "start": 3.34,
+    "end": 3.42,
+    "word": " thought",
+    "prob": 0.82
+   },
+   {
+    "start": 3.42,
+    "end": 3.52,
+    "word": " they",
+    "prob": 0.37
+   },
+   {
+    "start": 3.52,
+    "end": 3.74,
+    "word": " released",
+    "prob": 0.39
+   },
+   {
+    "start": 3.74,
+    "end": 5.82,
+    "word": " the",
+    "prob": 0.79
+   },
+   {
+    "start": 5.82,
+    "end": 6.08,
+    "word": " odds.",
+    "prob": 0.97
+   },
+   {
+    "start": 8.02,
+    "end": 8.46,
+    "word": " Is",
+    "prob": 0.16
+   },
+   {
+    "start": 8.46,
+    "end": 8.52,
+    "word": " that",
+    "prob": 0.96
+   },
+   {
+    "start": 8.52,
+    "end": 8.74,
+    "word": " true?",
+    "prob": 1.0
+   },
+   {
+    "start": 9.28,
+    "end": 9.3,
+    "word": " Where?",
+    "prob": 0.83
+   },
+   {
+    "start": 10.08,
+    "end": 10.26,
+    "word": " Oh",
+    "prob": 0.96
+   },
+   {
+    "start": 10.26,
+    "end": 10.36,
+    "word": " my",
+    "prob": 0.86
+   },
+   {
+    "start": 10.36,
+    "end": 10.56,
+    "word": " god.",
+    "prob": 0.54
+   },
+   {
+    "start": 16.09,
+    "end": 16.53,
+    "word": " What",
+    "prob": 0.82
+   },
+   {
+    "start": 16.53,
+    "end": 16.61,
+    "word": " does",
+    "prob": 0.98
+   },
+   {
+    "start": 16.61,
+    "end": 16.71,
+    "word": " this",
+    "prob": 0.35
+   },
+   {
+    "start": 16.71,
+    "end": 16.85,
+    "word": " even",
+    "prob": 0.97
+   },
+   {
+    "start": 16.85,
+    "end": 17.05,
+    "word": " mean?",
+    "prob": 1.0
+   },
+   {
+    "start": 17.53,
+    "end": 17.59,
+    "word": " One",
+    "prob": 0.82
+   },
+   {
+    "start": 17.59,
+    "end": 17.71,
+    "word": " and",
+    "prob": 0.54
+   },
+   {
+    "start": 17.71,
+    "end": 17.87,
+    "word": " every",
+    "prob": 0.98
+   },
+   {
+    "start": 17.87,
+    "end": 18.79,
+    "word": " 137k?",
+    "prob": 0.53
+   },
+   {
+    "start": 29.07,
+    "end": 29.51,
+    "word": " One",
+    "prob": 0.56
+   },
+   {
+    "start": 29.51,
+    "end": 30.03,
+    "word": " that's",
+    "prob": 0.61
+   },
+   {
+    "start": 30.03,
+    "end": 30.27,
+    "word": " cat,",
+    "prob": 0.23
+   },
+   {
+    "start": 30.59,
+    "end": 30.75,
+    "word": " there's",
+    "prob": 0.98
+   },
+   {
+    "start": 30.75,
+    "end": 30.93,
+    "word": " no",
+    "prob": 1.0
+   },
+   {
+    "start": 30.93,
+    "end": 31.21,
+    "word": " way.",
+    "prob": 1.0
+   },
+   {
+    "start": 32.45,
+    "end": 32.53,
+    "word": " It",
+    "prob": 0.92
+   },
+   {
+    "start": 32.53,
+    "end": 32.73,
+    "word": " has",
+    "prob": 1.0
+   },
+   {
+    "start": 32.73,
+    "end": 32.93,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 32.93,
+    "end": 32.99,
+    "word": " be",
+    "prob": 0.91
+   },
+   {
+    "start": 32.99,
+    "end": 32.99,
+    "word": "-",
+    "prob": 0.13
+   }
+  ]
+ }
+]

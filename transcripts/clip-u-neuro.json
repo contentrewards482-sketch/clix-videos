@@ -1,0 +1,517 @@
+[
+ {
+  "start": 0.0,
+  "end": 6.56,
+  "text": "are folial, I started using Nirogum literally 2 years ago, Fortnite, instantly, I started taking Nirogum,",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.24,
+    "word": " are",
+    "prob": 0.02
+   },
+   {
+    "start": 0.24,
+    "end": 0.56,
+    "word": " folial,",
+    "prob": 0.32
+   },
+   {
+    "start": 0.8,
+    "end": 0.9,
+    "word": " I",
+    "prob": 0.92
+   },
+   {
+    "start": 0.9,
+    "end": 1.08,
+    "word": " started",
+    "prob": 0.97
+   },
+   {
+    "start": 1.08,
+    "end": 1.26,
+    "word": " using",
+    "prob": 0.98
+   },
+   {
+    "start": 1.26,
+    "end": 1.62,
+    "word": " Nirogum",
+    "prob": 0.59
+   },
+   {
+    "start": 1.62,
+    "end": 1.74,
+    "word": " literally",
+    "prob": 0.94
+   },
+   {
+    "start": 1.74,
+    "end": 2.46,
+    "word": " 2",
+    "prob": 0.21
+   },
+   {
+    "start": 2.46,
+    "end": 3.02,
+    "word": " years",
+    "prob": 0.95
+   },
+   {
+    "start": 3.02,
+    "end": 3.32,
+    "word": " ago,",
+    "prob": 0.99
+   },
+   {
+    "start": 3.52,
+    "end": 4.34,
+    "word": " Fortnite,",
+    "prob": 0.64
+   },
+   {
+    "start": 4.86,
+    "end": 5.22,
+    "word": " instantly,",
+    "prob": 0.92
+   },
+   {
+    "start": 5.72,
+    "end": 5.8,
+    "word": " I",
+    "prob": 0.97
+   },
+   {
+    "start": 5.8,
+    "end": 5.94,
+    "word": " started",
+    "prob": 0.96
+   },
+   {
+    "start": 5.94,
+    "end": 6.16,
+    "word": " taking",
+    "prob": 0.89
+   },
+   {
+    "start": 6.16,
+    "end": 6.56,
+    "word": " Nirogum,",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 6.88,
+  "end": 13.26,
+  "text": "then what happened, Cody asked me, 14 grand finals, 30 grand finals, second grand finals, best player",
+  "words": [
+   {
+    "start": 6.88,
+    "end": 7.02,
+    "word": " then",
+    "prob": 0.96
+   },
+   {
+    "start": 7.02,
+    "end": 7.22,
+    "word": " what",
+    "prob": 0.93
+   },
+   {
+    "start": 7.22,
+    "end": 7.5,
+    "word": " happened,",
+    "prob": 0.99
+   },
+   {
+    "start": 7.66,
+    "end": 7.76,
+    "word": " Cody",
+    "prob": 0.95
+   },
+   {
+    "start": 7.76,
+    "end": 8.02,
+    "word": " asked",
+    "prob": 0.7
+   },
+   {
+    "start": 8.02,
+    "end": 8.28,
+    "word": " me,",
+    "prob": 1.0
+   },
+   {
+    "start": 8.74,
+    "end": 9.48,
+    "word": " 14",
+    "prob": 0.46
+   },
+   {
+    "start": 9.48,
+    "end": 9.84,
+    "word": " grand",
+    "prob": 0.88
+   },
+   {
+    "start": 9.84,
+    "end": 10.14,
+    "word": " finals,",
+    "prob": 0.57
+   },
+   {
+    "start": 10.44,
+    "end": 10.64,
+    "word": " 30",
+    "prob": 0.88
+   },
+   {
+    "start": 10.64,
+    "end": 10.96,
+    "word": " grand",
+    "prob": 0.98
+   },
+   {
+    "start": 10.96,
+    "end": 11.34,
+    "word": " finals,",
+    "prob": 0.99
+   },
+   {
+    "start": 11.78,
+    "end": 11.84,
+    "word": " second",
+    "prob": 0.86
+   },
+   {
+    "start": 11.84,
+    "end": 12.2,
+    "word": " grand",
+    "prob": 0.82
+   },
+   {
+    "start": 12.2,
+    "end": 12.52,
+    "word": " finals,",
+    "prob": 0.99
+   },
+   {
+    "start": 12.96,
+    "end": 13.02,
+    "word": " best",
+    "prob": 0.96
+   },
+   {
+    "start": 13.02,
+    "end": 13.26,
+    "word": " player",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 13.26,
+  "end": 19.14,
+  "text": "NA, Fort that land, for some reason, I was seeing people through the walls, it's like I had an",
+  "words": [
+   {
+    "start": 13.26,
+    "end": 13.5,
+    "word": " NA,",
+    "prob": 0.47
+   },
+   {
+    "start": 13.9,
+    "end": 14.18,
+    "word": " Fort",
+    "prob": 0.78
+   },
+   {
+    "start": 14.18,
+    "end": 14.38,
+    "word": " that",
+    "prob": 0.08
+   },
+   {
+    "start": 14.38,
+    "end": 14.6,
+    "word": " land,",
+    "prob": 0.97
+   },
+   {
+    "start": 15.0,
+    "end": 15.06,
+    "word": " for",
+    "prob": 0.98
+   },
+   {
+    "start": 15.06,
+    "end": 15.26,
+    "word": " some",
+    "prob": 1.0
+   },
+   {
+    "start": 15.26,
+    "end": 15.64,
+    "word": " reason,",
+    "prob": 1.0
+   },
+   {
+    "start": 16.08,
+    "end": 16.16,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 16.16,
+    "end": 16.28,
+    "word": " was",
+    "prob": 0.99
+   },
+   {
+    "start": 16.28,
+    "end": 16.54,
+    "word": " seeing",
+    "prob": 0.98
+   },
+   {
+    "start": 16.54,
+    "end": 16.82,
+    "word": " people",
+    "prob": 1.0
+   },
+   {
+    "start": 16.82,
+    "end": 17.0,
+    "word": " through",
+    "prob": 0.93
+   },
+   {
+    "start": 17.0,
+    "end": 17.16,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 17.16,
+    "end": 17.48,
+    "word": " walls,",
+    "prob": 0.99
+   },
+   {
+    "start": 17.94,
+    "end": 18.22,
+    "word": " it's",
+    "prob": 0.96
+   },
+   {
+    "start": 18.22,
+    "end": 18.32,
+    "word": " like",
+    "prob": 0.99
+   },
+   {
+    "start": 18.32,
+    "end": 18.44,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 18.44,
+    "end": 18.7,
+    "word": " had",
+    "prob": 0.99
+   },
+   {
+    "start": 18.7,
+    "end": 19.14,
+    "word": " an",
+    "prob": 0.95
+   }
+  ]
+ },
+ {
+  "start": 19.14,
+  "end": 29.28,
+  "text": "unreal life hack, it's like I was cheating at Fortnite, but because of Nirogum, I was cheating in real life,",
+  "words": [
+   {
+    "start": 19.14,
+    "end": 19.44,
+    "word": " unreal",
+    "prob": 0.02
+   },
+   {
+    "start": 19.44,
+    "end": 19.82,
+    "word": " life",
+    "prob": 0.99
+   },
+   {
+    "start": 19.82,
+    "end": 20.4,
+    "word": " hack,",
+    "prob": 0.86
+   },
+   {
+    "start": 21.02,
+    "end": 21.42,
+    "word": " it's",
+    "prob": 0.98
+   },
+   {
+    "start": 21.42,
+    "end": 21.52,
+    "word": " like",
+    "prob": 1.0
+   },
+   {
+    "start": 21.52,
+    "end": 21.68,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 21.68,
+    "end": 21.88,
+    "word": " was",
+    "prob": 1.0
+   },
+   {
+    "start": 21.88,
+    "end": 22.14,
+    "word": " cheating",
+    "prob": 0.99
+   },
+   {
+    "start": 22.14,
+    "end": 22.36,
+    "word": " at",
+    "prob": 0.73
+   },
+   {
+    "start": 22.36,
+    "end": 22.84,
+    "word": " Fortnite,",
+    "prob": 0.97
+   },
+   {
+    "start": 23.18,
+    "end": 23.38,
+    "word": " but",
+    "prob": 0.95
+   },
+   {
+    "start": 23.38,
+    "end": 25.54,
+    "word": " because",
+    "prob": 0.36
+   },
+   {
+    "start": 25.54,
+    "end": 25.86,
+    "word": " of",
+    "prob": 0.99
+   },
+   {
+    "start": 25.86,
+    "end": 26.92,
+    "word": " Nirogum,",
+    "prob": 0.99
+   },
+   {
+    "start": 27.3,
+    "end": 27.6,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 27.6,
+    "end": 27.78,
+    "word": " was",
+    "prob": 1.0
+   },
+   {
+    "start": 27.78,
+    "end": 28.66,
+    "word": " cheating",
+    "prob": 0.72
+   },
+   {
+    "start": 28.66,
+    "end": 28.92,
+    "word": " in",
+    "prob": 0.93
+   },
+   {
+    "start": 28.92,
+    "end": 29.04,
+    "word": " real",
+    "prob": 0.97
+   },
+   {
+    "start": 29.04,
+    "end": 29.28,
+    "word": " life,",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 29.28,
+  "end": 32.12,
+  "text": "every shot, it's like I was cheating, nope.",
+  "words": [
+   {
+    "start": 29.28,
+    "end": 29.82,
+    "word": " every",
+    "prob": 0.11
+   },
+   {
+    "start": 29.82,
+    "end": 30.2,
+    "word": " shot,",
+    "prob": 0.99
+   },
+   {
+    "start": 30.7,
+    "end": 31.5,
+    "word": " it's",
+    "prob": 0.93
+   },
+   {
+    "start": 31.5,
+    "end": 31.56,
+    "word": " like",
+    "prob": 0.99
+   },
+   {
+    "start": 31.56,
+    "end": 31.56,
+    "word": " I",
+    "prob": 0.94
+   },
+   {
+    "start": 31.56,
+    "end": 31.72,
+    "word": " was",
+    "prob": 0.99
+   },
+   {
+    "start": 31.72,
+    "end": 31.86,
+    "word": " cheating,",
+    "prob": 0.99
+   },
+   {
+    "start": 32.04,
+    "end": 32.12,
+    "word": " nope.",
+    "prob": 0.89
+   }
+  ]
+ }
+]

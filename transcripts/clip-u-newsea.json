@@ -1,0 +1,321 @@
+[
+ {
+  "start": 10.69,
+  "end": 32.59,
+  "text": "BITCH, absolutely shit on, oh my god, absolutely shit on while having leaky boho has still farting, holy shit, holy shit, I'll take that, I'll take that, even on East, yes, even on East, let's see, come on, come on, come on, come on, first person 2 unreal, first person 2 unreal!",
+  "words": [
+   {
+    "start": 10.69,
+    "end": 11.17,
+    "word": " BITCH,",
+    "prob": 0.37
+   },
+   {
+    "start": 11.63,
+    "end": 12.03,
+    "word": " absolutely",
+    "prob": 0.53
+   },
+   {
+    "start": 12.03,
+    "end": 12.55,
+    "word": " shit",
+    "prob": 0.65
+   },
+   {
+    "start": 12.55,
+    "end": 12.77,
+    "word": " on,",
+    "prob": 0.87
+   },
+   {
+    "start": 13.13,
+    "end": 13.69,
+    "word": " oh",
+    "prob": 0.8
+   },
+   {
+    "start": 13.69,
+    "end": 13.93,
+    "word": " my",
+    "prob": 0.97
+   },
+   {
+    "start": 13.93,
+    "end": 14.37,
+    "word": " god,",
+    "prob": 0.69
+   },
+   {
+    "start": 14.77,
+    "end": 15.05,
+    "word": " absolutely",
+    "prob": 0.89
+   },
+   {
+    "start": 15.05,
+    "end": 15.45,
+    "word": " shit",
+    "prob": 0.99
+   },
+   {
+    "start": 15.45,
+    "end": 15.61,
+    "word": " on",
+    "prob": 0.96
+   },
+   {
+    "start": 15.61,
+    "end": 15.87,
+    "word": " while",
+    "prob": 0.64
+   },
+   {
+    "start": 15.87,
+    "end": 16.17,
+    "word": " having",
+    "prob": 0.97
+   },
+   {
+    "start": 16.17,
+    "end": 16.53,
+    "word": " leaky",
+    "prob": 0.85
+   },
+   {
+    "start": 16.53,
+    "end": 16.73,
+    "word": " boho",
+    "prob": 0.28
+   },
+   {
+    "start": 16.73,
+    "end": 16.99,
+    "word": " has",
+    "prob": 0.0
+   },
+   {
+    "start": 16.99,
+    "end": 17.15,
+    "word": " still",
+    "prob": 0.86
+   },
+   {
+    "start": 17.15,
+    "end": 17.59,
+    "word": " farting,",
+    "prob": 0.9
+   },
+   {
+    "start": 17.83,
+    "end": 18.21,
+    "word": " holy",
+    "prob": 0.83
+   },
+   {
+    "start": 18.21,
+    "end": 18.75,
+    "word": " shit,",
+    "prob": 0.91
+   },
+   {
+    "start": 18.75,
+    "end": 20.33,
+    "word": " holy",
+    "prob": 0.95
+   },
+   {
+    "start": 20.33,
+    "end": 21.71,
+    "word": " shit,",
+    "prob": 0.98
+   },
+   {
+    "start": 21.71,
+    "end": 21.89,
+    "word": " I'll",
+    "prob": 0.83
+   },
+   {
+    "start": 21.89,
+    "end": 21.99,
+    "word": " take",
+    "prob": 0.98
+   },
+   {
+    "start": 21.99,
+    "end": 22.17,
+    "word": " that,",
+    "prob": 0.95
+   },
+   {
+    "start": 22.33,
+    "end": 22.37,
+    "word": " I'll",
+    "prob": 0.91
+   },
+   {
+    "start": 22.37,
+    "end": 22.49,
+    "word": " take",
+    "prob": 0.98
+   },
+   {
+    "start": 22.49,
+    "end": 22.63,
+    "word": " that,",
+    "prob": 0.99
+   },
+   {
+    "start": 22.81,
+    "end": 22.95,
+    "word": " even",
+    "prob": 0.22
+   },
+   {
+    "start": 22.95,
+    "end": 23.13,
+    "word": " on",
+    "prob": 0.73
+   },
+   {
+    "start": 23.13,
+    "end": 23.27,
+    "word": " East,",
+    "prob": 0.2
+   },
+   {
+    "start": 23.27,
+    "end": 23.65,
+    "word": " yes,",
+    "prob": 0.71
+   },
+   {
+    "start": 23.85,
+    "end": 23.91,
+    "word": " even",
+    "prob": 0.95
+   },
+   {
+    "start": 23.91,
+    "end": 23.99,
+    "word": " on",
+    "prob": 0.95
+   },
+   {
+    "start": 23.99,
+    "end": 24.21,
+    "word": " East,",
+    "prob": 0.95
+   },
+   {
+    "start": 24.51,
+    "end": 25.69,
+    "word": " let's",
+    "prob": 0.82
+   },
+   {
+    "start": 25.69,
+    "end": 25.73,
+    "word": " see,",
+    "prob": 0.99
+   },
+   {
+    "start": 25.87,
+    "end": 25.91,
+    "word": " come",
+    "prob": 0.83
+   },
+   {
+    "start": 25.91,
+    "end": 26.01,
+    "word": " on,",
+    "prob": 0.99
+   },
+   {
+    "start": 26.05,
+    "end": 26.13,
+    "word": " come",
+    "prob": 0.96
+   },
+   {
+    "start": 26.13,
+    "end": 26.23,
+    "word": " on,",
+    "prob": 0.99
+   },
+   {
+    "start": 26.31,
+    "end": 26.37,
+    "word": " come",
+    "prob": 0.98
+   },
+   {
+    "start": 26.37,
+    "end": 26.45,
+    "word": " on,",
+    "prob": 0.99
+   },
+   {
+    "start": 26.55,
+    "end": 26.59,
+    "word": " come",
+    "prob": 0.86
+   },
+   {
+    "start": 26.59,
+    "end": 26.69,
+    "word": " on,",
+    "prob": 0.99
+   },
+   {
+    "start": 27.17,
+    "end": 28.15,
+    "word": " first",
+    "prob": 0.6
+   },
+   {
+    "start": 28.15,
+    "end": 28.61,
+    "word": " person",
+    "prob": 0.83
+   },
+   {
+    "start": 28.61,
+    "end": 28.87,
+    "word": " 2",
+    "prob": 0.07
+   },
+   {
+    "start": 28.87,
+    "end": 29.35,
+    "word": " unreal,",
+    "prob": 0.46
+   },
+   {
+    "start": 30.15,
+    "end": 31.71,
+    "word": " first",
+    "prob": 0.92
+   },
+   {
+    "start": 31.71,
+    "end": 32.11,
+    "word": " person",
+    "prob": 0.99
+   },
+   {
+    "start": 32.11,
+    "end": 32.27,
+    "word": " 2",
+    "prob": 0.8
+   },
+   {
+    "start": 32.27,
+    "end": 32.59,
+    "word": " unreal!",
+    "prob": 1.0
+   }
+  ]
+ }
+]

@@ -1,0 +1,380 @@
+[
+ {
+  "start": 2.06,
+  "end": 3.88,
+  "text": "Yeah, Nodarch, back, back, back, back, back.",
+  "words": [
+   {
+    "start": 2.06,
+    "end": 2.52,
+    "word": " Yeah,",
+    "prob": 0.05
+   },
+   {
+    "start": 2.52,
+    "end": 2.52,
+    "word": " Nodarch,",
+    "prob": 0.01
+   },
+   {
+    "start": 2.52,
+    "end": 2.52,
+    "word": " back,",
+    "prob": 0.0
+   },
+   {
+    "start": 2.64,
+    "end": 2.78,
+    "word": " back,",
+    "prob": 0.7
+   },
+   {
+    "start": 3.04,
+    "end": 3.54,
+    "word": " back,",
+    "prob": 0.86
+   },
+   {
+    "start": 3.54,
+    "end": 3.88,
+    "word": " back,",
+    "prob": 0.88
+   },
+   {
+    "start": 3.88,
+    "end": 3.88,
+    "word": " back.",
+    "prob": 0.92
+   }
+  ]
+ },
+ {
+  "start": 3.88,
+  "end": 4.8,
+  "text": "Alright. Motherfucker!",
+  "words": [
+   {
+    "start": 3.88,
+    "end": 4.08,
+    "word": " Alright.",
+    "prob": 0.02
+   },
+   {
+    "start": 4.58,
+    "end": 4.8,
+    "word": " Motherfucker!",
+    "prob": 0.67
+   }
+  ]
+ },
+ {
+  "start": 5.76,
+  "end": 6.36,
+  "text": "What are her?",
+  "words": [
+   {
+    "start": 5.76,
+    "end": 6.16,
+    "word": " What",
+    "prob": 0.05
+   },
+   {
+    "start": 6.16,
+    "end": 6.26,
+    "word": " are",
+    "prob": 0.24
+   },
+   {
+    "start": 6.26,
+    "end": 6.36,
+    "word": " her?",
+    "prob": 0.07
+   }
+  ]
+ },
+ {
+  "start": 7.0,
+  "end": 8.5,
+  "text": "Yeah, I don't think she'll hurt a lot of it.",
+  "words": [
+   {
+    "start": 7.0,
+    "end": 7.4,
+    "word": " Yeah,",
+    "prob": 0.73
+   },
+   {
+    "start": 7.52,
+    "end": 7.54,
+    "word": " I",
+    "prob": 0.19
+   },
+   {
+    "start": 7.54,
+    "end": 7.58,
+    "word": " don't",
+    "prob": 0.9
+   },
+   {
+    "start": 7.58,
+    "end": 7.68,
+    "word": " think",
+    "prob": 0.8
+   },
+   {
+    "start": 7.68,
+    "end": 8.14,
+    "word": " she'll",
+    "prob": 0.18
+   },
+   {
+    "start": 8.14,
+    "end": 8.14,
+    "word": " hurt",
+    "prob": 0.06
+   },
+   {
+    "start": 8.14,
+    "end": 8.26,
+    "word": " a",
+    "prob": 0.24
+   },
+   {
+    "start": 8.26,
+    "end": 8.32,
+    "word": " lot",
+    "prob": 0.92
+   },
+   {
+    "start": 8.32,
+    "end": 8.36,
+    "word": " of",
+    "prob": 0.08
+   },
+   {
+    "start": 8.36,
+    "end": 8.5,
+    "word": " it.",
+    "prob": 0.34
+   }
+  ]
+ },
+ {
+  "start": 9.46,
+  "end": 13.28,
+  "text": "That's, that's a lot.",
+  "words": [
+   {
+    "start": 9.46,
+    "end": 9.68,
+    "word": " That's,",
+    "prob": 0.4
+   },
+   {
+    "start": 9.7,
+    "end": 10.24,
+    "word": " that's",
+    "prob": 0.56
+   },
+   {
+    "start": 13.0,
+    "end": 13.0,
+    "word": " a",
+    "prob": 0.34
+   },
+   {
+    "start": 13.0,
+    "end": 13.28,
+    "word": " lot.",
+    "prob": 0.89
+   }
+  ]
+ },
+ {
+  "start": 13.94,
+  "end": 15.08,
+  "text": "Give him a team draft.",
+  "words": [
+   {
+    "start": 13.94,
+    "end": 14.16,
+    "word": " Give",
+    "prob": 0.2
+   },
+   {
+    "start": 14.16,
+    "end": 14.28,
+    "word": " him",
+    "prob": 0.29
+   },
+   {
+    "start": 14.28,
+    "end": 14.3,
+    "word": " a",
+    "prob": 0.74
+   },
+   {
+    "start": 14.3,
+    "end": 14.88,
+    "word": " team",
+    "prob": 0.73
+   },
+   {
+    "start": 14.88,
+    "end": 15.08,
+    "word": " draft.",
+    "prob": 0.64
+   }
+  ]
+ },
+ {
+  "start": 16.28,
+  "end": 16.9,
+  "text": "To play with her?",
+  "words": [
+   {
+    "start": 16.28,
+    "end": 16.5,
+    "word": " To",
+    "prob": 0.02
+   },
+   {
+    "start": 16.5,
+    "end": 16.66,
+    "word": " play",
+    "prob": 0.68
+   },
+   {
+    "start": 16.66,
+    "end": 16.82,
+    "word": " with",
+    "prob": 0.21
+   },
+   {
+    "start": 16.82,
+    "end": 16.9,
+    "word": " her?",
+    "prob": 0.55
+   }
+  ]
+ },
+ {
+  "start": 17.42,
+  "end": 17.82,
+  "text": "Not on the Bay.",
+  "words": [
+   {
+    "start": 17.42,
+    "end": 17.54,
+    "word": " Not",
+    "prob": 0.16
+   },
+   {
+    "start": 17.54,
+    "end": 17.64,
+    "word": " on",
+    "prob": 0.01
+   },
+   {
+    "start": 17.64,
+    "end": 17.7,
+    "word": " the",
+    "prob": 0.27
+   },
+   {
+    "start": 17.7,
+    "end": 17.82,
+    "word": " Bay.",
+    "prob": 0.05
+   }
+  ]
+ },
+ {
+  "start": 19.12,
+  "end": 19.82,
+  "text": "Unsulf sneakier pride.",
+  "words": [
+   {
+    "start": 19.12,
+    "end": 19.26,
+    "word": " Unsulf",
+    "prob": 0.37
+   },
+   {
+    "start": 19.26,
+    "end": 19.64,
+    "word": " sneakier",
+    "prob": 0.08
+   },
+   {
+    "start": 19.64,
+    "end": 19.82,
+    "word": " pride.",
+    "prob": 0.47
+   }
+  ]
+ },
+ {
+  "start": 20.76,
+  "end": 21.22,
+  "text": "Oh, yes, Callethyr.",
+  "words": [
+   {
+    "start": 20.76,
+    "end": 20.76,
+    "word": " Oh,",
+    "prob": 0.08
+   },
+   {
+    "start": 20.82,
+    "end": 20.88,
+    "word": " yes,",
+    "prob": 0.49
+   },
+   {
+    "start": 21.02,
+    "end": 21.22,
+    "word": " Callethyr.",
+    "prob": 0.02
+   }
+  ]
+ },
+ {
+  "start": 22.08,
+  "end": 22.48,
+  "text": "No.",
+  "words": [
+   {
+    "start": 22.08,
+    "end": 22.48,
+    "word": " No.",
+    "prob": 0.65
+   }
+  ]
+ },
+ {
+  "start": 22.64,
+  "end": 23.9,
+  "text": "No, it's not.",
+  "words": [
+   {
+    "start": 22.64,
+    "end": 22.64,
+    "word": " No,",
+    "prob": 0.56
+   },
+   {
+    "start": 23.5,
+    "end": 23.5,
+    "word": " it's",
+    "prob": 0.48
+   },
+   {
+    "start": 23.5,
+    "end": 23.9,
+    "word": " not.",
+    "prob": 0.54
+   }
+  ]
+ }
+]

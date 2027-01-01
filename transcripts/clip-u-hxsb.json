@@ -1,0 +1,339 @@
+[
+ {
+  "start": 0.59,
+  "end": 12.85,
+  "text": "Amazing. That guy should be my first shot, 30, I'm a 50 touch. 23 on the other hand, I'm already on the other hand, we're already on the other hand, we're already on the other hand, we're already on the other hand, we're already on the other hand, we're going to pull myself through there.",
+  "words": [
+   {
+    "start": 0.59,
+    "end": 1.07,
+    "word": " Amazing.",
+    "prob": 0.0
+   },
+   {
+    "start": 1.07,
+    "end": 1.07,
+    "word": " That",
+    "prob": 0.02
+   },
+   {
+    "start": 1.07,
+    "end": 1.07,
+    "word": " guy",
+    "prob": 0.02
+   },
+   {
+    "start": 1.07,
+    "end": 1.07,
+    "word": " should",
+    "prob": 0.0
+   },
+   {
+    "start": 1.07,
+    "end": 1.07,
+    "word": " be",
+    "prob": 0.3
+   },
+   {
+    "start": 1.07,
+    "end": 1.07,
+    "word": " my",
+    "prob": 0.0
+   },
+   {
+    "start": 1.07,
+    "end": 1.17,
+    "word": " first",
+    "prob": 0.05
+   },
+   {
+    "start": 1.17,
+    "end": 1.39,
+    "word": " shot,",
+    "prob": 0.28
+   },
+   {
+    "start": 1.77,
+    "end": 1.99,
+    "word": " 30,",
+    "prob": 0.05
+   },
+   {
+    "start": 2.53,
+    "end": 2.67,
+    "word": " I'm",
+    "prob": 0.69
+   },
+   {
+    "start": 2.67,
+    "end": 2.75,
+    "word": " a",
+    "prob": 0.13
+   },
+   {
+    "start": 2.75,
+    "end": 2.89,
+    "word": " 50",
+    "prob": 0.31
+   },
+   {
+    "start": 2.89,
+    "end": 3.15,
+    "word": " touch.",
+    "prob": 0.05
+   },
+   {
+    "start": 3.93,
+    "end": 4.45,
+    "word": " 23",
+    "prob": 0.17
+   },
+   {
+    "start": 4.45,
+    "end": 4.71,
+    "word": " on",
+    "prob": 0.68
+   },
+   {
+    "start": 4.71,
+    "end": 4.77,
+    "word": " the",
+    "prob": 0.8
+   },
+   {
+    "start": 4.77,
+    "end": 4.77,
+    "word": " other",
+    "prob": 0.45
+   },
+   {
+    "start": 4.77,
+    "end": 4.77,
+    "word": " hand,",
+    "prob": 0.14
+   },
+   {
+    "start": 5.21,
+    "end": 5.21,
+    "word": " I'm",
+    "prob": 0.4
+   },
+   {
+    "start": 5.21,
+    "end": 5.21,
+    "word": " already",
+    "prob": 0.14
+   },
+   {
+    "start": 5.21,
+    "end": 5.21,
+    "word": " on",
+    "prob": 0.05
+   },
+   {
+    "start": 5.21,
+    "end": 5.21,
+    "word": " the",
+    "prob": 0.69
+   },
+   {
+    "start": 5.21,
+    "end": 5.21,
+    "word": " other",
+    "prob": 0.87
+   },
+   {
+    "start": 5.21,
+    "end": 5.21,
+    "word": " hand,",
+    "prob": 0.97
+   },
+   {
+    "start": 5.21,
+    "end": 5.21,
+    "word": " we're",
+    "prob": 0.43
+   },
+   {
+    "start": 5.21,
+    "end": 5.29,
+    "word": " already",
+    "prob": 0.14
+   },
+   {
+    "start": 5.29,
+    "end": 5.59,
+    "word": " on",
+    "prob": 0.74
+   },
+   {
+    "start": 5.59,
+    "end": 6.05,
+    "word": " the",
+    "prob": 0.72
+   },
+   {
+    "start": 6.05,
+    "end": 6.11,
+    "word": " other",
+    "prob": 0.86
+   },
+   {
+    "start": 6.11,
+    "end": 6.11,
+    "word": " hand,",
+    "prob": 0.98
+   },
+   {
+    "start": 6.27,
+    "end": 6.87,
+    "word": " we're",
+    "prob": 0.75
+   },
+   {
+    "start": 6.87,
+    "end": 6.87,
+    "word": " already",
+    "prob": 0.39
+   },
+   {
+    "start": 6.87,
+    "end": 6.87,
+    "word": " on",
+    "prob": 0.86
+   },
+   {
+    "start": 6.87,
+    "end": 6.87,
+    "word": " the",
+    "prob": 0.82
+   },
+   {
+    "start": 6.87,
+    "end": 6.87,
+    "word": " other",
+    "prob": 0.9
+   },
+   {
+    "start": 6.87,
+    "end": 7.01,
+    "word": " hand,",
+    "prob": 0.99
+   },
+   {
+    "start": 7.51,
+    "end": 7.51,
+    "word": " we're",
+    "prob": 0.82
+   },
+   {
+    "start": 7.51,
+    "end": 7.51,
+    "word": " already",
+    "prob": 0.68
+   },
+   {
+    "start": 7.51,
+    "end": 7.51,
+    "word": " on",
+    "prob": 0.94
+   },
+   {
+    "start": 7.51,
+    "end": 7.51,
+    "word": " the",
+    "prob": 0.94
+   },
+   {
+    "start": 7.51,
+    "end": 7.51,
+    "word": " other",
+    "prob": 0.95
+   },
+   {
+    "start": 7.51,
+    "end": 7.51,
+    "word": " hand,",
+    "prob": 0.99
+   },
+   {
+    "start": 9.19,
+    "end": 9.19,
+    "word": " we're",
+    "prob": 0.88
+   },
+   {
+    "start": 9.19,
+    "end": 9.25,
+    "word": " already",
+    "prob": 0.84
+   },
+   {
+    "start": 9.25,
+    "end": 9.25,
+    "word": " on",
+    "prob": 0.96
+   },
+   {
+    "start": 9.25,
+    "end": 9.25,
+    "word": " the",
+    "prob": 0.95
+   },
+   {
+    "start": 9.25,
+    "end": 9.25,
+    "word": " other",
+    "prob": 0.97
+   },
+   {
+    "start": 9.25,
+    "end": 10.43,
+    "word": " hand,",
+    "prob": 0.99
+   },
+   {
+    "start": 11.45,
+    "end": 11.53,
+    "word": " we're",
+    "prob": 0.92
+   },
+   {
+    "start": 11.53,
+    "end": 11.53,
+    "word": " going",
+    "prob": 0.02
+   },
+   {
+    "start": 11.53,
+    "end": 11.61,
+    "word": " to",
+    "prob": 0.92
+   },
+   {
+    "start": 11.61,
+    "end": 11.71,
+    "word": " pull",
+    "prob": 0.0
+   },
+   {
+    "start": 11.71,
+    "end": 11.85,
+    "word": " myself",
+    "prob": 0.09
+   },
+   {
+    "start": 11.85,
+    "end": 12.19,
+    "word": " through",
+    "prob": 0.01
+   },
+   {
+    "start": 12.19,
+    "end": 12.85,
+    "word": " there.",
+    "prob": 0.01
+   }
+  ]
+ }
+]

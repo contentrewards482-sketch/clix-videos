@@ -1,0 +1,1111 @@
+[
+ {
+  "start": 0.43,
+  "end": 3.19,
+  "text": "Like, yo, how are you in IGL?",
+  "words": [
+   {
+    "start": 0.43,
+    "end": 0.93,
+    "word": " Like,",
+    "prob": 0.89
+   },
+   {
+    "start": 1.03,
+    "end": 1.31,
+    "word": " yo,",
+    "prob": 0.66
+   },
+   {
+    "start": 1.91,
+    "end": 2.19,
+    "word": " how",
+    "prob": 0.83
+   },
+   {
+    "start": 2.19,
+    "end": 2.39,
+    "word": " are",
+    "prob": 0.81
+   },
+   {
+    "start": 2.39,
+    "end": 2.45,
+    "word": " you",
+    "prob": 0.96
+   },
+   {
+    "start": 2.45,
+    "end": 2.57,
+    "word": " in",
+    "prob": 0.36
+   },
+   {
+    "start": 2.57,
+    "end": 3.19,
+    "word": " IGL?",
+    "prob": 0.42
+   }
+  ]
+ },
+ {
+  "start": 4.25,
+  "end": 5.25,
+  "text": "Bro, are you real?",
+  "words": [
+   {
+    "start": 4.25,
+    "end": 4.57,
+    "word": " Bro,",
+    "prob": 0.34
+   },
+   {
+    "start": 4.81,
+    "end": 4.89,
+    "word": " are",
+    "prob": 0.58
+   },
+   {
+    "start": 4.89,
+    "end": 5.09,
+    "word": " you",
+    "prob": 0.84
+   },
+   {
+    "start": 5.09,
+    "end": 5.25,
+    "word": " real?",
+    "prob": 0.42
+   }
+  ]
+ },
+ {
+  "start": 5.69,
+  "end": 6.47,
+  "text": "No, I am real.",
+  "words": [
+   {
+    "start": 5.69,
+    "end": 5.79,
+    "word": " No,",
+    "prob": 0.18
+   },
+   {
+    "start": 5.87,
+    "end": 5.97,
+    "word": " I",
+    "prob": 0.94
+   },
+   {
+    "start": 5.97,
+    "end": 6.19,
+    "word": " am",
+    "prob": 0.73
+   },
+   {
+    "start": 6.19,
+    "end": 6.47,
+    "word": " real.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 6.73,
+  "end": 8.69,
+  "text": "Why are we going in between a fucking staircase?",
+  "words": [
+   {
+    "start": 6.73,
+    "end": 6.99,
+    "word": " Why",
+    "prob": 0.97
+   },
+   {
+    "start": 6.99,
+    "end": 7.15,
+    "word": " are",
+    "prob": 0.95
+   },
+   {
+    "start": 7.15,
+    "end": 7.23,
+    "word": " we",
+    "prob": 0.99
+   },
+   {
+    "start": 7.23,
+    "end": 7.41,
+    "word": " going",
+    "prob": 1.0
+   },
+   {
+    "start": 7.41,
+    "end": 7.67,
+    "word": " in",
+    "prob": 1.0
+   },
+   {
+    "start": 7.67,
+    "end": 7.93,
+    "word": " between",
+    "prob": 0.96
+   },
+   {
+    "start": 7.93,
+    "end": 8.09,
+    "word": " a",
+    "prob": 0.94
+   },
+   {
+    "start": 8.09,
+    "end": 8.33,
+    "word": " fucking",
+    "prob": 0.96
+   },
+   {
+    "start": 8.33,
+    "end": 8.69,
+    "word": " staircase?",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 9.85,
+  "end": 11.37,
+  "text": "What do you mean, we have bunkers and bubbles?",
+  "words": [
+   {
+    "start": 9.85,
+    "end": 10.11,
+    "word": " What",
+    "prob": 0.81
+   },
+   {
+    "start": 10.11,
+    "end": 10.15,
+    "word": " do",
+    "prob": 0.99
+   },
+   {
+    "start": 10.15,
+    "end": 10.21,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 10.21,
+    "end": 10.31,
+    "word": " mean,",
+    "prob": 1.0
+   },
+   {
+    "start": 10.31,
+    "end": 10.43,
+    "word": " we",
+    "prob": 0.99
+   },
+   {
+    "start": 10.43,
+    "end": 10.57,
+    "word": " have",
+    "prob": 1.0
+   },
+   {
+    "start": 10.57,
+    "end": 10.95,
+    "word": " bunkers",
+    "prob": 0.98
+   },
+   {
+    "start": 10.95,
+    "end": 11.11,
+    "word": " and",
+    "prob": 0.89
+   },
+   {
+    "start": 11.11,
+    "end": 11.37,
+    "word": " bubbles?",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "start": 11.95,
+  "end": 13.35,
+  "text": "Yeah, clearly, it doesn't work.",
+  "words": [
+   {
+    "start": 11.95,
+    "end": 12.13,
+    "word": " Yeah,",
+    "prob": 0.45
+   },
+   {
+    "start": 12.15,
+    "end": 12.57,
+    "word": " clearly,",
+    "prob": 0.01
+   },
+   {
+    "start": 12.79,
+    "end": 12.79,
+    "word": " it",
+    "prob": 0.16
+   },
+   {
+    "start": 12.79,
+    "end": 13.05,
+    "word": " doesn't",
+    "prob": 0.52
+   },
+   {
+    "start": 13.05,
+    "end": 13.35,
+    "word": " work.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 13.51,
+  "end": 13.81,
+  "text": "We're dead.",
+  "words": [
+   {
+    "start": 13.51,
+    "end": 13.51,
+    "word": " We're",
+    "prob": 0.84
+   },
+   {
+    "start": 13.51,
+    "end": 13.81,
+    "word": " dead.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 14.59,
+  "end": 16.03,
+  "text": "Bro, you throw a bunker or a bubble.",
+  "words": [
+   {
+    "start": 14.59,
+    "end": 14.81,
+    "word": " Bro,",
+    "prob": 0.18
+   },
+   {
+    "start": 14.91,
+    "end": 15.11,
+    "word": " you",
+    "prob": 0.93
+   },
+   {
+    "start": 15.11,
+    "end": 15.19,
+    "word": " throw",
+    "prob": 0.5
+   },
+   {
+    "start": 15.19,
+    "end": 15.33,
+    "word": " a",
+    "prob": 0.93
+   },
+   {
+    "start": 15.33,
+    "end": 15.57,
+    "word": " bunker",
+    "prob": 0.98
+   },
+   {
+    "start": 15.57,
+    "end": 15.75,
+    "word": " or",
+    "prob": 0.25
+   },
+   {
+    "start": 15.75,
+    "end": 15.75,
+    "word": " a",
+    "prob": 0.89
+   },
+   {
+    "start": 15.75,
+    "end": 16.03,
+    "word": " bubble.",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "start": 16.19,
+  "end": 16.47,
+  "text": "You're a maniac.",
+  "words": [
+   {
+    "start": 16.19,
+    "end": 16.21,
+    "word": " You're",
+    "prob": 0.94
+   },
+   {
+    "start": 16.21,
+    "end": 16.33,
+    "word": " a",
+    "prob": 0.04
+   },
+   {
+    "start": 16.33,
+    "end": 16.47,
+    "word": " maniac.",
+    "prob": 0.01
+   }
+  ]
+ },
+ {
+  "start": 16.75,
+  "end": 17.69,
+  "text": "So let's just say...",
+  "words": [
+   {
+    "start": 16.75,
+    "end": 16.91,
+    "word": " So",
+    "prob": 0.35
+   },
+   {
+    "start": 16.91,
+    "end": 16.99,
+    "word": " let's",
+    "prob": 0.84
+   },
+   {
+    "start": 16.99,
+    "end": 17.15,
+    "word": " just",
+    "prob": 0.96
+   },
+   {
+    "start": 17.15,
+    "end": 17.69,
+    "word": " say...",
+    "prob": 0.47
+   }
+  ]
+ },
+ {
+  "start": 17.69,
+  "end": 18.43,
+  "text": "No, don't mess.",
+  "words": [
+   {
+    "start": 17.69,
+    "end": 17.85,
+    "word": " No,",
+    "prob": 0.53
+   },
+   {
+    "start": 18.01,
+    "end": 18.37,
+    "word": " don't",
+    "prob": 0.93
+   },
+   {
+    "start": 18.37,
+    "end": 18.43,
+    "word": " mess.",
+    "prob": 0.43
+   }
+  ]
+ },
+ {
+  "start": 18.65,
+  "end": 21.97,
+  "text": "Why don't we just land under the kids that land on the roof?",
+  "words": [
+   {
+    "start": 18.65,
+    "end": 18.73,
+    "word": " Why",
+    "prob": 0.9
+   },
+   {
+    "start": 18.73,
+    "end": 18.83,
+    "word": " don't",
+    "prob": 1.0
+   },
+   {
+    "start": 18.83,
+    "end": 18.91,
+    "word": " we",
+    "prob": 0.99
+   },
+   {
+    "start": 18.91,
+    "end": 19.07,
+    "word": " just",
+    "prob": 0.98
+   },
+   {
+    "start": 19.07,
+    "end": 19.31,
+    "word": " land",
+    "prob": 0.99
+   },
+   {
+    "start": 19.31,
+    "end": 19.93,
+    "word": " under",
+    "prob": 0.99
+   },
+   {
+    "start": 19.93,
+    "end": 20.19,
+    "word": " the",
+    "prob": 0.97
+   },
+   {
+    "start": 20.19,
+    "end": 20.45,
+    "word": " kids",
+    "prob": 0.99
+   },
+   {
+    "start": 20.45,
+    "end": 20.69,
+    "word": " that",
+    "prob": 0.96
+   },
+   {
+    "start": 20.69,
+    "end": 21.45,
+    "word": " land",
+    "prob": 0.86
+   },
+   {
+    "start": 21.45,
+    "end": 21.65,
+    "word": " on",
+    "prob": 0.99
+   },
+   {
+    "start": 21.65,
+    "end": 21.75,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 21.75,
+    "end": 21.97,
+    "word": " roof?",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 22.47,
+  "end": 23.01,
+  "text": "Like, in the building?",
+  "words": [
+   {
+    "start": 22.47,
+    "end": 22.49,
+    "word": " Like,",
+    "prob": 0.7
+   },
+   {
+    "start": 22.57,
+    "end": 22.69,
+    "word": " in",
+    "prob": 0.99
+   },
+   {
+    "start": 22.69,
+    "end": 22.81,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 22.81,
+    "end": 23.01,
+    "word": " building?",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 23.01,
+  "end": 24.11,
+  "text": "Well, what if we have to go regardless?",
+  "words": [
+   {
+    "start": 23.01,
+    "end": 23.15,
+    "word": " Well,",
+    "prob": 0.2
+   },
+   {
+    "start": 23.23,
+    "end": 23.25,
+    "word": " what",
+    "prob": 0.55
+   },
+   {
+    "start": 23.25,
+    "end": 23.33,
+    "word": " if",
+    "prob": 0.38
+   },
+   {
+    "start": 23.33,
+    "end": 23.45,
+    "word": " we",
+    "prob": 0.73
+   },
+   {
+    "start": 23.45,
+    "end": 23.55,
+    "word": " have",
+    "prob": 0.95
+   },
+   {
+    "start": 23.55,
+    "end": 23.69,
+    "word": " to",
+    "prob": 0.98
+   },
+   {
+    "start": 23.69,
+    "end": 23.91,
+    "word": " go",
+    "prob": 0.99
+   },
+   {
+    "start": 23.91,
+    "end": 24.11,
+    "word": " regardless?",
+    "prob": 0.81
+   }
+  ]
+ },
+ {
+  "start": 24.51,
+  "end": 24.75,
+  "text": "What does it matter?",
+  "words": [
+   {
+    "start": 24.51,
+    "end": 24.51,
+    "word": " What",
+    "prob": 0.98
+   },
+   {
+    "start": 24.51,
+    "end": 24.59,
+    "word": " does",
+    "prob": 0.91
+   },
+   {
+    "start": 24.59,
+    "end": 24.67,
+    "word": " it",
+    "prob": 0.98
+   },
+   {
+    "start": 24.67,
+    "end": 24.75,
+    "word": " matter?",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 24.97,
+  "end": 25.93,
+  "text": "Why do we want to be close to a team?",
+  "words": [
+   {
+    "start": 24.97,
+    "end": 25.01,
+    "word": " Why",
+    "prob": 0.63
+   },
+   {
+    "start": 25.01,
+    "end": 25.09,
+    "word": " do",
+    "prob": 0.45
+   },
+   {
+    "start": 25.09,
+    "end": 25.15,
+    "word": " we",
+    "prob": 0.95
+   },
+   {
+    "start": 25.15,
+    "end": 25.21,
+    "word": " want",
+    "prob": 0.84
+   },
+   {
+    "start": 25.21,
+    "end": 25.27,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 25.27,
+    "end": 25.35,
+    "word": " be",
+    "prob": 0.98
+   },
+   {
+    "start": 25.35,
+    "end": 25.51,
+    "word": " close",
+    "prob": 1.0
+   },
+   {
+    "start": 25.51,
+    "end": 25.73,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 25.73,
+    "end": 25.81,
+    "word": " a",
+    "prob": 0.57
+   },
+   {
+    "start": 25.81,
+    "end": 25.93,
+    "word": " team?",
+    "prob": 0.11
+   }
+  ]
+ },
+ {
+  "start": 26.21,
+  "end": 28.25,
+  "text": "Because why waste a bunker when we could use the building LOS?",
+  "words": [
+   {
+    "start": 26.21,
+    "end": 26.29,
+    "word": " Because",
+    "prob": 0.82
+   },
+   {
+    "start": 26.29,
+    "end": 26.49,
+    "word": " why",
+    "prob": 0.93
+   },
+   {
+    "start": 26.49,
+    "end": 26.65,
+    "word": " waste",
+    "prob": 0.82
+   },
+   {
+    "start": 26.65,
+    "end": 26.83,
+    "word": " a",
+    "prob": 0.9
+   },
+   {
+    "start": 26.83,
+    "end": 27.01,
+    "word": " bunker",
+    "prob": 1.0
+   },
+   {
+    "start": 27.01,
+    "end": 27.23,
+    "word": " when",
+    "prob": 0.93
+   },
+   {
+    "start": 27.23,
+    "end": 27.35,
+    "word": " we",
+    "prob": 0.98
+   },
+   {
+    "start": 27.35,
+    "end": 27.43,
+    "word": " could",
+    "prob": 0.68
+   },
+   {
+    "start": 27.43,
+    "end": 27.55,
+    "word": " use",
+    "prob": 0.99
+   },
+   {
+    "start": 27.55,
+    "end": 27.69,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 27.69,
+    "end": 27.93,
+    "word": " building",
+    "prob": 0.98
+   },
+   {
+    "start": 27.93,
+    "end": 28.25,
+    "word": " LOS?",
+    "prob": 0.4
+   }
+  ]
+ },
+ {
+  "start": 28.75,
+  "end": 30.05,
+  "text": "Instead of being in the middle of a staircase?",
+  "words": [
+   {
+    "start": 28.75,
+    "end": 28.87,
+    "word": " Instead",
+    "prob": 0.95
+   },
+   {
+    "start": 28.87,
+    "end": 28.97,
+    "word": " of",
+    "prob": 0.99
+   },
+   {
+    "start": 28.97,
+    "end": 29.15,
+    "word": " being",
+    "prob": 0.78
+   },
+   {
+    "start": 29.15,
+    "end": 29.55,
+    "word": " in",
+    "prob": 0.89
+   },
+   {
+    "start": 29.55,
+    "end": 29.69,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 29.69,
+    "end": 29.79,
+    "word": " middle",
+    "prob": 0.62
+   },
+   {
+    "start": 29.79,
+    "end": 29.85,
+    "word": " of",
+    "prob": 0.72
+   },
+   {
+    "start": 29.85,
+    "end": 29.93,
+    "word": " a",
+    "prob": 0.41
+   },
+   {
+    "start": 29.93,
+    "end": 30.05,
+    "word": " staircase?",
+    "prob": 0.6
+   }
+  ]
+ },
+ {
+  "start": 30.05,
+  "end": 30.95,
+  "text": "You're making a rotate harder.",
+  "words": [
+   {
+    "start": 30.05,
+    "end": 30.05,
+    "word": " You're",
+    "prob": 0.31
+   },
+   {
+    "start": 30.05,
+    "end": 30.19,
+    "word": " making",
+    "prob": 0.56
+   },
+   {
+    "start": 30.19,
+    "end": 30.33,
+    "word": " a",
+    "prob": 0.39
+   },
+   {
+    "start": 30.33,
+    "end": 30.57,
+    "word": " rotate",
+    "prob": 0.6
+   },
+   {
+    "start": 30.57,
+    "end": 30.95,
+    "word": " harder.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 31.31,
+  "end": 32.25,
+  "text": "No, what's why?",
+  "words": [
+   {
+    "start": 31.31,
+    "end": 31.63,
+    "word": " No,",
+    "prob": 0.68
+   },
+   {
+    "start": 31.87,
+    "end": 32.11,
+    "word": " what's",
+    "prob": 0.75
+   },
+   {
+    "start": 32.11,
+    "end": 32.25,
+    "word": " why?",
+    "prob": 0.94
+   }
+  ]
+ },
+ {
+  "start": 32.51,
+  "end": 33.17,
+  "text": "There's a team on us.",
+  "words": [
+   {
+    "start": 32.51,
+    "end": 32.59,
+    "word": " There's",
+    "prob": 0.63
+   },
+   {
+    "start": 32.59,
+    "end": 32.65,
+    "word": " a",
+    "prob": 0.94
+   },
+   {
+    "start": 32.65,
+    "end": 32.81,
+    "word": " team",
+    "prob": 0.94
+   },
+   {
+    "start": 32.81,
+    "end": 32.99,
+    "word": " on",
+    "prob": 0.98
+   },
+   {
+    "start": 32.99,
+    "end": 33.17,
+    "word": " us.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "start": 33.41,
+  "end": 37.17,
+  "text": "We could just sit there and throw a fucking thing when the other team has to go before us.",
+  "words": [
+   {
+    "start": 33.41,
+    "end": 33.47,
+    "word": " We",
+    "prob": 0.99
+   },
+   {
+    "start": 33.47,
+    "end": 33.57,
+    "word": " could",
+    "prob": 0.81
+   },
+   {
+    "start": 33.57,
+    "end": 33.69,
+    "word": " just",
+    "prob": 0.67
+   },
+   {
+    "start": 33.69,
+    "end": 34.19,
+    "word": " sit",
+    "prob": 0.23
+   },
+   {
+    "start": 34.19,
+    "end": 34.47,
+    "word": " there",
+    "prob": 0.99
+   },
+   {
+    "start": 34.47,
+    "end": 34.57,
+    "word": " and",
+    "prob": 0.8
+   },
+   {
+    "start": 34.57,
+    "end": 34.79,
+    "word": " throw",
+    "prob": 0.73
+   },
+   {
+    "start": 34.79,
+    "end": 35.25,
+    "word": " a",
+    "prob": 0.98
+   },
+   {
+    "start": 35.25,
+    "end": 35.57,
+    "word": " fucking",
+    "prob": 0.97
+   },
+   {
+    "start": 35.57,
+    "end": 35.79,
+    "word": " thing",
+    "prob": 1.0
+   },
+   {
+    "start": 35.79,
+    "end": 35.93,
+    "word": " when",
+    "prob": 0.96
+   },
+   {
+    "start": 35.93,
+    "end": 36.03,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 36.03,
+    "end": 36.09,
+    "word": " other",
+    "prob": 0.99
+   },
+   {
+    "start": 36.09,
+    "end": 36.21,
+    "word": " team",
+    "prob": 0.98
+   },
+   {
+    "start": 36.21,
+    "end": 36.29,
+    "word": " has",
+    "prob": 0.97
+   },
+   {
+    "start": 36.29,
+    "end": 36.45,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 36.45,
+    "end": 36.61,
+    "word": " go",
+    "prob": 1.0
+   },
+   {
+    "start": 36.61,
+    "end": 36.85,
+    "word": " before",
+    "prob": 1.0
+   },
+   {
+    "start": 36.85,
+    "end": 37.17,
+    "word": " us.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 37.39,
+  "end": 37.99,
+  "text": "And we have no one on our f...",
+  "words": [
+   {
+    "start": 37.39,
+    "end": 37.41,
+    "word": " And",
+    "prob": 0.96
+   },
+   {
+    "start": 37.41,
+    "end": 37.49,
+    "word": " we",
+    "prob": 0.99
+   },
+   {
+    "start": 37.49,
+    "end": 37.57,
+    "word": " have",
+    "prob": 0.97
+   },
+   {
+    "start": 37.57,
+    "end": 37.69,
+    "word": " no",
+    "prob": 0.99
+   },
+   {
+    "start": 37.69,
+    "end": 37.81,
+    "word": " one",
+    "prob": 0.97
+   },
+   {
+    "start": 37.81,
+    "end": 37.87,
+    "word": " on",
+    "prob": 0.87
+   },
+   {
+    "start": 37.87,
+    "end": 37.99,
+    "word": " our",
+    "prob": 0.62
+   },
+   {
+    "start": 37.99,
+    "end": 37.99,
+    "word": " f...",
+    "prob": 0.06
+   }
+  ]
+ }
+]
