@@ -1,0 +1,489 @@
+[
+ {
+  "start": 0.4,
+  "end": 28.44,
+  "text": "It's going, the TikTok chat, this is going to be the most valuable time. This TikTok has gone up. It's going up millions of views an hour. Now think about it. Leah Halton and Zack Kings, their TikToks took years to get to the views they are. This just needs time. Let it cook. I'm going to let all of y'all on TikTok do your thing. And this is going to be the most viral TikTok of all time.",
+  "words": [
+   {
+    "start": 0.4,
+    "end": 0.96,
+    "word": " It's",
+    "prob": 0.97
+   },
+   {
+    "start": 0.96,
+    "end": 1.18,
+    "word": " going,",
+    "prob": 0.99
+   },
+   {
+    "start": 1.18,
+    "end": 1.56,
+    "word": " the",
+    "prob": 0.55
+   },
+   {
+    "start": 1.56,
+    "end": 2.34,
+    "word": " TikTok",
+    "prob": 0.86
+   },
+   {
+    "start": 2.34,
+    "end": 2.54,
+    "word": " chat,",
+    "prob": 0.8
+   },
+   {
+    "start": 2.74,
+    "end": 2.94,
+    "word": " this",
+    "prob": 0.84
+   },
+   {
+    "start": 2.94,
+    "end": 3.06,
+    "word": " is",
+    "prob": 0.95
+   },
+   {
+    "start": 3.06,
+    "end": 3.12,
+    "word": " going",
+    "prob": 0.37
+   },
+   {
+    "start": 3.12,
+    "end": 3.2,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 3.2,
+    "end": 3.26,
+    "word": " be",
+    "prob": 0.99
+   },
+   {
+    "start": 3.26,
+    "end": 3.34,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 3.34,
+    "end": 3.5,
+    "word": " most",
+    "prob": 0.99
+   },
+   {
+    "start": 3.5,
+    "end": 3.62,
+    "word": " valuable",
+    "prob": 0.04
+   },
+   {
+    "start": 3.62,
+    "end": 4.24,
+    "word": " time.",
+    "prob": 0.73
+   },
+   {
+    "start": 4.64,
+    "end": 4.92,
+    "word": " This",
+    "prob": 0.92
+   },
+   {
+    "start": 4.92,
+    "end": 5.46,
+    "word": " TikTok",
+    "prob": 0.98
+   },
+   {
+    "start": 5.46,
+    "end": 6.4,
+    "word": " has",
+    "prob": 0.96
+   },
+   {
+    "start": 6.4,
+    "end": 6.82,
+    "word": " gone",
+    "prob": 1.0
+   },
+   {
+    "start": 6.82,
+    "end": 7.28,
+    "word": " up.",
+    "prob": 1.0
+   },
+   {
+    "start": 7.86,
+    "end": 8.22,
+    "word": " It's",
+    "prob": 1.0
+   },
+   {
+    "start": 8.22,
+    "end": 8.36,
+    "word": " going",
+    "prob": 1.0
+   },
+   {
+    "start": 8.36,
+    "end": 8.58,
+    "word": " up",
+    "prob": 0.71
+   },
+   {
+    "start": 8.58,
+    "end": 8.88,
+    "word": " millions",
+    "prob": 0.97
+   },
+   {
+    "start": 8.88,
+    "end": 9.32,
+    "word": " of",
+    "prob": 1.0
+   },
+   {
+    "start": 9.32,
+    "end": 9.58,
+    "word": " views",
+    "prob": 1.0
+   },
+   {
+    "start": 9.58,
+    "end": 9.76,
+    "word": " an",
+    "prob": 0.99
+   },
+   {
+    "start": 9.76,
+    "end": 9.96,
+    "word": " hour.",
+    "prob": 1.0
+   },
+   {
+    "start": 11.26,
+    "end": 11.46,
+    "word": " Now",
+    "prob": 0.99
+   },
+   {
+    "start": 11.46,
+    "end": 11.64,
+    "word": " think",
+    "prob": 0.77
+   },
+   {
+    "start": 11.64,
+    "end": 11.9,
+    "word": " about",
+    "prob": 1.0
+   },
+   {
+    "start": 11.9,
+    "end": 12.04,
+    "word": " it.",
+    "prob": 0.99
+   },
+   {
+    "start": 12.78,
+    "end": 12.9,
+    "word": " Leah",
+    "prob": 0.52
+   },
+   {
+    "start": 12.9,
+    "end": 13.38,
+    "word": " Halton",
+    "prob": 0.79
+   },
+   {
+    "start": 13.38,
+    "end": 13.52,
+    "word": " and",
+    "prob": 0.99
+   },
+   {
+    "start": 13.52,
+    "end": 13.7,
+    "word": " Zack",
+    "prob": 0.4
+   },
+   {
+    "start": 13.7,
+    "end": 14.02,
+    "word": " Kings,",
+    "prob": 0.67
+   },
+   {
+    "start": 14.24,
+    "end": 14.38,
+    "word": " their",
+    "prob": 0.82
+   },
+   {
+    "start": 14.38,
+    "end": 15.08,
+    "word": " TikToks",
+    "prob": 0.89
+   },
+   {
+    "start": 15.08,
+    "end": 15.24,
+    "word": " took",
+    "prob": 0.54
+   },
+   {
+    "start": 15.24,
+    "end": 15.64,
+    "word": " years",
+    "prob": 1.0
+   },
+   {
+    "start": 15.64,
+    "end": 16.28,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 16.28,
+    "end": 16.5,
+    "word": " get",
+    "prob": 1.0
+   },
+   {
+    "start": 16.5,
+    "end": 16.68,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 16.68,
+    "end": 16.8,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 16.8,
+    "end": 17.02,
+    "word": " views",
+    "prob": 1.0
+   },
+   {
+    "start": 17.02,
+    "end": 17.3,
+    "word": " they",
+    "prob": 0.97
+   },
+   {
+    "start": 17.3,
+    "end": 17.56,
+    "word": " are.",
+    "prob": 0.99
+   },
+   {
+    "start": 18.62,
+    "end": 18.96,
+    "word": " This",
+    "prob": 0.99
+   },
+   {
+    "start": 18.96,
+    "end": 19.28,
+    "word": " just",
+    "prob": 0.99
+   },
+   {
+    "start": 19.28,
+    "end": 19.56,
+    "word": " needs",
+    "prob": 0.99
+   },
+   {
+    "start": 19.56,
+    "end": 20.02,
+    "word": " time.",
+    "prob": 1.0
+   },
+   {
+    "start": 20.58,
+    "end": 20.58,
+    "word": " Let",
+    "prob": 0.99
+   },
+   {
+    "start": 20.58,
+    "end": 20.7,
+    "word": " it",
+    "prob": 1.0
+   },
+   {
+    "start": 20.7,
+    "end": 20.96,
+    "word": " cook.",
+    "prob": 1.0
+   },
+   {
+    "start": 21.96,
+    "end": 22.0,
+    "word": " I'm",
+    "prob": 0.74
+   },
+   {
+    "start": 22.0,
+    "end": 22.12,
+    "word": " going",
+    "prob": 0.73
+   },
+   {
+    "start": 22.12,
+    "end": 22.14,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 22.14,
+    "end": 22.28,
+    "word": " let",
+    "prob": 0.99
+   },
+   {
+    "start": 22.28,
+    "end": 23.0,
+    "word": " all",
+    "prob": 0.68
+   },
+   {
+    "start": 23.0,
+    "end": 23.18,
+    "word": " of",
+    "prob": 0.73
+   },
+   {
+    "start": 23.18,
+    "end": 23.28,
+    "word": " y",
+    "prob": 0.85
+   },
+   {
+    "start": 23.28,
+    "end": 23.4,
+    "word": "'all",
+    "prob": 1.0
+   },
+   {
+    "start": 23.4,
+    "end": 23.58,
+    "word": " on",
+    "prob": 0.97
+   },
+   {
+    "start": 23.58,
+    "end": 24.0,
+    "word": " TikTok",
+    "prob": 0.99
+   },
+   {
+    "start": 24.0,
+    "end": 24.26,
+    "word": " do",
+    "prob": 0.98
+   },
+   {
+    "start": 24.26,
+    "end": 24.42,
+    "word": " your",
+    "prob": 1.0
+   },
+   {
+    "start": 24.42,
+    "end": 24.7,
+    "word": " thing.",
+    "prob": 0.82
+   },
+   {
+    "start": 25.26,
+    "end": 25.32,
+    "word": " And",
+    "prob": 0.87
+   },
+   {
+    "start": 25.32,
+    "end": 25.64,
+    "word": " this",
+    "prob": 0.99
+   },
+   {
+    "start": 25.64,
+    "end": 25.86,
+    "word": " is",
+    "prob": 1.0
+   },
+   {
+    "start": 25.86,
+    "end": 26.2,
+    "word": " going",
+    "prob": 1.0
+   },
+   {
+    "start": 26.2,
+    "end": 26.44,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 26.44,
+    "end": 26.58,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 26.58,
+    "end": 26.68,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 26.68,
+    "end": 26.92,
+    "word": " most",
+    "prob": 0.99
+   },
+   {
+    "start": 26.92,
+    "end": 27.36,
+    "word": " viral",
+    "prob": 0.99
+   },
+   {
+    "start": 27.36,
+    "end": 27.9,
+    "word": " TikTok",
+    "prob": 0.99
+   },
+   {
+    "start": 27.9,
+    "end": 28.1,
+    "word": " of",
+    "prob": 1.0
+   },
+   {
+    "start": 28.1,
+    "end": 28.18,
+    "word": " all",
+    "prob": 1.0
+   },
+   {
+    "start": 28.18,
+    "end": 28.44,
+    "word": " time.",
+    "prob": 1.0
+   }
+  ]
+ }
+]

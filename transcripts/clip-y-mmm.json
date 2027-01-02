@@ -1,0 +1,592 @@
+[
+ {
+  "start": 0.0,
+  "end": 35.08,
+  "text": "last night before I got off stream, I said that I predict my TikTok will be at 5 million views by the time I go live tomorrow. It is at 17.5 million. It is at 17.5 million views. Guys, I think, here's what you guys don't understand. The other people's TikToks, like, like Zack,",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.24,
+    "word": " last",
+    "prob": 0.39
+   },
+   {
+    "start": 0.24,
+    "end": 0.64,
+    "word": " night",
+    "prob": 0.96
+   },
+   {
+    "start": 0.64,
+    "end": 1.4,
+    "word": " before",
+    "prob": 0.72
+   },
+   {
+    "start": 1.4,
+    "end": 1.94,
+    "word": " I",
+    "prob": 0.77
+   },
+   {
+    "start": 1.94,
+    "end": 2.12,
+    "word": " got",
+    "prob": 0.97
+   },
+   {
+    "start": 2.12,
+    "end": 2.3,
+    "word": " off",
+    "prob": 0.97
+   },
+   {
+    "start": 2.3,
+    "end": 2.6,
+    "word": " stream,",
+    "prob": 0.57
+   },
+   {
+    "start": 3.46,
+    "end": 3.66,
+    "word": " I",
+    "prob": 0.94
+   },
+   {
+    "start": 3.66,
+    "end": 4.12,
+    "word": " said",
+    "prob": 0.97
+   },
+   {
+    "start": 4.12,
+    "end": 5.42,
+    "word": " that",
+    "prob": 0.84
+   },
+   {
+    "start": 5.42,
+    "end": 5.74,
+    "word": " I",
+    "prob": 0.96
+   },
+   {
+    "start": 5.74,
+    "end": 6.24,
+    "word": " predict",
+    "prob": 0.95
+   },
+   {
+    "start": 6.24,
+    "end": 7.06,
+    "word": " my",
+    "prob": 0.94
+   },
+   {
+    "start": 7.06,
+    "end": 7.76,
+    "word": " TikTok",
+    "prob": 0.73
+   },
+   {
+    "start": 7.76,
+    "end": 8.62,
+    "word": " will",
+    "prob": 0.95
+   },
+   {
+    "start": 8.62,
+    "end": 8.86,
+    "word": " be",
+    "prob": 0.99
+   },
+   {
+    "start": 8.86,
+    "end": 9.0,
+    "word": " at",
+    "prob": 0.96
+   },
+   {
+    "start": 9.0,
+    "end": 9.56,
+    "word": " 5",
+    "prob": 0.87
+   },
+   {
+    "start": 9.56,
+    "end": 9.92,
+    "word": " million",
+    "prob": 0.89
+   },
+   {
+    "start": 9.92,
+    "end": 10.42,
+    "word": " views",
+    "prob": 0.99
+   },
+   {
+    "start": 10.42,
+    "end": 11.24,
+    "word": " by",
+    "prob": 0.86
+   },
+   {
+    "start": 11.24,
+    "end": 11.42,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 11.42,
+    "end": 11.68,
+    "word": " time",
+    "prob": 1.0
+   },
+   {
+    "start": 11.68,
+    "end": 11.88,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 11.88,
+    "end": 12.02,
+    "word": " go",
+    "prob": 0.98
+   },
+   {
+    "start": 12.02,
+    "end": 12.26,
+    "word": " live",
+    "prob": 0.98
+   },
+   {
+    "start": 12.26,
+    "end": 12.56,
+    "word": " tomorrow.",
+    "prob": 0.96
+   },
+   {
+    "start": 15.51,
+    "end": 15.81,
+    "word": " It",
+    "prob": 0.98
+   },
+   {
+    "start": 15.81,
+    "end": 15.99,
+    "word": " is",
+    "prob": 0.99
+   },
+   {
+    "start": 15.99,
+    "end": 16.27,
+    "word": " at",
+    "prob": 0.99
+   },
+   {
+    "start": 16.27,
+    "end": 17.09,
+    "word": " 17",
+    "prob": 0.96
+   },
+   {
+    "start": 17.09,
+    "end": 19.09,
+    "word": ".5",
+    "prob": 0.97
+   },
+   {
+    "start": 19.09,
+    "end": 19.47,
+    "word": " million.",
+    "prob": 0.97
+   },
+   {
+    "start": 22.01,
+    "end": 22.53,
+    "word": " It",
+    "prob": 0.98
+   },
+   {
+    "start": 22.53,
+    "end": 22.69,
+    "word": " is",
+    "prob": 1.0
+   },
+   {
+    "start": 22.69,
+    "end": 22.91,
+    "word": " at",
+    "prob": 0.99
+   },
+   {
+    "start": 22.91,
+    "end": 23.67,
+    "word": " 17",
+    "prob": 0.99
+   },
+   {
+    "start": 23.67,
+    "end": 25.51,
+    "word": ".5",
+    "prob": 0.99
+   },
+   {
+    "start": 25.51,
+    "end": 25.93,
+    "word": " million",
+    "prob": 0.99
+   },
+   {
+    "start": 25.93,
+    "end": 26.49,
+    "word": " views.",
+    "prob": 0.99
+   },
+   {
+    "start": 28.92,
+    "end": 29.24,
+    "word": " Guys,",
+    "prob": 0.96
+   },
+   {
+    "start": 29.72,
+    "end": 30.12,
+    "word": " I",
+    "prob": 0.95
+   },
+   {
+    "start": 30.12,
+    "end": 30.62,
+    "word": " think,",
+    "prob": 1.0
+   },
+   {
+    "start": 30.96,
+    "end": 31.26,
+    "word": " here's",
+    "prob": 0.97
+   },
+   {
+    "start": 31.26,
+    "end": 31.4,
+    "word": " what",
+    "prob": 0.98
+   },
+   {
+    "start": 31.4,
+    "end": 31.4,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 31.4,
+    "end": 31.5,
+    "word": " guys",
+    "prob": 0.97
+   },
+   {
+    "start": 31.5,
+    "end": 31.62,
+    "word": " don't",
+    "prob": 0.62
+   },
+   {
+    "start": 31.62,
+    "end": 31.92,
+    "word": " understand.",
+    "prob": 0.99
+   },
+   {
+    "start": 32.48,
+    "end": 32.74,
+    "word": " The",
+    "prob": 0.99
+   },
+   {
+    "start": 32.74,
+    "end": 33.08,
+    "word": " other",
+    "prob": 1.0
+   },
+   {
+    "start": 33.08,
+    "end": 33.6,
+    "word": " people's",
+    "prob": 0.96
+   },
+   {
+    "start": 33.6,
+    "end": 34.28,
+    "word": " TikToks,",
+    "prob": 0.84
+   },
+   {
+    "start": 34.44,
+    "end": 34.46,
+    "word": " like,",
+    "prob": 0.99
+   },
+   {
+    "start": 34.6,
+    "end": 34.86,
+    "word": " like",
+    "prob": 0.89
+   },
+   {
+    "start": 34.86,
+    "end": 35.08,
+    "word": " Zack,",
+    "prob": 0.28
+   }
+  ]
+ },
+ {
+  "start": 35.08,
+  "end": 55.34,
+  "text": "Nat King's TikTok, he posted it in 2019. So it racked up 2.5 billion views over 8 years. This TikTok is on pace to break the record in 131 days. So, by 2028, I will have the TikTok record.",
+  "words": [
+   {
+    "start": 35.08,
+    "end": 35.2,
+    "word": " Nat",
+    "prob": 0.03
+   },
+   {
+    "start": 35.2,
+    "end": 35.6,
+    "word": " King's",
+    "prob": 0.82
+   },
+   {
+    "start": 35.6,
+    "end": 36.02,
+    "word": " TikTok,",
+    "prob": 0.86
+   },
+   {
+    "start": 36.58,
+    "end": 36.84,
+    "word": " he",
+    "prob": 0.98
+   },
+   {
+    "start": 36.84,
+    "end": 37.12,
+    "word": " posted",
+    "prob": 1.0
+   },
+   {
+    "start": 37.12,
+    "end": 37.36,
+    "word": " it",
+    "prob": 0.97
+   },
+   {
+    "start": 37.36,
+    "end": 37.46,
+    "word": " in",
+    "prob": 0.99
+   },
+   {
+    "start": 37.46,
+    "end": 38.14,
+    "word": " 2019.",
+    "prob": 1.0
+   },
+   {
+    "start": 38.98,
+    "end": 39.0,
+    "word": " So",
+    "prob": 0.97
+   },
+   {
+    "start": 39.0,
+    "end": 39.24,
+    "word": " it",
+    "prob": 0.88
+   },
+   {
+    "start": 39.24,
+    "end": 39.52,
+    "word": " racked",
+    "prob": 0.98
+   },
+   {
+    "start": 39.52,
+    "end": 39.9,
+    "word": " up",
+    "prob": 1.0
+   },
+   {
+    "start": 39.9,
+    "end": 40.68,
+    "word": " 2",
+    "prob": 0.97
+   },
+   {
+    "start": 40.68,
+    "end": 41.38,
+    "word": ".5",
+    "prob": 0.99
+   },
+   {
+    "start": 41.38,
+    "end": 41.7,
+    "word": " billion",
+    "prob": 0.88
+   },
+   {
+    "start": 41.7,
+    "end": 42.12,
+    "word": " views",
+    "prob": 1.0
+   },
+   {
+    "start": 42.12,
+    "end": 42.66,
+    "word": " over",
+    "prob": 0.97
+   },
+   {
+    "start": 42.66,
+    "end": 42.98,
+    "word": " 8",
+    "prob": 0.49
+   },
+   {
+    "start": 42.98,
+    "end": 43.38,
+    "word": " years.",
+    "prob": 0.99
+   },
+   {
+    "start": 44.4,
+    "end": 44.68,
+    "word": " This",
+    "prob": 0.99
+   },
+   {
+    "start": 44.68,
+    "end": 45.28,
+    "word": " TikTok",
+    "prob": 0.98
+   },
+   {
+    "start": 45.28,
+    "end": 45.48,
+    "word": " is",
+    "prob": 0.99
+   },
+   {
+    "start": 45.48,
+    "end": 45.62,
+    "word": " on",
+    "prob": 0.99
+   },
+   {
+    "start": 45.62,
+    "end": 45.92,
+    "word": " pace",
+    "prob": 0.99
+   },
+   {
+    "start": 45.92,
+    "end": 46.56,
+    "word": " to",
+    "prob": 0.97
+   },
+   {
+    "start": 46.56,
+    "end": 46.96,
+    "word": " break",
+    "prob": 0.98
+   },
+   {
+    "start": 46.96,
+    "end": 47.28,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 47.28,
+    "end": 47.64,
+    "word": " record",
+    "prob": 1.0
+   },
+   {
+    "start": 47.64,
+    "end": 47.92,
+    "word": " in",
+    "prob": 0.99
+   },
+   {
+    "start": 47.92,
+    "end": 48.68,
+    "word": " 131",
+    "prob": 0.98
+   },
+   {
+    "start": 48.68,
+    "end": 49.54,
+    "word": " days.",
+    "prob": 1.0
+   },
+   {
+    "start": 50.54,
+    "end": 50.6,
+    "word": " So,",
+    "prob": 0.97
+   },
+   {
+    "start": 50.92,
+    "end": 51.22,
+    "word": " by",
+    "prob": 0.64
+   },
+   {
+    "start": 51.22,
+    "end": 52.94,
+    "word": " 2028,",
+    "prob": 0.84
+   },
+   {
+    "start": 53.72,
+    "end": 54.06,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 54.06,
+    "end": 54.26,
+    "word": " will",
+    "prob": 0.99
+   },
+   {
+    "start": 54.26,
+    "end": 54.44,
+    "word": " have",
+    "prob": 1.0
+   },
+   {
+    "start": 54.44,
+    "end": 54.58,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 54.58,
+    "end": 55.06,
+    "word": " TikTok",
+    "prob": 0.99
+   },
+   {
+    "start": 55.06,
+    "end": 55.34,
+    "word": " record.",
+    "prob": 0.98
+   }
+  ]
+ }
+]

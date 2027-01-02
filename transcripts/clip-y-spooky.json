@@ -1,0 +1,129 @@
+[
+ {
+  "start": 0.0,
+  "end": 25.26,
+  "text": "player, and she never saw, and his name is Darryl, and then I go live and someone named Darryl randomly",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.0,
+    "word": " player,",
+    "prob": 0.0
+   },
+   {
+    "start": 1.32,
+    "end": 1.7,
+    "word": " and",
+    "prob": 0.86
+   },
+   {
+    "start": 1.7,
+    "end": 2.3,
+    "word": " she",
+    "prob": 0.46
+   },
+   {
+    "start": 2.3,
+    "end": 2.46,
+    "word": " never",
+    "prob": 0.95
+   },
+   {
+    "start": 2.46,
+    "end": 3.26,
+    "word": " saw,",
+    "prob": 0.7
+   },
+   {
+    "start": 3.8,
+    "end": 4.42,
+    "word": " and",
+    "prob": 0.96
+   },
+   {
+    "start": 4.42,
+    "end": 4.62,
+    "word": " his",
+    "prob": 0.93
+   },
+   {
+    "start": 4.62,
+    "end": 4.98,
+    "word": " name",
+    "prob": 0.99
+   },
+   {
+    "start": 4.98,
+    "end": 5.12,
+    "word": " is",
+    "prob": 0.97
+   },
+   {
+    "start": 5.12,
+    "end": 5.62,
+    "word": " Darryl,",
+    "prob": 0.72
+   },
+   {
+    "start": 14.27,
+    "end": 14.37,
+    "word": " and",
+    "prob": 0.95
+   },
+   {
+    "start": 14.37,
+    "end": 14.51,
+    "word": " then",
+    "prob": 0.93
+   },
+   {
+    "start": 14.51,
+    "end": 14.65,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 14.65,
+    "end": 14.87,
+    "word": " go",
+    "prob": 0.9
+   },
+   {
+    "start": 14.87,
+    "end": 15.35,
+    "word": " live",
+    "prob": 0.99
+   },
+   {
+    "start": 15.35,
+    "end": 16.17,
+    "word": " and",
+    "prob": 0.65
+   },
+   {
+    "start": 16.17,
+    "end": 16.43,
+    "word": " someone",
+    "prob": 0.95
+   },
+   {
+    "start": 16.43,
+    "end": 16.83,
+    "word": " named",
+    "prob": 0.97
+   },
+   {
+    "start": 16.83,
+    "end": 24.01,
+    "word": " Darryl",
+    "prob": 0.97
+   },
+   {
+    "start": 25.26,
+    "end": 25.26,
+    "word": " randomly",
+    "prob": 0.96
+   }
+  ]
+ }
+]

@@ -1,0 +1,231 @@
+[
+ {
+  "start": 0.0,
+  "end": 24.06,
+  "text": "fight before I got off-stream, I said that I predict my TikTok will be at 5 million views by the time I go live tomorrow. It is at 17.5 million. It is at 17.5",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.22,
+    "word": " fight",
+    "prob": 0.01
+   },
+   {
+    "start": 0.22,
+    "end": 1.08,
+    "word": " before",
+    "prob": 0.8
+   },
+   {
+    "start": 1.08,
+    "end": 1.36,
+    "word": " I",
+    "prob": 0.95
+   },
+   {
+    "start": 1.36,
+    "end": 1.52,
+    "word": " got",
+    "prob": 0.97
+   },
+   {
+    "start": 1.52,
+    "end": 1.72,
+    "word": " off",
+    "prob": 0.98
+   },
+   {
+    "start": 1.72,
+    "end": 2.0,
+    "word": "-stream,",
+    "prob": 0.58
+   },
+   {
+    "start": 2.8,
+    "end": 3.1,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 3.1,
+    "end": 3.54,
+    "word": " said",
+    "prob": 0.99
+   },
+   {
+    "start": 3.54,
+    "end": 4.84,
+    "word": " that",
+    "prob": 0.92
+   },
+   {
+    "start": 4.84,
+    "end": 5.16,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 5.16,
+    "end": 5.66,
+    "word": " predict",
+    "prob": 0.97
+   },
+   {
+    "start": 5.66,
+    "end": 6.48,
+    "word": " my",
+    "prob": 0.96
+   },
+   {
+    "start": 6.48,
+    "end": 7.2,
+    "word": " TikTok",
+    "prob": 0.72
+   },
+   {
+    "start": 7.2,
+    "end": 8.04,
+    "word": " will",
+    "prob": 0.97
+   },
+   {
+    "start": 8.04,
+    "end": 8.28,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 8.28,
+    "end": 8.42,
+    "word": " at",
+    "prob": 0.96
+   },
+   {
+    "start": 8.42,
+    "end": 8.96,
+    "word": " 5",
+    "prob": 0.85
+   },
+   {
+    "start": 8.96,
+    "end": 9.38,
+    "word": " million",
+    "prob": 0.93
+   },
+   {
+    "start": 9.38,
+    "end": 9.82,
+    "word": " views",
+    "prob": 0.99
+   },
+   {
+    "start": 9.82,
+    "end": 10.66,
+    "word": " by",
+    "prob": 0.94
+   },
+   {
+    "start": 10.66,
+    "end": 10.84,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 10.84,
+    "end": 11.1,
+    "word": " time",
+    "prob": 1.0
+   },
+   {
+    "start": 11.1,
+    "end": 11.3,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 11.3,
+    "end": 11.44,
+    "word": " go",
+    "prob": 0.98
+   },
+   {
+    "start": 11.44,
+    "end": 11.68,
+    "word": " live",
+    "prob": 0.99
+   },
+   {
+    "start": 11.68,
+    "end": 11.98,
+    "word": " tomorrow.",
+    "prob": 0.99
+   },
+   {
+    "start": 14.82,
+    "end": 15.22,
+    "word": " It",
+    "prob": 0.99
+   },
+   {
+    "start": 15.22,
+    "end": 15.38,
+    "word": " is",
+    "prob": 0.99
+   },
+   {
+    "start": 15.38,
+    "end": 15.68,
+    "word": " at",
+    "prob": 0.99
+   },
+   {
+    "start": 15.68,
+    "end": 16.52,
+    "word": " 17",
+    "prob": 0.94
+   },
+   {
+    "start": 16.52,
+    "end": 18.48,
+    "word": ".5",
+    "prob": 0.98
+   },
+   {
+    "start": 18.48,
+    "end": 18.98,
+    "word": " million.",
+    "prob": 0.98
+   },
+   {
+    "start": 21.3,
+    "end": 21.96,
+    "word": " It",
+    "prob": 0.99
+   },
+   {
+    "start": 21.96,
+    "end": 22.1,
+    "word": " is",
+    "prob": 1.0
+   },
+   {
+    "start": 22.1,
+    "end": 22.34,
+    "word": " at",
+    "prob": 0.99
+   },
+   {
+    "start": 22.34,
+    "end": 23.16,
+    "word": " 17",
+    "prob": 0.99
+   },
+   {
+    "start": 23.16,
+    "end": 24.06,
+    "word": ".5",
+    "prob": 0.63
+   }
+  ]
+ }
+]

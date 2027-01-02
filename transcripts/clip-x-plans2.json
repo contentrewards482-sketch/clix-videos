@@ -1,0 +1,568 @@
+[
+ {
+  "start": 0.0,
+  "end": 29.68,
+  "text": "something like that. So me and Marlin are going to be gaming tomorrow night after the IRL stream with Yugi. And then tonight I was thinking maybe, maybe just maybe we'll see what time it is how I'm feeling. Maybe we do one hit, one death equals one hit high Fortnite. I was thinking about doing high Fortnite tonight. I don't know. I got to see if I'm in the mood to smoke, but I do have an entire bucket, like a little like a bucket of, of, of doing.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.22,
+    "word": " something",
+    "prob": 0.26
+   },
+   {
+    "start": 0.22,
+    "end": 0.46,
+    "word": " like",
+    "prob": 0.98
+   },
+   {
+    "start": 0.46,
+    "end": 0.68,
+    "word": " that.",
+    "prob": 0.99
+   },
+   {
+    "start": 1.08,
+    "end": 1.14,
+    "word": " So",
+    "prob": 0.92
+   },
+   {
+    "start": 1.14,
+    "end": 1.28,
+    "word": " me",
+    "prob": 0.92
+   },
+   {
+    "start": 1.28,
+    "end": 1.42,
+    "word": " and",
+    "prob": 0.99
+   },
+   {
+    "start": 1.42,
+    "end": 1.72,
+    "word": " Marlin",
+    "prob": 0.72
+   },
+   {
+    "start": 1.72,
+    "end": 1.84,
+    "word": " are",
+    "prob": 0.92
+   },
+   {
+    "start": 1.84,
+    "end": 1.9,
+    "word": " going",
+    "prob": 0.5
+   },
+   {
+    "start": 1.9,
+    "end": 1.96,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 1.96,
+    "end": 2.08,
+    "word": " be",
+    "prob": 0.99
+   },
+   {
+    "start": 2.08,
+    "end": 2.32,
+    "word": " gaming",
+    "prob": 0.99
+   },
+   {
+    "start": 2.32,
+    "end": 2.72,
+    "word": " tomorrow",
+    "prob": 0.99
+   },
+   {
+    "start": 2.72,
+    "end": 3.12,
+    "word": " night",
+    "prob": 0.99
+   },
+   {
+    "start": 3.12,
+    "end": 3.6,
+    "word": " after",
+    "prob": 0.97
+   },
+   {
+    "start": 3.6,
+    "end": 3.76,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 3.76,
+    "end": 4.1,
+    "word": " IRL",
+    "prob": 0.88
+   },
+   {
+    "start": 4.1,
+    "end": 4.38,
+    "word": " stream",
+    "prob": 0.95
+   },
+   {
+    "start": 4.38,
+    "end": 4.52,
+    "word": " with",
+    "prob": 0.99
+   },
+   {
+    "start": 4.52,
+    "end": 4.94,
+    "word": " Yugi.",
+    "prob": 0.76
+   },
+   {
+    "start": 5.52,
+    "end": 5.64,
+    "word": " And",
+    "prob": 0.95
+   },
+   {
+    "start": 5.64,
+    "end": 5.86,
+    "word": " then",
+    "prob": 0.99
+   },
+   {
+    "start": 5.86,
+    "end": 7.28,
+    "word": " tonight",
+    "prob": 0.66
+   },
+   {
+    "start": 7.28,
+    "end": 7.86,
+    "word": " I",
+    "prob": 0.65
+   },
+   {
+    "start": 7.86,
+    "end": 8.0,
+    "word": " was",
+    "prob": 1.0
+   },
+   {
+    "start": 8.0,
+    "end": 8.44,
+    "word": " thinking",
+    "prob": 0.98
+   },
+   {
+    "start": 8.44,
+    "end": 9.9,
+    "word": " maybe,",
+    "prob": 0.76
+   },
+   {
+    "start": 10.44,
+    "end": 10.92,
+    "word": " maybe",
+    "prob": 0.94
+   },
+   {
+    "start": 10.92,
+    "end": 11.24,
+    "word": " just",
+    "prob": 0.84
+   },
+   {
+    "start": 11.24,
+    "end": 11.54,
+    "word": " maybe",
+    "prob": 0.99
+   },
+   {
+    "start": 11.54,
+    "end": 12.08,
+    "word": " we'll",
+    "prob": 0.96
+   },
+   {
+    "start": 12.08,
+    "end": 12.34,
+    "word": " see",
+    "prob": 1.0
+   },
+   {
+    "start": 12.34,
+    "end": 12.82,
+    "word": " what",
+    "prob": 0.99
+   },
+   {
+    "start": 12.82,
+    "end": 13.1,
+    "word": " time",
+    "prob": 1.0
+   },
+   {
+    "start": 13.1,
+    "end": 13.26,
+    "word": " it",
+    "prob": 1.0
+   },
+   {
+    "start": 13.26,
+    "end": 13.4,
+    "word": " is",
+    "prob": 1.0
+   },
+   {
+    "start": 13.4,
+    "end": 13.58,
+    "word": " how",
+    "prob": 0.41
+   },
+   {
+    "start": 13.58,
+    "end": 13.76,
+    "word": " I'm",
+    "prob": 0.99
+   },
+   {
+    "start": 13.76,
+    "end": 14.02,
+    "word": " feeling.",
+    "prob": 1.0
+   },
+   {
+    "start": 14.4,
+    "end": 14.84,
+    "word": " Maybe",
+    "prob": 1.0
+   },
+   {
+    "start": 14.84,
+    "end": 15.12,
+    "word": " we",
+    "prob": 0.99
+   },
+   {
+    "start": 15.12,
+    "end": 15.34,
+    "word": " do",
+    "prob": 0.99
+   },
+   {
+    "start": 15.34,
+    "end": 16.4,
+    "word": " one",
+    "prob": 0.83
+   },
+   {
+    "start": 16.4,
+    "end": 16.72,
+    "word": " hit,",
+    "prob": 0.91
+   },
+   {
+    "start": 16.72,
+    "end": 17.26,
+    "word": " one",
+    "prob": 0.95
+   },
+   {
+    "start": 17.26,
+    "end": 17.5,
+    "word": " death",
+    "prob": 0.53
+   },
+   {
+    "start": 17.5,
+    "end": 17.86,
+    "word": " equals",
+    "prob": 0.98
+   },
+   {
+    "start": 17.86,
+    "end": 18.16,
+    "word": " one",
+    "prob": 0.97
+   },
+   {
+    "start": 18.16,
+    "end": 18.46,
+    "word": " hit",
+    "prob": 0.99
+   },
+   {
+    "start": 18.46,
+    "end": 18.72,
+    "word": " high",
+    "prob": 0.84
+   },
+   {
+    "start": 18.72,
+    "end": 19.18,
+    "word": " Fortnite.",
+    "prob": 0.79
+   },
+   {
+    "start": 19.9,
+    "end": 20.34,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 20.34,
+    "end": 20.44,
+    "word": " was",
+    "prob": 1.0
+   },
+   {
+    "start": 20.44,
+    "end": 20.66,
+    "word": " thinking",
+    "prob": 0.99
+   },
+   {
+    "start": 20.66,
+    "end": 20.94,
+    "word": " about",
+    "prob": 1.0
+   },
+   {
+    "start": 20.94,
+    "end": 21.08,
+    "word": " doing",
+    "prob": 0.99
+   },
+   {
+    "start": 21.08,
+    "end": 21.28,
+    "word": " high",
+    "prob": 0.97
+   },
+   {
+    "start": 21.28,
+    "end": 21.68,
+    "word": " Fortnite",
+    "prob": 0.99
+   },
+   {
+    "start": 21.68,
+    "end": 21.84,
+    "word": " tonight.",
+    "prob": 0.98
+   },
+   {
+    "start": 22.06,
+    "end": 22.08,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 22.08,
+    "end": 22.18,
+    "word": " don't",
+    "prob": 0.98
+   },
+   {
+    "start": 22.18,
+    "end": 22.36,
+    "word": " know.",
+    "prob": 1.0
+   },
+   {
+    "start": 23.68,
+    "end": 24.12,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 24.12,
+    "end": 24.22,
+    "word": " got",
+    "prob": 0.68
+   },
+   {
+    "start": 24.22,
+    "end": 24.34,
+    "word": " to",
+    "prob": 0.98
+   },
+   {
+    "start": 24.34,
+    "end": 24.46,
+    "word": " see",
+    "prob": 0.99
+   },
+   {
+    "start": 24.46,
+    "end": 24.56,
+    "word": " if",
+    "prob": 0.86
+   },
+   {
+    "start": 24.56,
+    "end": 24.64,
+    "word": " I'm",
+    "prob": 0.91
+   },
+   {
+    "start": 24.64,
+    "end": 24.72,
+    "word": " in",
+    "prob": 0.74
+   },
+   {
+    "start": 24.72,
+    "end": 24.84,
+    "word": " the",
+    "prob": 0.93
+   },
+   {
+    "start": 24.84,
+    "end": 24.94,
+    "word": " mood",
+    "prob": 0.99
+   },
+   {
+    "start": 24.94,
+    "end": 25.08,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 25.08,
+    "end": 25.28,
+    "word": " smoke,",
+    "prob": 1.0
+   },
+   {
+    "start": 25.38,
+    "end": 25.56,
+    "word": " but",
+    "prob": 1.0
+   },
+   {
+    "start": 25.56,
+    "end": 25.68,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 25.68,
+    "end": 25.86,
+    "word": " do",
+    "prob": 1.0
+   },
+   {
+    "start": 25.86,
+    "end": 26.1,
+    "word": " have",
+    "prob": 1.0
+   },
+   {
+    "start": 26.1,
+    "end": 26.22,
+    "word": " an",
+    "prob": 1.0
+   },
+   {
+    "start": 26.22,
+    "end": 26.56,
+    "word": " entire",
+    "prob": 1.0
+   },
+   {
+    "start": 26.56,
+    "end": 27.44,
+    "word": " bucket,",
+    "prob": 0.98
+   },
+   {
+    "start": 27.74,
+    "end": 27.82,
+    "word": " like",
+    "prob": 0.98
+   },
+   {
+    "start": 27.82,
+    "end": 27.94,
+    "word": " a",
+    "prob": 0.96
+   },
+   {
+    "start": 27.94,
+    "end": 28.08,
+    "word": " little",
+    "prob": 1.0
+   },
+   {
+    "start": 28.08,
+    "end": 28.34,
+    "word": " like",
+    "prob": 0.75
+   },
+   {
+    "start": 28.34,
+    "end": 28.48,
+    "word": " a",
+    "prob": 0.85
+   },
+   {
+    "start": 28.48,
+    "end": 28.76,
+    "word": " bucket",
+    "prob": 1.0
+   },
+   {
+    "start": 28.76,
+    "end": 29.0,
+    "word": " of,",
+    "prob": 0.99
+   },
+   {
+    "start": 29.0,
+    "end": 29.3,
+    "word": " of,",
+    "prob": 0.91
+   },
+   {
+    "start": 29.3,
+    "end": 29.52,
+    "word": " of",
+    "prob": 0.92
+   },
+   {
+    "start": 29.52,
+    "end": 29.68,
+    "word": " doing.",
+    "prob": 0.53
+   }
+  ]
+ },
+ {
+  "start": 29.68,
+  "end": 29.8,
+  "text": "Two weeks.",
+  "words": [
+   {
+    "start": 29.68,
+    "end": 29.68,
+    "word": " Two",
+    "prob": 0.0
+   },
+   {
+    "start": 29.68,
+    "end": 29.8,
+    "word": " weeks.",
+    "prob": 0.95
+   }
+  ]
+ }
+]

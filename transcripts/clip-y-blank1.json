@@ -1,0 +1,598 @@
+[
+ {
+  "start": 0.11,
+  "end": 33.22,
+  "text": "17.5 million. It is at 17.5 million views. Guys, I think here's what you guys understand. The other people's TikToks, like Zach King's TikTok, he posted it in 2019. So it racked up 2.5 billion views over eight years. This TikTok is on pace to break the record in 131 days.",
+  "words": [
+   {
+    "start": 0.11,
+    "end": 0.79,
+    "word": " 17",
+    "prob": 0.51
+   },
+   {
+    "start": 0.79,
+    "end": 2.77,
+    "word": ".5",
+    "prob": 0.94
+   },
+   {
+    "start": 2.77,
+    "end": 3.21,
+    "word": " million.",
+    "prob": 0.81
+   },
+   {
+    "start": 5.61,
+    "end": 6.25,
+    "word": " It",
+    "prob": 0.91
+   },
+   {
+    "start": 6.25,
+    "end": 6.43,
+    "word": " is",
+    "prob": 0.98
+   },
+   {
+    "start": 6.43,
+    "end": 6.57,
+    "word": " at",
+    "prob": 0.98
+   },
+   {
+    "start": 6.57,
+    "end": 7.29,
+    "word": " 17",
+    "prob": 0.98
+   },
+   {
+    "start": 7.29,
+    "end": 9.15,
+    "word": ".5",
+    "prob": 0.99
+   },
+   {
+    "start": 9.15,
+    "end": 9.67,
+    "word": " million",
+    "prob": 0.97
+   },
+   {
+    "start": 9.67,
+    "end": 10.13,
+    "word": " views.",
+    "prob": 0.99
+   },
+   {
+    "start": 12.5,
+    "end": 12.96,
+    "word": " Guys,",
+    "prob": 0.95
+   },
+   {
+    "start": 13.4,
+    "end": 13.84,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 13.84,
+    "end": 14.32,
+    "word": " think",
+    "prob": 0.99
+   },
+   {
+    "start": 14.32,
+    "end": 14.94,
+    "word": " here's",
+    "prob": 0.69
+   },
+   {
+    "start": 14.94,
+    "end": 15.08,
+    "word": " what",
+    "prob": 0.96
+   },
+   {
+    "start": 15.08,
+    "end": 15.08,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 15.08,
+    "end": 15.18,
+    "word": " guys",
+    "prob": 0.97
+   },
+   {
+    "start": 15.18,
+    "end": 15.32,
+    "word": " understand.",
+    "prob": 0.75
+   },
+   {
+    "start": 16.28,
+    "end": 16.44,
+    "word": " The",
+    "prob": 0.98
+   },
+   {
+    "start": 16.44,
+    "end": 16.74,
+    "word": " other",
+    "prob": 1.0
+   },
+   {
+    "start": 16.74,
+    "end": 17.3,
+    "word": " people's",
+    "prob": 0.98
+   },
+   {
+    "start": 17.3,
+    "end": 17.96,
+    "word": " TikToks,",
+    "prob": 0.69
+   },
+   {
+    "start": 18.08,
+    "end": 18.14,
+    "word": " like",
+    "prob": 0.99
+   },
+   {
+    "start": 18.14,
+    "end": 18.72,
+    "word": " Zach",
+    "prob": 0.18
+   },
+   {
+    "start": 18.72,
+    "end": 19.26,
+    "word": " King's",
+    "prob": 0.95
+   },
+   {
+    "start": 19.26,
+    "end": 19.72,
+    "word": " TikTok,",
+    "prob": 0.98
+   },
+   {
+    "start": 20.04,
+    "end": 20.5,
+    "word": " he",
+    "prob": 0.98
+   },
+   {
+    "start": 20.5,
+    "end": 20.78,
+    "word": " posted",
+    "prob": 1.0
+   },
+   {
+    "start": 20.78,
+    "end": 21.04,
+    "word": " it",
+    "prob": 0.98
+   },
+   {
+    "start": 21.04,
+    "end": 21.14,
+    "word": " in",
+    "prob": 0.99
+   },
+   {
+    "start": 21.14,
+    "end": 21.78,
+    "word": " 2019.",
+    "prob": 1.0
+   },
+   {
+    "start": 22.44,
+    "end": 22.7,
+    "word": " So",
+    "prob": 0.98
+   },
+   {
+    "start": 22.7,
+    "end": 22.94,
+    "word": " it",
+    "prob": 0.88
+   },
+   {
+    "start": 22.94,
+    "end": 23.2,
+    "word": " racked",
+    "prob": 0.97
+   },
+   {
+    "start": 23.2,
+    "end": 23.58,
+    "word": " up",
+    "prob": 1.0
+   },
+   {
+    "start": 23.58,
+    "end": 24.38,
+    "word": " 2",
+    "prob": 0.97
+   },
+   {
+    "start": 24.38,
+    "end": 25.08,
+    "word": ".5",
+    "prob": 1.0
+   },
+   {
+    "start": 25.08,
+    "end": 25.38,
+    "word": " billion",
+    "prob": 0.98
+   },
+   {
+    "start": 25.38,
+    "end": 25.86,
+    "word": " views",
+    "prob": 1.0
+   },
+   {
+    "start": 25.86,
+    "end": 26.32,
+    "word": " over",
+    "prob": 0.98
+   },
+   {
+    "start": 26.32,
+    "end": 26.68,
+    "word": " eight",
+    "prob": 0.77
+   },
+   {
+    "start": 26.68,
+    "end": 27.08,
+    "word": " years.",
+    "prob": 1.0
+   },
+   {
+    "start": 27.92,
+    "end": 28.36,
+    "word": " This",
+    "prob": 0.99
+   },
+   {
+    "start": 28.36,
+    "end": 28.92,
+    "word": " TikTok",
+    "prob": 0.98
+   },
+   {
+    "start": 28.92,
+    "end": 29.16,
+    "word": " is",
+    "prob": 1.0
+   },
+   {
+    "start": 29.16,
+    "end": 29.3,
+    "word": " on",
+    "prob": 1.0
+   },
+   {
+    "start": 29.3,
+    "end": 29.58,
+    "word": " pace",
+    "prob": 0.99
+   },
+   {
+    "start": 29.58,
+    "end": 30.24,
+    "word": " to",
+    "prob": 0.96
+   },
+   {
+    "start": 30.24,
+    "end": 30.64,
+    "word": " break",
+    "prob": 1.0
+   },
+   {
+    "start": 30.64,
+    "end": 30.96,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 30.96,
+    "end": 31.26,
+    "word": " record",
+    "prob": 1.0
+   },
+   {
+    "start": 31.26,
+    "end": 31.6,
+    "word": " in",
+    "prob": 0.99
+   },
+   {
+    "start": 31.6,
+    "end": 32.4,
+    "word": " 131",
+    "prob": 0.95
+   },
+   {
+    "start": 32.4,
+    "end": 33.22,
+    "word": " days.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 33.44,
+  "end": 59.2,
+  "text": "So, by 2028, I will have the TikTok record. Darryl, Deb, with the 100 gift, Dan. Lordy, Lord, Lord. Everybody give Darryl strokes in the chat. Everybody give Darryl strokes. Thank you for the fucking 150 gifted Darryl. Thank you so much, bro.",
+  "words": [
+   {
+    "start": 33.44,
+    "end": 34.3,
+    "word": " So,",
+    "prob": 0.61
+   },
+   {
+    "start": 34.5,
+    "end": 34.9,
+    "word": " by",
+    "prob": 0.55
+   },
+   {
+    "start": 34.9,
+    "end": 36.56,
+    "word": " 2028,",
+    "prob": 0.7
+   },
+   {
+    "start": 37.36,
+    "end": 37.74,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 37.74,
+    "end": 37.94,
+    "word": " will",
+    "prob": 0.97
+   },
+   {
+    "start": 37.94,
+    "end": 38.12,
+    "word": " have",
+    "prob": 0.99
+   },
+   {
+    "start": 38.12,
+    "end": 38.28,
+    "word": " the",
+    "prob": 0.98
+   },
+   {
+    "start": 38.28,
+    "end": 38.72,
+    "word": " TikTok",
+    "prob": 0.82
+   },
+   {
+    "start": 38.72,
+    "end": 39.06,
+    "word": " record.",
+    "prob": 0.98
+   },
+   {
+    "start": 42.98,
+    "end": 43.62,
+    "word": " Darryl,",
+    "prob": 0.52
+   },
+   {
+    "start": 43.76,
+    "end": 43.88,
+    "word": " Deb,",
+    "prob": 0.68
+   },
+   {
+    "start": 44.68,
+    "end": 44.72,
+    "word": " with",
+    "prob": 0.95
+   },
+   {
+    "start": 44.72,
+    "end": 44.94,
+    "word": " the",
+    "prob": 0.6
+   },
+   {
+    "start": 44.94,
+    "end": 45.62,
+    "word": " 100",
+    "prob": 0.45
+   },
+   {
+    "start": 45.62,
+    "end": 46.14,
+    "word": " gift,",
+    "prob": 0.68
+   },
+   {
+    "start": 46.44,
+    "end": 46.62,
+    "word": " Dan.",
+    "prob": 0.5
+   },
+   {
+    "start": 47.54,
+    "end": 48.18,
+    "word": " Lordy,",
+    "prob": 0.78
+   },
+   {
+    "start": 48.22,
+    "end": 48.44,
+    "word": " Lord,",
+    "prob": 0.87
+   },
+   {
+    "start": 48.44,
+    "end": 49.0,
+    "word": " Lord.",
+    "prob": 0.93
+   },
+   {
+    "start": 49.2,
+    "end": 49.42,
+    "word": " Everybody",
+    "prob": 0.98
+   },
+   {
+    "start": 49.42,
+    "end": 49.72,
+    "word": " give",
+    "prob": 0.84
+   },
+   {
+    "start": 49.72,
+    "end": 50.12,
+    "word": " Darryl",
+    "prob": 0.95
+   },
+   {
+    "start": 50.12,
+    "end": 50.3,
+    "word": " strokes",
+    "prob": 0.55
+   },
+   {
+    "start": 50.3,
+    "end": 50.6,
+    "word": " in",
+    "prob": 0.82
+   },
+   {
+    "start": 50.6,
+    "end": 50.68,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 50.68,
+    "end": 50.84,
+    "word": " chat.",
+    "prob": 0.99
+   },
+   {
+    "start": 51.44,
+    "end": 51.44,
+    "word": " Everybody",
+    "prob": 0.97
+   },
+   {
+    "start": 51.44,
+    "end": 51.74,
+    "word": " give",
+    "prob": 0.98
+   },
+   {
+    "start": 51.74,
+    "end": 52.14,
+    "word": " Darryl",
+    "prob": 1.0
+   },
+   {
+    "start": 52.14,
+    "end": 52.36,
+    "word": " strokes.",
+    "prob": 0.99
+   },
+   {
+    "start": 53.44,
+    "end": 53.52,
+    "word": " Thank",
+    "prob": 1.0
+   },
+   {
+    "start": 53.52,
+    "end": 53.9,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 53.9,
+    "end": 54.72,
+    "word": " for",
+    "prob": 0.95
+   },
+   {
+    "start": 54.72,
+    "end": 54.96,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 54.96,
+    "end": 55.42,
+    "word": " fucking",
+    "prob": 0.95
+   },
+   {
+    "start": 55.42,
+    "end": 56.44,
+    "word": " 150",
+    "prob": 0.86
+   },
+   {
+    "start": 56.44,
+    "end": 56.98,
+    "word": " gifted",
+    "prob": 0.77
+   },
+   {
+    "start": 56.98,
+    "end": 57.54,
+    "word": " Darryl.",
+    "prob": 0.89
+   },
+   {
+    "start": 57.9,
+    "end": 58.06,
+    "word": " Thank",
+    "prob": 1.0
+   },
+   {
+    "start": 58.06,
+    "end": 58.34,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 58.34,
+    "end": 58.6,
+    "word": " so",
+    "prob": 0.99
+   },
+   {
+    "start": 58.6,
+    "end": 58.98,
+    "word": " much,",
+    "prob": 1.0
+   },
+   {
+    "start": 59.16,
+    "end": 59.2,
+    "word": " bro.",
+    "prob": 0.95
+   }
+  ]
+ }
+]

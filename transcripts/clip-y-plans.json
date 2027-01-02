@@ -1,0 +1,706 @@
+[
+ {
+  "start": 0.0,
+  "end": 29.14,
+  "text": "to throw around a New Year's party when he walks out of the white room so we can watch the ball drop together on New Year's and eat in and out and have a party. So I'm waiting, I'm waiting. We're going to go to the store and go shopping today. I a little IRL. Go get some stuff. Set up the New Year's party and then we're going to we're going to hang out with Ron. Bring him hydration. He's going to quit. He's not going to quit. He can't quit. He only has six hours left, bro. He only has six hours left.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.1,
+    "word": " to",
+    "prob": 0.11
+   },
+   {
+    "start": 0.1,
+    "end": 0.3,
+    "word": " throw",
+    "prob": 0.91
+   },
+   {
+    "start": 0.3,
+    "end": 0.58,
+    "word": " around",
+    "prob": 0.44
+   },
+   {
+    "start": 0.58,
+    "end": 0.76,
+    "word": " a",
+    "prob": 0.94
+   },
+   {
+    "start": 0.76,
+    "end": 0.96,
+    "word": " New",
+    "prob": 0.77
+   },
+   {
+    "start": 0.96,
+    "end": 1.32,
+    "word": " Year's",
+    "prob": 0.95
+   },
+   {
+    "start": 1.32,
+    "end": 1.56,
+    "word": " party",
+    "prob": 0.71
+   },
+   {
+    "start": 1.56,
+    "end": 2.04,
+    "word": " when",
+    "prob": 0.94
+   },
+   {
+    "start": 2.04,
+    "end": 2.2,
+    "word": " he",
+    "prob": 1.0
+   },
+   {
+    "start": 2.2,
+    "end": 2.42,
+    "word": " walks",
+    "prob": 1.0
+   },
+   {
+    "start": 2.42,
+    "end": 2.66,
+    "word": " out",
+    "prob": 1.0
+   },
+   {
+    "start": 2.66,
+    "end": 2.72,
+    "word": " of",
+    "prob": 0.99
+   },
+   {
+    "start": 2.72,
+    "end": 2.8,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 2.8,
+    "end": 2.94,
+    "word": " white",
+    "prob": 0.47
+   },
+   {
+    "start": 2.94,
+    "end": 3.16,
+    "word": " room",
+    "prob": 0.99
+   },
+   {
+    "start": 3.16,
+    "end": 3.52,
+    "word": " so",
+    "prob": 0.77
+   },
+   {
+    "start": 3.52,
+    "end": 3.68,
+    "word": " we",
+    "prob": 0.99
+   },
+   {
+    "start": 3.68,
+    "end": 3.84,
+    "word": " can",
+    "prob": 0.9
+   },
+   {
+    "start": 3.84,
+    "end": 4.1,
+    "word": " watch",
+    "prob": 1.0
+   },
+   {
+    "start": 4.1,
+    "end": 4.34,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 4.34,
+    "end": 4.52,
+    "word": " ball",
+    "prob": 0.99
+   },
+   {
+    "start": 4.52,
+    "end": 4.8,
+    "word": " drop",
+    "prob": 0.96
+   },
+   {
+    "start": 4.8,
+    "end": 5.18,
+    "word": " together",
+    "prob": 1.0
+   },
+   {
+    "start": 5.18,
+    "end": 5.56,
+    "word": " on",
+    "prob": 0.99
+   },
+   {
+    "start": 5.56,
+    "end": 5.76,
+    "word": " New",
+    "prob": 0.97
+   },
+   {
+    "start": 5.76,
+    "end": 6.18,
+    "word": " Year's",
+    "prob": 0.95
+   },
+   {
+    "start": 6.18,
+    "end": 6.58,
+    "word": " and",
+    "prob": 0.94
+   },
+   {
+    "start": 6.58,
+    "end": 6.76,
+    "word": " eat",
+    "prob": 0.7
+   },
+   {
+    "start": 6.76,
+    "end": 6.98,
+    "word": " in",
+    "prob": 0.82
+   },
+   {
+    "start": 6.98,
+    "end": 7.06,
+    "word": " and",
+    "prob": 0.92
+   },
+   {
+    "start": 7.06,
+    "end": 7.2,
+    "word": " out",
+    "prob": 0.97
+   },
+   {
+    "start": 7.2,
+    "end": 7.3,
+    "word": " and",
+    "prob": 0.97
+   },
+   {
+    "start": 7.3,
+    "end": 7.46,
+    "word": " have",
+    "prob": 1.0
+   },
+   {
+    "start": 7.46,
+    "end": 7.5,
+    "word": " a",
+    "prob": 1.0
+   },
+   {
+    "start": 7.5,
+    "end": 7.76,
+    "word": " party.",
+    "prob": 1.0
+   },
+   {
+    "start": 8.72,
+    "end": 9.0,
+    "word": " So",
+    "prob": 0.61
+   },
+   {
+    "start": 9.0,
+    "end": 9.96,
+    "word": " I'm",
+    "prob": 0.93
+   },
+   {
+    "start": 9.96,
+    "end": 10.08,
+    "word": " waiting,",
+    "prob": 0.79
+   },
+   {
+    "start": 10.2,
+    "end": 10.32,
+    "word": " I'm",
+    "prob": 0.79
+   },
+   {
+    "start": 10.32,
+    "end": 10.48,
+    "word": " waiting.",
+    "prob": 0.9
+   },
+   {
+    "start": 10.86,
+    "end": 11.12,
+    "word": " We're",
+    "prob": 0.96
+   },
+   {
+    "start": 11.12,
+    "end": 11.22,
+    "word": " going",
+    "prob": 0.55
+   },
+   {
+    "start": 11.22,
+    "end": 11.28,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 11.28,
+    "end": 11.36,
+    "word": " go",
+    "prob": 0.96
+   },
+   {
+    "start": 11.36,
+    "end": 11.42,
+    "word": " to",
+    "prob": 0.98
+   },
+   {
+    "start": 11.42,
+    "end": 11.5,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 11.5,
+    "end": 11.72,
+    "word": " store",
+    "prob": 0.99
+   },
+   {
+    "start": 11.72,
+    "end": 11.94,
+    "word": " and",
+    "prob": 0.99
+   },
+   {
+    "start": 11.94,
+    "end": 12.04,
+    "word": " go",
+    "prob": 0.99
+   },
+   {
+    "start": 12.04,
+    "end": 12.32,
+    "word": " shopping",
+    "prob": 0.97
+   },
+   {
+    "start": 12.32,
+    "end": 12.68,
+    "word": " today.",
+    "prob": 0.99
+   },
+   {
+    "start": 13.02,
+    "end": 13.02,
+    "word": " I",
+    "prob": 0.63
+   },
+   {
+    "start": 13.02,
+    "end": 13.18,
+    "word": " a",
+    "prob": 0.57
+   },
+   {
+    "start": 13.18,
+    "end": 13.3,
+    "word": " little",
+    "prob": 0.99
+   },
+   {
+    "start": 13.3,
+    "end": 13.68,
+    "word": " IRL.",
+    "prob": 0.73
+   },
+   {
+    "start": 14.1,
+    "end": 14.18,
+    "word": " Go",
+    "prob": 0.97
+   },
+   {
+    "start": 14.18,
+    "end": 14.3,
+    "word": " get",
+    "prob": 1.0
+   },
+   {
+    "start": 14.3,
+    "end": 14.44,
+    "word": " some",
+    "prob": 1.0
+   },
+   {
+    "start": 14.44,
+    "end": 14.78,
+    "word": " stuff.",
+    "prob": 1.0
+   },
+   {
+    "start": 15.06,
+    "end": 15.18,
+    "word": " Set",
+    "prob": 0.92
+   },
+   {
+    "start": 15.18,
+    "end": 15.46,
+    "word": " up",
+    "prob": 0.99
+   },
+   {
+    "start": 15.46,
+    "end": 16.14,
+    "word": " the",
+    "prob": 0.93
+   },
+   {
+    "start": 16.14,
+    "end": 16.72,
+    "word": " New",
+    "prob": 0.84
+   },
+   {
+    "start": 16.72,
+    "end": 16.98,
+    "word": " Year's",
+    "prob": 0.99
+   },
+   {
+    "start": 16.98,
+    "end": 17.16,
+    "word": " party",
+    "prob": 0.87
+   },
+   {
+    "start": 17.16,
+    "end": 17.4,
+    "word": " and",
+    "prob": 0.76
+   },
+   {
+    "start": 17.4,
+    "end": 17.52,
+    "word": " then",
+    "prob": 0.99
+   },
+   {
+    "start": 17.52,
+    "end": 17.66,
+    "word": " we're",
+    "prob": 0.99
+   },
+   {
+    "start": 17.66,
+    "end": 17.78,
+    "word": " going",
+    "prob": 0.76
+   },
+   {
+    "start": 17.78,
+    "end": 17.92,
+    "word": " to",
+    "prob": 0.98
+   },
+   {
+    "start": 17.92,
+    "end": 18.22,
+    "word": " we're",
+    "prob": 0.67
+   },
+   {
+    "start": 18.22,
+    "end": 18.34,
+    "word": " going",
+    "prob": 0.97
+   },
+   {
+    "start": 18.34,
+    "end": 18.42,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 18.42,
+    "end": 18.52,
+    "word": " hang",
+    "prob": 0.99
+   },
+   {
+    "start": 18.52,
+    "end": 18.64,
+    "word": " out",
+    "prob": 0.99
+   },
+   {
+    "start": 18.64,
+    "end": 18.74,
+    "word": " with",
+    "prob": 0.66
+   },
+   {
+    "start": 18.74,
+    "end": 18.92,
+    "word": " Ron.",
+    "prob": 0.94
+   },
+   {
+    "start": 21.62,
+    "end": 21.98,
+    "word": " Bring",
+    "prob": 0.75
+   },
+   {
+    "start": 21.98,
+    "end": 22.18,
+    "word": " him",
+    "prob": 0.99
+   },
+   {
+    "start": 22.18,
+    "end": 22.66,
+    "word": " hydration.",
+    "prob": 0.95
+   },
+   {
+    "start": 22.94,
+    "end": 23.04,
+    "word": " He's",
+    "prob": 0.99
+   },
+   {
+    "start": 23.04,
+    "end": 23.14,
+    "word": " going",
+    "prob": 0.91
+   },
+   {
+    "start": 23.14,
+    "end": 23.22,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 23.22,
+    "end": 23.4,
+    "word": " quit.",
+    "prob": 0.99
+   },
+   {
+    "start": 23.52,
+    "end": 23.62,
+    "word": " He's",
+    "prob": 1.0
+   },
+   {
+    "start": 23.62,
+    "end": 23.74,
+    "word": " not",
+    "prob": 1.0
+   },
+   {
+    "start": 23.74,
+    "end": 23.88,
+    "word": " going",
+    "prob": 0.98
+   },
+   {
+    "start": 23.88,
+    "end": 23.96,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 23.96,
+    "end": 24.1,
+    "word": " quit.",
+    "prob": 0.99
+   },
+   {
+    "start": 24.46,
+    "end": 24.5,
+    "word": " He",
+    "prob": 0.98
+   },
+   {
+    "start": 24.5,
+    "end": 24.78,
+    "word": " can't",
+    "prob": 0.99
+   },
+   {
+    "start": 24.78,
+    "end": 24.94,
+    "word": " quit.",
+    "prob": 0.99
+   },
+   {
+    "start": 25.76,
+    "end": 25.84,
+    "word": " He",
+    "prob": 0.96
+   },
+   {
+    "start": 25.84,
+    "end": 25.98,
+    "word": " only",
+    "prob": 0.97
+   },
+   {
+    "start": 25.98,
+    "end": 26.18,
+    "word": " has",
+    "prob": 0.99
+   },
+   {
+    "start": 26.18,
+    "end": 26.42,
+    "word": " six",
+    "prob": 0.87
+   },
+   {
+    "start": 26.42,
+    "end": 26.78,
+    "word": " hours",
+    "prob": 1.0
+   },
+   {
+    "start": 26.78,
+    "end": 27.08,
+    "word": " left,",
+    "prob": 1.0
+   },
+   {
+    "start": 27.26,
+    "end": 27.32,
+    "word": " bro.",
+    "prob": 0.96
+   },
+   {
+    "start": 27.94,
+    "end": 28.0,
+    "word": " He",
+    "prob": 0.75
+   },
+   {
+    "start": 28.0,
+    "end": 28.14,
+    "word": " only",
+    "prob": 0.98
+   },
+   {
+    "start": 28.14,
+    "end": 28.3,
+    "word": " has",
+    "prob": 0.98
+   },
+   {
+    "start": 28.3,
+    "end": 28.54,
+    "word": " six",
+    "prob": 0.98
+   },
+   {
+    "start": 28.54,
+    "end": 28.82,
+    "word": " hours",
+    "prob": 1.0
+   },
+   {
+    "start": 28.82,
+    "end": 29.14,
+    "word": " left.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 29.14,
+  "end": 29.98,
+  "text": "He's not going to quit. He's not going to quit.",
+  "words": [
+   {
+    "start": 29.14,
+    "end": 29.98,
+    "word": " He's",
+    "prob": 0.21
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " not",
+    "prob": 0.04
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " going",
+    "prob": 0.09
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " to",
+    "prob": 0.82
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " quit.",
+    "prob": 0.0
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " He's",
+    "prob": 0.55
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " not",
+    "prob": 0.38
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " going",
+    "prob": 0.83
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " to",
+    "prob": 0.96
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " quit.",
+    "prob": 0.36
+   }
+  ]
+ }
+]

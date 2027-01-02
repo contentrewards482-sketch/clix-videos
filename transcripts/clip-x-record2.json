@@ -1,0 +1,616 @@
+[
+ {
+  "start": 0.0,
+  "end": 29.88,
+  "text": "for me to break. Very nice record for me to break, bro. You're 30, dude. I guess it's like a, I guess it's a bad thing for us to be breaking records nowadays. Doesn't matter what age you are, you can still break records and try to achieve new things. No one else in the history of the internet will ever be able to say they were the first person to come in 2027. They're gonna teach that shit and fucking college history books.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.12,
+    "word": " for",
+    "prob": 0.29
+   },
+   {
+    "start": 0.12,
+    "end": 0.22,
+    "word": " me",
+    "prob": 0.91
+   },
+   {
+    "start": 0.22,
+    "end": 0.3,
+    "word": " to",
+    "prob": 0.98
+   },
+   {
+    "start": 0.3,
+    "end": 0.44,
+    "word": " break.",
+    "prob": 0.97
+   },
+   {
+    "start": 0.72,
+    "end": 1.04,
+    "word": " Very",
+    "prob": 0.83
+   },
+   {
+    "start": 1.04,
+    "end": 1.32,
+    "word": " nice",
+    "prob": 0.97
+   },
+   {
+    "start": 1.32,
+    "end": 1.5,
+    "word": " record",
+    "prob": 0.91
+   },
+   {
+    "start": 1.5,
+    "end": 1.78,
+    "word": " for",
+    "prob": 0.96
+   },
+   {
+    "start": 1.78,
+    "end": 1.86,
+    "word": " me",
+    "prob": 0.99
+   },
+   {
+    "start": 1.86,
+    "end": 1.94,
+    "word": " to",
+    "prob": 0.98
+   },
+   {
+    "start": 1.94,
+    "end": 2.06,
+    "word": " break,",
+    "prob": 0.99
+   },
+   {
+    "start": 2.06,
+    "end": 2.3,
+    "word": " bro.",
+    "prob": 0.97
+   },
+   {
+    "start": 2.92,
+    "end": 3.42,
+    "word": " You're",
+    "prob": 0.73
+   },
+   {
+    "start": 3.42,
+    "end": 3.76,
+    "word": " 30,",
+    "prob": 0.89
+   },
+   {
+    "start": 3.84,
+    "end": 4.14,
+    "word": " dude.",
+    "prob": 0.99
+   },
+   {
+    "start": 5.78,
+    "end": 6.12,
+    "word": " I",
+    "prob": 0.97
+   },
+   {
+    "start": 6.12,
+    "end": 6.98,
+    "word": " guess",
+    "prob": 0.95
+   },
+   {
+    "start": 6.98,
+    "end": 7.3,
+    "word": " it's",
+    "prob": 0.91
+   },
+   {
+    "start": 7.3,
+    "end": 7.44,
+    "word": " like",
+    "prob": 0.73
+   },
+   {
+    "start": 7.44,
+    "end": 7.66,
+    "word": " a,",
+    "prob": 0.78
+   },
+   {
+    "start": 7.98,
+    "end": 8.4,
+    "word": " I",
+    "prob": 0.97
+   },
+   {
+    "start": 8.4,
+    "end": 8.6,
+    "word": " guess",
+    "prob": 1.0
+   },
+   {
+    "start": 8.6,
+    "end": 8.82,
+    "word": " it's",
+    "prob": 0.99
+   },
+   {
+    "start": 8.82,
+    "end": 8.88,
+    "word": " a",
+    "prob": 1.0
+   },
+   {
+    "start": 8.88,
+    "end": 9.18,
+    "word": " bad",
+    "prob": 1.0
+   },
+   {
+    "start": 9.18,
+    "end": 9.52,
+    "word": " thing",
+    "prob": 1.0
+   },
+   {
+    "start": 9.52,
+    "end": 9.9,
+    "word": " for",
+    "prob": 1.0
+   },
+   {
+    "start": 9.9,
+    "end": 10.28,
+    "word": " us",
+    "prob": 0.84
+   },
+   {
+    "start": 10.28,
+    "end": 10.46,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 10.46,
+    "end": 10.56,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 10.56,
+    "end": 10.96,
+    "word": " breaking",
+    "prob": 1.0
+   },
+   {
+    "start": 10.96,
+    "end": 11.4,
+    "word": " records",
+    "prob": 1.0
+   },
+   {
+    "start": 11.4,
+    "end": 11.66,
+    "word": " nowadays.",
+    "prob": 0.98
+   },
+   {
+    "start": 12.66,
+    "end": 12.96,
+    "word": " Doesn't",
+    "prob": 0.75
+   },
+   {
+    "start": 12.96,
+    "end": 13.12,
+    "word": " matter",
+    "prob": 1.0
+   },
+   {
+    "start": 13.12,
+    "end": 13.4,
+    "word": " what",
+    "prob": 1.0
+   },
+   {
+    "start": 13.4,
+    "end": 13.68,
+    "word": " age",
+    "prob": 1.0
+   },
+   {
+    "start": 13.68,
+    "end": 13.92,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 13.92,
+    "end": 14.12,
+    "word": " are,",
+    "prob": 1.0
+   },
+   {
+    "start": 14.18,
+    "end": 14.24,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 14.24,
+    "end": 14.34,
+    "word": " can",
+    "prob": 0.73
+   },
+   {
+    "start": 14.34,
+    "end": 14.54,
+    "word": " still",
+    "prob": 1.0
+   },
+   {
+    "start": 14.54,
+    "end": 14.78,
+    "word": " break",
+    "prob": 1.0
+   },
+   {
+    "start": 14.78,
+    "end": 15.08,
+    "word": " records",
+    "prob": 0.99
+   },
+   {
+    "start": 15.08,
+    "end": 15.28,
+    "word": " and",
+    "prob": 0.99
+   },
+   {
+    "start": 15.28,
+    "end": 15.4,
+    "word": " try",
+    "prob": 0.99
+   },
+   {
+    "start": 15.4,
+    "end": 15.52,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 15.52,
+    "end": 15.78,
+    "word": " achieve",
+    "prob": 1.0
+   },
+   {
+    "start": 15.78,
+    "end": 16.06,
+    "word": " new",
+    "prob": 1.0
+   },
+   {
+    "start": 16.06,
+    "end": 16.42,
+    "word": " things.",
+    "prob": 1.0
+   },
+   {
+    "start": 17.92,
+    "end": 18.42,
+    "word": " No",
+    "prob": 0.96
+   },
+   {
+    "start": 18.42,
+    "end": 18.64,
+    "word": " one",
+    "prob": 0.99
+   },
+   {
+    "start": 18.64,
+    "end": 18.84,
+    "word": " else",
+    "prob": 1.0
+   },
+   {
+    "start": 18.84,
+    "end": 19.12,
+    "word": " in",
+    "prob": 1.0
+   },
+   {
+    "start": 19.12,
+    "end": 19.24,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 19.24,
+    "end": 19.62,
+    "word": " history",
+    "prob": 1.0
+   },
+   {
+    "start": 19.62,
+    "end": 19.98,
+    "word": " of",
+    "prob": 1.0
+   },
+   {
+    "start": 19.98,
+    "end": 20.16,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 20.16,
+    "end": 20.42,
+    "word": " internet",
+    "prob": 0.76
+   },
+   {
+    "start": 20.42,
+    "end": 21.26,
+    "word": " will",
+    "prob": 0.97
+   },
+   {
+    "start": 21.26,
+    "end": 21.58,
+    "word": " ever",
+    "prob": 1.0
+   },
+   {
+    "start": 21.58,
+    "end": 21.92,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 21.92,
+    "end": 22.14,
+    "word": " able",
+    "prob": 1.0
+   },
+   {
+    "start": 22.14,
+    "end": 22.32,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 22.32,
+    "end": 22.56,
+    "word": " say",
+    "prob": 1.0
+   },
+   {
+    "start": 22.56,
+    "end": 23.18,
+    "word": " they",
+    "prob": 0.93
+   },
+   {
+    "start": 23.18,
+    "end": 23.34,
+    "word": " were",
+    "prob": 1.0
+   },
+   {
+    "start": 23.34,
+    "end": 23.46,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 23.46,
+    "end": 23.68,
+    "word": " first",
+    "prob": 1.0
+   },
+   {
+    "start": 23.68,
+    "end": 24.12,
+    "word": " person",
+    "prob": 1.0
+   },
+   {
+    "start": 24.12,
+    "end": 24.48,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 24.48,
+    "end": 24.74,
+    "word": " come",
+    "prob": 1.0
+   },
+   {
+    "start": 24.74,
+    "end": 24.88,
+    "word": " in",
+    "prob": 1.0
+   },
+   {
+    "start": 24.88,
+    "end": 25.52,
+    "word": " 2027.",
+    "prob": 0.94
+   },
+   {
+    "start": 26.58,
+    "end": 27.08,
+    "word": " They're",
+    "prob": 0.99
+   },
+   {
+    "start": 27.08,
+    "end": 27.2,
+    "word": " gonna",
+    "prob": 0.61
+   },
+   {
+    "start": 27.2,
+    "end": 27.44,
+    "word": " teach",
+    "prob": 0.99
+   },
+   {
+    "start": 27.44,
+    "end": 27.68,
+    "word": " that",
+    "prob": 1.0
+   },
+   {
+    "start": 27.68,
+    "end": 27.9,
+    "word": " shit",
+    "prob": 0.86
+   },
+   {
+    "start": 27.9,
+    "end": 28.02,
+    "word": " and",
+    "prob": 0.45
+   },
+   {
+    "start": 28.02,
+    "end": 28.24,
+    "word": " fucking",
+    "prob": 0.86
+   },
+   {
+    "start": 28.24,
+    "end": 29.08,
+    "word": " college",
+    "prob": 0.94
+   },
+   {
+    "start": 29.08,
+    "end": 29.68,
+    "word": " history",
+    "prob": 0.99
+   },
+   {
+    "start": 29.68,
+    "end": 29.88,
+    "word": " books.",
+    "prob": 0.87
+   }
+  ]
+ },
+ {
+  "start": 29.88,
+  "end": 36.86,
+  "text": "No. Did you record it? No, I did not record it. I did not record it.",
+  "words": [
+   {
+    "start": 29.88,
+    "end": 30.16,
+    "word": " No.",
+    "prob": 0.05
+   },
+   {
+    "start": 33.38,
+    "end": 33.78,
+    "word": " Did",
+    "prob": 0.69
+   },
+   {
+    "start": 33.78,
+    "end": 33.94,
+    "word": " you",
+    "prob": 0.98
+   },
+   {
+    "start": 33.94,
+    "end": 34.2,
+    "word": " record",
+    "prob": 0.88
+   },
+   {
+    "start": 34.2,
+    "end": 34.4,
+    "word": " it?",
+    "prob": 0.94
+   },
+   {
+    "start": 34.5,
+    "end": 34.6,
+    "word": " No,",
+    "prob": 0.94
+   },
+   {
+    "start": 34.64,
+    "end": 34.72,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 34.72,
+    "end": 34.72,
+    "word": " did",
+    "prob": 0.95
+   },
+   {
+    "start": 34.72,
+    "end": 34.88,
+    "word": " not",
+    "prob": 1.0
+   },
+   {
+    "start": 34.88,
+    "end": 35.32,
+    "word": " record",
+    "prob": 0.97
+   },
+   {
+    "start": 35.32,
+    "end": 35.58,
+    "word": " it.",
+    "prob": 0.96
+   },
+   {
+    "start": 36.1,
+    "end": 36.2,
+    "word": " I",
+    "prob": 0.96
+   },
+   {
+    "start": 36.2,
+    "end": 36.26,
+    "word": " did",
+    "prob": 0.98
+   },
+   {
+    "start": 36.26,
+    "end": 36.42,
+    "word": " not",
+    "prob": 1.0
+   },
+   {
+    "start": 36.42,
+    "end": 36.66,
+    "word": " record",
+    "prob": 0.97
+   },
+   {
+    "start": 36.66,
+    "end": 36.86,
+    "word": " it.",
+    "prob": 0.67
+   }
+  ]
+ }
+]

@@ -1,0 +1,297 @@
+[
+ {
+  "start": 0.0,
+  "end": 29.84,
+  "text": "that I predict my TikTok will be at 5 million views by the time I go live tomorrow. It is at 17.5 million. It is at 17.5 million views. Guys, I think, here's what you guys don't understand. The other people's TikToks, like, like Zach-",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.24,
+    "word": " that",
+    "prob": 0.73
+   },
+   {
+    "start": 0.24,
+    "end": 0.58,
+    "word": " I",
+    "prob": 0.85
+   },
+   {
+    "start": 0.58,
+    "end": 1.02,
+    "word": " predict",
+    "prob": 0.99
+   },
+   {
+    "start": 1.02,
+    "end": 1.88,
+    "word": " my",
+    "prob": 0.96
+   },
+   {
+    "start": 1.88,
+    "end": 2.54,
+    "word": " TikTok",
+    "prob": 0.78
+   },
+   {
+    "start": 2.54,
+    "end": 3.4,
+    "word": " will",
+    "prob": 0.96
+   },
+   {
+    "start": 3.4,
+    "end": 3.66,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 3.66,
+    "end": 3.8,
+    "word": " at",
+    "prob": 0.99
+   },
+   {
+    "start": 3.8,
+    "end": 4.36,
+    "word": " 5",
+    "prob": 0.84
+   },
+   {
+    "start": 4.36,
+    "end": 4.72,
+    "word": " million",
+    "prob": 0.96
+   },
+   {
+    "start": 4.72,
+    "end": 5.18,
+    "word": " views",
+    "prob": 0.99
+   },
+   {
+    "start": 5.18,
+    "end": 6.04,
+    "word": " by",
+    "prob": 0.91
+   },
+   {
+    "start": 6.04,
+    "end": 6.24,
+    "word": " the",
+    "prob": 0.99
+   },
+   {
+    "start": 6.24,
+    "end": 6.48,
+    "word": " time",
+    "prob": 1.0
+   },
+   {
+    "start": 6.48,
+    "end": 6.68,
+    "word": " I",
+    "prob": 0.97
+   },
+   {
+    "start": 6.68,
+    "end": 6.82,
+    "word": " go",
+    "prob": 0.99
+   },
+   {
+    "start": 6.82,
+    "end": 7.06,
+    "word": " live",
+    "prob": 0.99
+   },
+   {
+    "start": 7.06,
+    "end": 7.32,
+    "word": " tomorrow.",
+    "prob": 0.99
+   },
+   {
+    "start": 10.44,
+    "end": 10.62,
+    "word": " It",
+    "prob": 0.98
+   },
+   {
+    "start": 10.62,
+    "end": 10.78,
+    "word": " is",
+    "prob": 0.99
+   },
+   {
+    "start": 10.78,
+    "end": 11.06,
+    "word": " at",
+    "prob": 0.99
+   },
+   {
+    "start": 11.06,
+    "end": 11.9,
+    "word": " 17",
+    "prob": 0.98
+   },
+   {
+    "start": 11.9,
+    "end": 13.84,
+    "word": ".5",
+    "prob": 0.98
+   },
+   {
+    "start": 13.84,
+    "end": 14.28,
+    "word": " million.",
+    "prob": 0.99
+   },
+   {
+    "start": 16.81,
+    "end": 17.35,
+    "word": " It",
+    "prob": 0.98
+   },
+   {
+    "start": 17.35,
+    "end": 17.49,
+    "word": " is",
+    "prob": 1.0
+   },
+   {
+    "start": 17.49,
+    "end": 17.71,
+    "word": " at",
+    "prob": 1.0
+   },
+   {
+    "start": 17.71,
+    "end": 18.45,
+    "word": " 17",
+    "prob": 0.99
+   },
+   {
+    "start": 18.45,
+    "end": 20.27,
+    "word": ".5",
+    "prob": 1.0
+   },
+   {
+    "start": 20.27,
+    "end": 20.75,
+    "word": " million",
+    "prob": 1.0
+   },
+   {
+    "start": 20.75,
+    "end": 21.29,
+    "word": " views.",
+    "prob": 1.0
+   },
+   {
+    "start": 23.74,
+    "end": 24.02,
+    "word": " Guys,",
+    "prob": 0.99
+   },
+   {
+    "start": 24.52,
+    "end": 24.94,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 24.94,
+    "end": 25.42,
+    "word": " think,",
+    "prob": 1.0
+   },
+   {
+    "start": 25.78,
+    "end": 26.06,
+    "word": " here's",
+    "prob": 0.98
+   },
+   {
+    "start": 26.06,
+    "end": 26.16,
+    "word": " what",
+    "prob": 0.99
+   },
+   {
+    "start": 26.16,
+    "end": 26.2,
+    "word": " you",
+    "prob": 1.0
+   },
+   {
+    "start": 26.2,
+    "end": 26.28,
+    "word": " guys",
+    "prob": 0.99
+   },
+   {
+    "start": 26.28,
+    "end": 26.42,
+    "word": " don't",
+    "prob": 0.69
+   },
+   {
+    "start": 26.42,
+    "end": 26.7,
+    "word": " understand.",
+    "prob": 0.99
+   },
+   {
+    "start": 27.46,
+    "end": 27.54,
+    "word": " The",
+    "prob": 0.99
+   },
+   {
+    "start": 27.54,
+    "end": 27.84,
+    "word": " other",
+    "prob": 1.0
+   },
+   {
+    "start": 27.84,
+    "end": 28.4,
+    "word": " people's",
+    "prob": 0.99
+   },
+   {
+    "start": 28.4,
+    "end": 29.08,
+    "word": " TikToks,",
+    "prob": 0.81
+   },
+   {
+    "start": 29.22,
+    "end": 29.26,
+    "word": " like,",
+    "prob": 0.99
+   },
+   {
+    "start": 29.36,
+    "end": 29.66,
+    "word": " like",
+    "prob": 0.88
+   },
+   {
+    "start": 29.66,
+    "end": 29.84,
+    "word": " Zach",
+    "prob": 0.17
+   },
+   {
+    "start": 29.84,
+    "end": 29.84,
+    "word": "-",
+    "prob": 0.1
+   }
+  ]
+ }
+]
