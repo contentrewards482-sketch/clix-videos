@@ -1,3 +1,230 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "out": "01-137k-odds",
+      "title": "Clix Can't Believe the Odds — \"One in Every 137,000?!\" 😳",
+      "story": "One in 137,000?!",
+      "color": "#FF8A00",
+      "virality": 9.0,
+      "caption": "Clix reads the odds out loud and refuses to believe it 😳\nWould you hit a 1 in 137K?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #fyp #viral #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-u-clip1", "start": 2.5, "end": 33.1}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.5, "lines": [["w", "\"I THOUGHT THEY\""], ["y", "\"RELEASED THE ODDS\""]]},
+        {"from": 3.5, "to": 7.6, "lines": [["w", "\"IS THAT TRUE?\""], ["y", "\"WHERE?\""]]},
+        {"from": 7.6, "to": 14.5, "lines": [["w", "\"OH MY GOD\""], ["y", "\"WHAT DOES THIS EVEN MEAN?\""]]},
+        {"from": 14.5, "to": 26.5, "lines": [["w", "\"ONE IN EVERY\""], ["y", "\"137,000?\""]]},
+        {"from": 26.5, "to": 30.6, "lines": [["w", "\"THERE'S NO WAY\""], ["r", "\"IT HAS TO BE...\""]]}
+      ]
+    },
+    {
+      "out": "02-voice-crack",
+      "title": "Clix Gives Away a PC and Loses His Voice — \"He Is Him\" 😳",
+      "story": "Did his voice just crack?",
+      "color": "#FF3B3B",
+      "virality": 8.7,
+      "caption": "Clix hypes up the PC winner and his voice cracks live 😳\nHe is him?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #giveaway #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-u-heis", "start": 15.5, "end": 29.3}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.0, "lines": [["w", "\"HE IS HIM\""], ["y", "\"HE IS HIM\""]]},
+        {"from": 3.0, "to": 5.6, "lines": [["w", "\"OH MY GOD\""], ["r", "\"I SAID A VOICE CRACK\""]]},
+        {"from": 5.6, "to": 8.0, "lines": [["w", "\"HE IS HIM\""]]},
+        {"from": 8.0, "to": 13.8, "lines": [["w", "\"YOU JUST WON YOURSELF\""], ["y", "\"A FREE PC PACKAGE\""]]}
+      ]
+    },
+    {
+      "out": "03-50-gifted",
+      "title": "Lacy Loses It Over 50 Gifted Subs — \"DARRYL DAB!\" 😭",
+      "story": "50 gifted subs?!",
+      "color": "#1DB954",
+      "virality": 8.7,
+      "caption": "Lacy loses it when Darryl drops 50 gifted subs 😭\nW Darryl\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #lacy #fyp #viral #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-y-rn", "start": 8.4, "end": 29.8}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 2.8, "lines": [["w", "\"DARRYL DAB!\""], ["y", "\"WITH THE 50!\""]]},
+        {"from": 2.8, "to": 5.3, "lines": [["w", "\"DAB, DAB!\""], ["y", "\"HOLY SHIT\""]]},
+        {"from": 5.3, "to": 13.0, "lines": [["w", "\"THANK YOU FOR THE\""], ["r", "\"50 GIFTED SUBS\""]]},
+        {"from": 13.0, "to": 16.2, "lines": [["w", "\"OH MY GOD!\""], ["y", "\"THANK YOU!\""]]},
+        {"from": 16.2, "to": 21.4, "lines": [["w", "\"W DARRYL\""], ["y", "\"SAY THANK YOU IN CHAT\""]]}
+      ]
+    },
+    {
+      "out": "04-pirate-reveal",
+      "title": "Clix Leaks the Purchase — \"You Bought It Today!\" 😳",
+      "story": "Is he leaking it?",
+      "color": "#7828C8",
+      "virality": 8.6,
+      "caption": "Clix checks the purchase history and catches him red-handed 😳\nYou bought it today?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #fyp #viral #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-u-pirate", "start": 7.0, "end": 19.8}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.7, "lines": [["w", "\"WAIT, IS HE GOING\""], ["y", "\"TO LEAK ANYTHING?\""]]},
+        {"from": 3.7, "to": 5.0, "lines": [["w", "\"SHOW IT!\""], ["y", "\"ALRIGHT, BET\""]]},
+        {"from": 5.0, "to": 9.5, "lines": [["w", "\"YOU JUST BOUGHT\""], ["y", "\"EVERYTHING\""]]},
+        {"from": 9.5, "to": 12.8, "lines": [["w", "\"YOU BOUGHT IT\""], ["r", "\"TODAY!\""]]}
+      ]
+    },
+    {
+      "out": "05-higgs-flight",
+      "title": "Clix: \"You Know the Whole Reason I'm Flying Right Now?\" 😳",
+      "story": "Why is Clix flying?",
+      "color": "#00B8D9",
+      "virality": 8.3,
+      "caption": "Clix reveals the real reason he's flying right now 😳\nWould you try it?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #fortnite #neurogum #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-u-higgs", "start": 18.5, "end": 35.5}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.0, "lines": [["w", "\"THE WHOLE REASON\""], ["y", "\"I'M FLYING RIGHT NOW?\""]]},
+        {"from": 4.0, "to": 8.4, "lines": [["w", "\"YOU GUYS KNOW\""], ["y", "\"THE WHOLE REASON?\""]]},
+        {"from": 8.4, "to": 12.0, "lines": [["w", "\"HEY, JUMP\""], ["y", "\"THE REASON!\""]]},
+        {"from": 12.0, "to": 17.0, "lines": [["w", "\"NEUROGUM\""], ["r", "\"YEP!\""]]}
+      ]
+    },
+    {
+      "out": "06-ron-party",
+      "title": "Lacy Is Throwing Ron a Surprise Party — \"Double Double, No Onions\" 😭",
+      "story": "A party for Ron?",
+      "color": "#E0218A",
+      "virality": 8.2,
+      "caption": "Ron only wants In-N-Out when he leaves the white room, so Lacy is throwing him a party 😭\nWould you do it?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #lacy #ron #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-y-ronparty", "start": 0.0, "end": 29.7}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 5.6, "lines": [["w", "\"ALL I WANT IS A\""], ["y", "\"DOUBLE DOUBLE, NO ONIONS\""]]},
+        {"from": 5.6, "to": 9.4, "lines": [["w", "\"SO I SAW THE CLIP\""], ["y", "\"AND I WAS LIKE... RON\""]]},
+        {"from": 9.4, "to": 17.6, "lines": [["w", "\"NOT ONLY AM I GETTING YOU\""], ["y", "\"IN-N-OUT — I'M GOING TO THE STORE\""]]},
+        {"from": 17.6, "to": 23.5, "lines": [["w", "\"JASON'S IN NEW YORK\""], ["y", "\"MARLON'S DOING MARLON SHIT\""]]},
+        {"from": 23.5, "to": 29.7, "lines": [["w", "\"SO I'M GONNA THROW RON\""], ["r", "\"A NEW YEAR'S PARTY\""]]}
+      ]
+    },
+    {
+      "out": "07-175-million",
+      "title": "Lacy Predicted It: 17.5 Million Views — \"On Pace for 131 Days\" 😳",
+      "story": "17.5 million already?",
+      "color": "#3B82F6",
+      "virality": 8.0,
+      "caption": "Lacy predicted 5 million views — it's at 17.5 million 😳\nIs he breaking the record?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #lacy #tiktok #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-y-mmm", "start": 14.5, "end": 49.6}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 7.5, "lines": [["w", "\"IT IS AT\""], ["r", "\"17.5 MILLION VIEWS\""]]},
+        {"from": 7.5, "to": 13.5, "lines": [["w", "\"17.5 MILLION\""], ["y", "\"IN ONE DAY\""]]},
+        {"from": 13.5, "to": 21.0, "lines": [["w", "\"HERE'S WHAT YOU\""], ["y", "\"DON'T UNDERSTAND\""]]},
+        {"from": 21.0, "to": 28.5, "lines": [["w", "\"ZACH KING POSTED HIS\""], ["y", "\"IN 2019 — 2.5 BILLION\""]]},
+        {"from": 28.5, "to": 35.1, "lines": [["w", "\"THIS TIKTOK IS ON PACE\""], ["r", "\"TO BREAK IT IN 131 DAYS\""]]}
+      ]
+    },
+    {
+      "out": "08-history-books",
+      "title": "Lacy: \"They're Gonna Teach That in College History Books\" 😭",
+      "story": "College history books?!",
+      "color": "#F59E0B",
+      "virality": 8.0,
+      "caption": "Lacy wants to be in the history books for his 2027 record 😭\nDid he record it? No.\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #lacy #2027 #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-x-record2", "start": 9.5, "end": 36.9}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.0, "lines": [["w", "\"DOESN'T MATTER\""], ["y", "\"WHAT AGE YOU ARE\""]]},
+        {"from": 4.0, "to": 8.0, "lines": [["w", "\"YOU CAN STILL\""], ["y", "\"BREAK RECORDS\""]]},
+        {"from": 8.0, "to": 16.0, "lines": [["w", "\"NO ONE IN HISTORY\""], ["r", "\"WILL EVER SAY THAT AGAIN\""]]},
+        {"from": 16.0, "to": 20.4, "lines": [["w", "\"THEY'RE GONNA TEACH\""], ["y", "\"IT IN COLLEGE HISTORY BOOKS\""]]},
+        {"from": 20.4, "to": 27.4, "lines": [["w", "\"DID YOU RECORD IT?\""], ["r", "\"NO, I DID NOT\""]]}
+      ]
+    },
+    {
+      "out": "09-let-it-cook",
+      "title": "Lacy: \"Let It Cook\" — Most Viral TikTok of All Time 😳",
+      "story": "Millions an hour?",
+      "color": "#FF4D8D",
+      "virality": 7.6,
+      "caption": "Lacy says his TikTok is going up millions of views an hour 😳\nLet it cook\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #lacy #tiktok #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-y-tiktok", "start": 0.0, "end": 28.4}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 4.5, "lines": [["w", "\"THIS IS GOING TO BE\""], ["y", "\"THE MOST VALUABLE TIME\""]]},
+        {"from": 4.5, "to": 11.2, "lines": [["w", "\"IT'S GOING UP\""], ["r", "\"MILLIONS OF VIEWS AN HOUR\""]]},
+        {"from": 11.2, "to": 18.5, "lines": [["w", "\"ZACH KING'S TIKTOK\""], ["y", "\"TOOK YEARS FOR THOSE VIEWS\""]]},
+        {"from": 18.5, "to": 22.5, "lines": [["w", "\"THIS JUST\""], ["y", "\"NEEDS TIME\""]]},
+        {"from": 22.5, "to": 28.4, "lines": [["w", "\"LET IT COOK...\""], ["r", "\"MOST VIRAL TIKTOK OF ALL TIME\""]]}
+      ]
+    },
+    {
+      "out": "10-la-rain",
+      "title": "Lacy: LA Is Flooding — \"Had to Get Picked Up in the Cybertruck\" 😳",
+      "story": "LA is flooding?",
+      "color": "#0EA5E9",
+      "virality": 7.3,
+      "caption": "Lacy says LA is breaking rain records and the streets are flooded 😳\nStay safe out there\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #lacy #la #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-x-rainmsg", "start": 3.5, "end": 30.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 6.5, "lines": [["w", "\"IN LOS ANGELES\""], ["y", "\"IT'S BREAKING A RECORD\""]]},
+        {"from": 6.5, "to": 13.0, "lines": [["w", "\"HEAVIEST RAIN\""], ["r", "\"IN LA HISTORY\""]]},
+        {"from": 13.0, "to": 18.6, "lines": [["w", "\"HIGHWAYS CLOSED\""], ["y", "\"STREETS ARE FLOODED\""]]},
+        {"from": 18.6, "to": 26.5, "lines": [["w", "\"HAD TO HAVE DREW\""], ["y", "\"PICK ME UP IN THE CYBERTRUCK\""]]}
+      ]
+    }
+  ]
 }
