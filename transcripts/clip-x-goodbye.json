@@ -1,0 +1,123 @@
+[
+ {
+  "start": 2.1,
+  "end": 7.32,
+  "text": "Yo, Lacey, to you end stream, I gotta go. Yeah, I got you, bro. I'll see y'all tomorrow.",
+  "words": [
+   {
+    "start": 2.1,
+    "end": 2.64,
+    "word": " Yo,",
+    "prob": 0.89
+   },
+   {
+    "start": 2.78,
+    "end": 2.98,
+    "word": " Lacey,",
+    "prob": 0.57
+   },
+   {
+    "start": 2.98,
+    "end": 3.22,
+    "word": " to",
+    "prob": 0.68
+   },
+   {
+    "start": 3.22,
+    "end": 3.44,
+    "word": " you",
+    "prob": 0.76
+   },
+   {
+    "start": 3.44,
+    "end": 3.7,
+    "word": " end",
+    "prob": 0.81
+   },
+   {
+    "start": 3.7,
+    "end": 4.02,
+    "word": " stream,",
+    "prob": 0.97
+   },
+   {
+    "start": 4.02,
+    "end": 4.36,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 4.36,
+    "end": 4.5,
+    "word": " gotta",
+    "prob": 0.84
+   },
+   {
+    "start": 4.5,
+    "end": 4.84,
+    "word": " go.",
+    "prob": 1.0
+   },
+   {
+    "start": 6.0,
+    "end": 6.28,
+    "word": " Yeah,",
+    "prob": 0.93
+   },
+   {
+    "start": 6.28,
+    "end": 6.4,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 6.4,
+    "end": 6.5,
+    "word": " got",
+    "prob": 0.98
+   },
+   {
+    "start": 6.5,
+    "end": 6.58,
+    "word": " you,",
+    "prob": 0.94
+   },
+   {
+    "start": 6.66,
+    "end": 6.7,
+    "word": " bro.",
+    "prob": 0.89
+   },
+   {
+    "start": 6.84,
+    "end": 6.96,
+    "word": " I'll",
+    "prob": 0.99
+   },
+   {
+    "start": 6.96,
+    "end": 7.06,
+    "word": " see",
+    "prob": 1.0
+   },
+   {
+    "start": 7.06,
+    "end": 7.12,
+    "word": " y",
+    "prob": 0.89
+   },
+   {
+    "start": 7.12,
+    "end": 7.18,
+    "word": "'all",
+    "prob": 0.99
+   },
+   {
+    "start": 7.18,
+    "end": 7.32,
+    "word": " tomorrow.",
+    "prob": 1.0
+   }
+  ]
+ }
+]

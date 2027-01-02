@@ -1,0 +1,321 @@
+[
+ {
+  "start": 6.38,
+  "end": 29.99,
+  "text": "Yes? Yo, Lacey, can you end stream? I gotta go. Yeah, I got you, bro. I'll see y'all tomorrow. She says he's giving up our friend. She wanna meet me at her as Carlton. She lookin' pretty, she lookin' gorgeous. We makin' love, but we all listen. KIDDING! Ha ha ha!",
+  "words": [
+   {
+    "start": 6.38,
+    "end": 7.1,
+    "word": " Yes?",
+    "prob": 0.62
+   },
+   {
+    "start": 10.37,
+    "end": 10.77,
+    "word": " Yo,",
+    "prob": 0.2
+   },
+   {
+    "start": 10.95,
+    "end": 11.19,
+    "word": " Lacey,",
+    "prob": 0.7
+   },
+   {
+    "start": 11.37,
+    "end": 11.43,
+    "word": " can",
+    "prob": 0.39
+   },
+   {
+    "start": 11.43,
+    "end": 11.63,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 11.63,
+    "end": 11.91,
+    "word": " end",
+    "prob": 0.93
+   },
+   {
+    "start": 11.91,
+    "end": 12.27,
+    "word": " stream?",
+    "prob": 0.95
+   },
+   {
+    "start": 12.53,
+    "end": 12.57,
+    "word": " I",
+    "prob": 0.98
+   },
+   {
+    "start": 12.57,
+    "end": 12.73,
+    "word": " gotta",
+    "prob": 0.87
+   },
+   {
+    "start": 12.73,
+    "end": 13.09,
+    "word": " go.",
+    "prob": 1.0
+   },
+   {
+    "start": 14.11,
+    "end": 14.51,
+    "word": " Yeah,",
+    "prob": 0.92
+   },
+   {
+    "start": 14.51,
+    "end": 14.61,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 14.61,
+    "end": 14.69,
+    "word": " got",
+    "prob": 0.97
+   },
+   {
+    "start": 14.69,
+    "end": 14.79,
+    "word": " you,",
+    "prob": 0.93
+   },
+   {
+    "start": 14.87,
+    "end": 14.91,
+    "word": " bro.",
+    "prob": 0.78
+   },
+   {
+    "start": 15.05,
+    "end": 15.17,
+    "word": " I'll",
+    "prob": 0.99
+   },
+   {
+    "start": 15.17,
+    "end": 15.27,
+    "word": " see",
+    "prob": 1.0
+   },
+   {
+    "start": 15.27,
+    "end": 15.33,
+    "word": " y",
+    "prob": 0.84
+   },
+   {
+    "start": 15.33,
+    "end": 15.39,
+    "word": "'all",
+    "prob": 0.98
+   },
+   {
+    "start": 15.39,
+    "end": 15.53,
+    "word": " tomorrow.",
+    "prob": 0.99
+   },
+   {
+    "start": 16.39,
+    "end": 16.57,
+    "word": " She",
+    "prob": 0.34
+   },
+   {
+    "start": 16.57,
+    "end": 16.71,
+    "word": " says",
+    "prob": 0.75
+   },
+   {
+    "start": 16.71,
+    "end": 17.39,
+    "word": " he's",
+    "prob": 0.66
+   },
+   {
+    "start": 17.39,
+    "end": 17.39,
+    "word": " giving",
+    "prob": 0.29
+   },
+   {
+    "start": 17.39,
+    "end": 17.73,
+    "word": " up",
+    "prob": 0.96
+   },
+   {
+    "start": 17.73,
+    "end": 17.93,
+    "word": " our",
+    "prob": 0.26
+   },
+   {
+    "start": 17.93,
+    "end": 18.47,
+    "word": " friend.",
+    "prob": 0.89
+   },
+   {
+    "start": 19.29,
+    "end": 19.59,
+    "word": " She",
+    "prob": 0.98
+   },
+   {
+    "start": 19.59,
+    "end": 19.81,
+    "word": " wanna",
+    "prob": 0.55
+   },
+   {
+    "start": 19.81,
+    "end": 20.13,
+    "word": " meet",
+    "prob": 0.99
+   },
+   {
+    "start": 20.13,
+    "end": 20.19,
+    "word": " me",
+    "prob": 0.93
+   },
+   {
+    "start": 20.19,
+    "end": 20.49,
+    "word": " at",
+    "prob": 0.91
+   },
+   {
+    "start": 20.49,
+    "end": 20.57,
+    "word": " her",
+    "prob": 0.62
+   },
+   {
+    "start": 20.57,
+    "end": 20.77,
+    "word": " as",
+    "prob": 0.08
+   },
+   {
+    "start": 20.77,
+    "end": 21.07,
+    "word": " Carlton.",
+    "prob": 0.36
+   },
+   {
+    "start": 22.49,
+    "end": 22.59,
+    "word": " She",
+    "prob": 0.99
+   },
+   {
+    "start": 22.59,
+    "end": 23.01,
+    "word": " lookin'",
+    "prob": 0.63
+   },
+   {
+    "start": 23.09,
+    "end": 23.21,
+    "word": " pretty,",
+    "prob": 0.85
+   },
+   {
+    "start": 23.37,
+    "end": 23.43,
+    "word": " she",
+    "prob": 0.98
+   },
+   {
+    "start": 23.43,
+    "end": 23.79,
+    "word": " lookin'",
+    "prob": 0.95
+   },
+   {
+    "start": 23.91,
+    "end": 24.21,
+    "word": " gorgeous.",
+    "prob": 0.99
+   },
+   {
+    "start": 25.61,
+    "end": 25.65,
+    "word": " We",
+    "prob": 0.93
+   },
+   {
+    "start": 25.65,
+    "end": 26.01,
+    "word": " makin'",
+    "prob": 0.75
+   },
+   {
+    "start": 26.21,
+    "end": 26.35,
+    "word": " love,",
+    "prob": 0.94
+   },
+   {
+    "start": 26.59,
+    "end": 26.63,
+    "word": " but",
+    "prob": 0.97
+   },
+   {
+    "start": 26.63,
+    "end": 26.81,
+    "word": " we",
+    "prob": 0.99
+   },
+   {
+    "start": 26.81,
+    "end": 27.15,
+    "word": " all",
+    "prob": 0.32
+   },
+   {
+    "start": 27.15,
+    "end": 27.63,
+    "word": " listen.",
+    "prob": 0.18
+   },
+   {
+    "start": 28.37,
+    "end": 28.77,
+    "word": " KIDDING!",
+    "prob": 0.75
+   },
+   {
+    "start": 29.67,
+    "end": 29.81,
+    "word": " Ha",
+    "prob": 0.24
+   },
+   {
+    "start": 29.81,
+    "end": 29.81,
+    "word": " ha",
+    "prob": 0.62
+   },
+   {
+    "start": 29.81,
+    "end": 29.99,
+    "word": " ha!",
+    "prob": 0.57
+   }
+  ]
+ }
+]

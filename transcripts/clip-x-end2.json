@@ -1,0 +1,263 @@
+[
+ {
+  "start": 0.34,
+  "end": 5.54,
+  "text": "Yo, Lacey, can you end stream? I gotta go. Yeah, I got you, bro. I'll see y'all tomorrow!",
+  "words": [
+   {
+    "start": 0.34,
+    "end": 0.88,
+    "word": " Yo,",
+    "prob": 0.89
+   },
+   {
+    "start": 1.02,
+    "end": 1.24,
+    "word": " Lacey,",
+    "prob": 0.58
+   },
+   {
+    "start": 1.24,
+    "end": 1.46,
+    "word": " can",
+    "prob": 0.77
+   },
+   {
+    "start": 1.46,
+    "end": 1.68,
+    "word": " you",
+    "prob": 0.99
+   },
+   {
+    "start": 1.68,
+    "end": 1.94,
+    "word": " end",
+    "prob": 0.89
+   },
+   {
+    "start": 1.94,
+    "end": 2.28,
+    "word": " stream?",
+    "prob": 0.98
+   },
+   {
+    "start": 2.56,
+    "end": 2.6,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 2.6,
+    "end": 2.74,
+    "word": " gotta",
+    "prob": 0.74
+   },
+   {
+    "start": 2.74,
+    "end": 3.08,
+    "word": " go.",
+    "prob": 1.0
+   },
+   {
+    "start": 4.26,
+    "end": 4.54,
+    "word": " Yeah,",
+    "prob": 0.94
+   },
+   {
+    "start": 4.54,
+    "end": 4.64,
+    "word": " I",
+    "prob": 0.99
+   },
+   {
+    "start": 4.64,
+    "end": 4.74,
+    "word": " got",
+    "prob": 0.99
+   },
+   {
+    "start": 4.74,
+    "end": 4.82,
+    "word": " you,",
+    "prob": 0.96
+   },
+   {
+    "start": 4.92,
+    "end": 4.94,
+    "word": " bro.",
+    "prob": 0.88
+   },
+   {
+    "start": 5.08,
+    "end": 5.2,
+    "word": " I'll",
+    "prob": 0.99
+   },
+   {
+    "start": 5.2,
+    "end": 5.3,
+    "word": " see",
+    "prob": 1.0
+   },
+   {
+    "start": 5.3,
+    "end": 5.36,
+    "word": " y",
+    "prob": 0.87
+   },
+   {
+    "start": 5.36,
+    "end": 5.42,
+    "word": "'all",
+    "prob": 0.98
+   },
+   {
+    "start": 5.42,
+    "end": 5.54,
+    "word": " tomorrow!",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "start": 6.2,
+  "end": 12.64,
+  "text": "She says, she's even a boyfriend. She want to meet me at a risk constant. She-",
+  "words": [
+   {
+    "start": 6.2,
+    "end": 6.6,
+    "word": " She",
+    "prob": 0.07
+   },
+   {
+    "start": 6.6,
+    "end": 6.78,
+    "word": " says,",
+    "prob": 0.47
+   },
+   {
+    "start": 6.98,
+    "end": 7.4,
+    "word": " she's",
+    "prob": 0.5
+   },
+   {
+    "start": 7.4,
+    "end": 7.44,
+    "word": " even",
+    "prob": 0.74
+   },
+   {
+    "start": 7.44,
+    "end": 7.72,
+    "word": " a",
+    "prob": 0.8
+   },
+   {
+    "start": 7.72,
+    "end": 8.32,
+    "word": " boyfriend.",
+    "prob": 0.95
+   },
+   {
+    "start": 9.54,
+    "end": 9.62,
+    "word": " She",
+    "prob": 0.98
+   },
+   {
+    "start": 9.62,
+    "end": 9.82,
+    "word": " want",
+    "prob": 0.56
+   },
+   {
+    "start": 9.82,
+    "end": 9.96,
+    "word": " to",
+    "prob": 0.88
+   },
+   {
+    "start": 9.96,
+    "end": 10.16,
+    "word": " meet",
+    "prob": 1.0
+   },
+   {
+    "start": 10.16,
+    "end": 10.26,
+    "word": " me",
+    "prob": 0.9
+   },
+   {
+    "start": 10.26,
+    "end": 10.5,
+    "word": " at",
+    "prob": 0.93
+   },
+   {
+    "start": 10.5,
+    "end": 10.6,
+    "word": " a",
+    "prob": 0.4
+   },
+   {
+    "start": 10.6,
+    "end": 10.76,
+    "word": " risk",
+    "prob": 0.71
+   },
+   {
+    "start": 10.76,
+    "end": 11.42,
+    "word": " constant.",
+    "prob": 0.08
+   },
+   {
+    "start": 12.32,
+    "end": 12.64,
+    "word": " She",
+    "prob": 0.83
+   },
+   {
+    "start": 12.64,
+    "end": 12.64,
+    "word": "-",
+    "prob": 0.24
+   }
+  ]
+ },
+ {
+  "start": 12.64,
+  "end": 12.72,
+  "text": "Yeah, I got you.",
+  "words": [
+   {
+    "start": 12.64,
+    "end": 12.72,
+    "word": " Yeah,",
+    "prob": 0.0
+   },
+   {
+    "start": 12.72,
+    "end": 12.72,
+    "word": " I",
+    "prob": 0.1
+   },
+   {
+    "start": 12.72,
+    "end": 12.72,
+    "word": " got",
+    "prob": 0.02
+   },
+   {
+    "start": 12.72,
+    "end": 12.72,
+    "word": " you.",
+    "prob": 0.07
+   }
+  ]
+ }
+]

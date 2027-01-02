@@ -1,0 +1,989 @@
+[
+ {
+  "start": 0.0,
+  "end": 29.98,
+  "text": "about, I started at about 11.57 and I had a clock up on my phone and I was watching it and as it hit 11.59 seconds, as soon as the clock struck midnight, I nutted all over the place. And I was the first person to nut in 2027. So it is going to be a year of breaking records. We started it off with a banger in my opinion. I felt good. It was the best ball drop. It was quite literally a ball drop. You know, my balls dropped. Nut game. I've got it. I've got it. I've got it. I've got it. I've got it. I've got it. I've got it. I've got it. I've got it. I've got it. I've got it. I've got it. I've got it. I've got it. I've got it.",
+  "words": [
+   {
+    "start": 0.0,
+    "end": 0.16,
+    "word": " about,",
+    "prob": 0.19
+   },
+   {
+    "start": 0.26,
+    "end": 0.38,
+    "word": " I",
+    "prob": 0.89
+   },
+   {
+    "start": 0.38,
+    "end": 0.64,
+    "word": " started",
+    "prob": 0.96
+   },
+   {
+    "start": 0.64,
+    "end": 0.78,
+    "word": " at",
+    "prob": 0.71
+   },
+   {
+    "start": 0.78,
+    "end": 0.94,
+    "word": " about",
+    "prob": 0.83
+   },
+   {
+    "start": 0.94,
+    "end": 1.14,
+    "word": " 11",
+    "prob": 0.61
+   },
+   {
+    "start": 1.14,
+    "end": 1.58,
+    "word": ".57",
+    "prob": 0.7
+   },
+   {
+    "start": 1.58,
+    "end": 2.82,
+    "word": " and",
+    "prob": 0.4
+   },
+   {
+    "start": 2.82,
+    "end": 3.74,
+    "word": " I",
+    "prob": 0.96
+   },
+   {
+    "start": 3.74,
+    "end": 3.88,
+    "word": " had",
+    "prob": 1.0
+   },
+   {
+    "start": 3.88,
+    "end": 3.96,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 3.96,
+    "end": 4.22,
+    "word": " clock",
+    "prob": 0.97
+   },
+   {
+    "start": 4.22,
+    "end": 4.52,
+    "word": " up",
+    "prob": 0.98
+   },
+   {
+    "start": 4.52,
+    "end": 5.06,
+    "word": " on",
+    "prob": 0.99
+   },
+   {
+    "start": 5.06,
+    "end": 5.2,
+    "word": " my",
+    "prob": 1.0
+   },
+   {
+    "start": 5.2,
+    "end": 5.52,
+    "word": " phone",
+    "prob": 1.0
+   },
+   {
+    "start": 5.52,
+    "end": 6.3,
+    "word": " and",
+    "prob": 0.68
+   },
+   {
+    "start": 6.3,
+    "end": 6.48,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 6.48,
+    "end": 6.6,
+    "word": " was",
+    "prob": 1.0
+   },
+   {
+    "start": 6.6,
+    "end": 7.08,
+    "word": " watching",
+    "prob": 1.0
+   },
+   {
+    "start": 7.08,
+    "end": 7.34,
+    "word": " it",
+    "prob": 0.99
+   },
+   {
+    "start": 7.34,
+    "end": 7.62,
+    "word": " and",
+    "prob": 0.45
+   },
+   {
+    "start": 7.62,
+    "end": 7.88,
+    "word": " as",
+    "prob": 0.99
+   },
+   {
+    "start": 7.88,
+    "end": 8.08,
+    "word": " it",
+    "prob": 1.0
+   },
+   {
+    "start": 8.08,
+    "end": 8.26,
+    "word": " hit",
+    "prob": 1.0
+   },
+   {
+    "start": 8.26,
+    "end": 8.64,
+    "word": " 11",
+    "prob": 0.84
+   },
+   {
+    "start": 8.64,
+    "end": 9.46,
+    "word": ".59",
+    "prob": 0.98
+   },
+   {
+    "start": 9.46,
+    "end": 11.14,
+    "word": " seconds,",
+    "prob": 0.76
+   },
+   {
+    "start": 11.14,
+    "end": 11.94,
+    "word": " as",
+    "prob": 0.99
+   },
+   {
+    "start": 11.94,
+    "end": 12.32,
+    "word": " soon",
+    "prob": 1.0
+   },
+   {
+    "start": 12.32,
+    "end": 12.64,
+    "word": " as",
+    "prob": 1.0
+   },
+   {
+    "start": 12.64,
+    "end": 12.84,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 12.84,
+    "end": 13.14,
+    "word": " clock",
+    "prob": 0.97
+   },
+   {
+    "start": 13.14,
+    "end": 13.6,
+    "word": " struck",
+    "prob": 1.0
+   },
+   {
+    "start": 13.6,
+    "end": 14.0,
+    "word": " midnight,",
+    "prob": 0.97
+   },
+   {
+    "start": 14.7,
+    "end": 14.88,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 14.88,
+    "end": 15.22,
+    "word": " nutted",
+    "prob": 0.67
+   },
+   {
+    "start": 15.22,
+    "end": 15.42,
+    "word": " all",
+    "prob": 1.0
+   },
+   {
+    "start": 15.42,
+    "end": 15.62,
+    "word": " over",
+    "prob": 1.0
+   },
+   {
+    "start": 15.62,
+    "end": 15.74,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 15.74,
+    "end": 15.94,
+    "word": " place.",
+    "prob": 1.0
+   },
+   {
+    "start": 16.34,
+    "end": 16.56,
+    "word": " And",
+    "prob": 0.94
+   },
+   {
+    "start": 16.56,
+    "end": 16.7,
+    "word": " I",
+    "prob": 1.0
+   },
+   {
+    "start": 16.7,
+    "end": 16.84,
+    "word": " was",
+    "prob": 1.0
+   },
+   {
+    "start": 16.84,
+    "end": 16.96,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 16.96,
+    "end": 17.24,
+    "word": " first",
+    "prob": 1.0
+   },
+   {
+    "start": 17.24,
+    "end": 17.66,
+    "word": " person",
+    "prob": 1.0
+   },
+   {
+    "start": 17.66,
+    "end": 17.84,
+    "word": " to",
+    "prob": 0.89
+   },
+   {
+    "start": 17.84,
+    "end": 18.06,
+    "word": " nut",
+    "prob": 0.98
+   },
+   {
+    "start": 18.06,
+    "end": 18.24,
+    "word": " in",
+    "prob": 0.99
+   },
+   {
+    "start": 18.24,
+    "end": 18.98,
+    "word": " 2027.",
+    "prob": 0.72
+   },
+   {
+    "start": 19.34,
+    "end": 19.74,
+    "word": " So",
+    "prob": 0.96
+   },
+   {
+    "start": 19.74,
+    "end": 20.24,
+    "word": " it",
+    "prob": 0.81
+   },
+   {
+    "start": 20.24,
+    "end": 20.36,
+    "word": " is",
+    "prob": 0.98
+   },
+   {
+    "start": 20.36,
+    "end": 20.82,
+    "word": " going",
+    "prob": 0.53
+   },
+   {
+    "start": 20.82,
+    "end": 20.9,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 20.9,
+    "end": 21.0,
+    "word": " be",
+    "prob": 1.0
+   },
+   {
+    "start": 21.0,
+    "end": 21.12,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 21.12,
+    "end": 21.24,
+    "word": " year",
+    "prob": 1.0
+   },
+   {
+    "start": 21.24,
+    "end": 21.38,
+    "word": " of",
+    "prob": 1.0
+   },
+   {
+    "start": 21.38,
+    "end": 21.56,
+    "word": " breaking",
+    "prob": 0.99
+   },
+   {
+    "start": 21.56,
+    "end": 22.06,
+    "word": " records.",
+    "prob": 1.0
+   },
+   {
+    "start": 22.08,
+    "end": 22.26,
+    "word": " We",
+    "prob": 1.0
+   },
+   {
+    "start": 22.26,
+    "end": 22.44,
+    "word": " started",
+    "prob": 1.0
+   },
+   {
+    "start": 22.44,
+    "end": 22.72,
+    "word": " it",
+    "prob": 0.98
+   },
+   {
+    "start": 22.72,
+    "end": 22.88,
+    "word": " off",
+    "prob": 1.0
+   },
+   {
+    "start": 22.88,
+    "end": 23.06,
+    "word": " with",
+    "prob": 0.99
+   },
+   {
+    "start": 23.06,
+    "end": 23.12,
+    "word": " a",
+    "prob": 1.0
+   },
+   {
+    "start": 23.12,
+    "end": 23.42,
+    "word": " banger",
+    "prob": 0.98
+   },
+   {
+    "start": 23.42,
+    "end": 23.56,
+    "word": " in",
+    "prob": 0.64
+   },
+   {
+    "start": 23.56,
+    "end": 23.68,
+    "word": " my",
+    "prob": 1.0
+   },
+   {
+    "start": 23.68,
+    "end": 23.98,
+    "word": " opinion.",
+    "prob": 1.0
+   },
+   {
+    "start": 24.64,
+    "end": 24.7,
+    "word": " I",
+    "prob": 0.93
+   },
+   {
+    "start": 24.7,
+    "end": 25.12,
+    "word": " felt",
+    "prob": 0.99
+   },
+   {
+    "start": 25.12,
+    "end": 25.44,
+    "word": " good.",
+    "prob": 0.99
+   },
+   {
+    "start": 25.62,
+    "end": 25.64,
+    "word": " It",
+    "prob": 1.0
+   },
+   {
+    "start": 25.64,
+    "end": 25.74,
+    "word": " was",
+    "prob": 1.0
+   },
+   {
+    "start": 25.74,
+    "end": 25.84,
+    "word": " the",
+    "prob": 1.0
+   },
+   {
+    "start": 25.84,
+    "end": 26.04,
+    "word": " best",
+    "prob": 1.0
+   },
+   {
+    "start": 26.04,
+    "end": 26.26,
+    "word": " ball",
+    "prob": 0.96
+   },
+   {
+    "start": 26.26,
+    "end": 26.5,
+    "word": " drop.",
+    "prob": 0.98
+   },
+   {
+    "start": 26.66,
+    "end": 27.0,
+    "word": " It",
+    "prob": 1.0
+   },
+   {
+    "start": 27.0,
+    "end": 27.1,
+    "word": " was",
+    "prob": 1.0
+   },
+   {
+    "start": 27.1,
+    "end": 27.36,
+    "word": " quite",
+    "prob": 1.0
+   },
+   {
+    "start": 27.36,
+    "end": 27.72,
+    "word": " literally",
+    "prob": 0.99
+   },
+   {
+    "start": 27.72,
+    "end": 27.98,
+    "word": " a",
+    "prob": 0.99
+   },
+   {
+    "start": 27.98,
+    "end": 28.1,
+    "word": " ball",
+    "prob": 0.98
+   },
+   {
+    "start": 28.1,
+    "end": 28.34,
+    "word": " drop.",
+    "prob": 0.99
+   },
+   {
+    "start": 28.54,
+    "end": 28.58,
+    "word": " You",
+    "prob": 0.81
+   },
+   {
+    "start": 28.58,
+    "end": 28.64,
+    "word": " know,",
+    "prob": 1.0
+   },
+   {
+    "start": 28.68,
+    "end": 28.76,
+    "word": " my",
+    "prob": 1.0
+   },
+   {
+    "start": 28.76,
+    "end": 29.02,
+    "word": " balls",
+    "prob": 0.97
+   },
+   {
+    "start": 29.02,
+    "end": 29.28,
+    "word": " dropped.",
+    "prob": 0.99
+   },
+   {
+    "start": 29.62,
+    "end": 29.68,
+    "word": " Nut",
+    "prob": 0.86
+   },
+   {
+    "start": 29.68,
+    "end": 29.88,
+    "word": " game.",
+    "prob": 0.31
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " I've",
+    "prob": 0.45
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " got",
+    "prob": 0.32
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " it.",
+    "prob": 0.06
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " I've",
+    "prob": 0.42
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " got",
+    "prob": 0.93
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " it.",
+    "prob": 0.77
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " I've",
+    "prob": 0.59
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " got",
+    "prob": 0.98
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " it.",
+    "prob": 0.91
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " I've",
+    "prob": 0.7
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " got",
+    "prob": 0.98
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " it.",
+    "prob": 0.92
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " I've",
+    "prob": 0.74
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " got",
+    "prob": 0.99
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " it.",
+    "prob": 0.94
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " I've",
+    "prob": 0.81
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " got",
+    "prob": 0.99
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " it.",
+    "prob": 0.97
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " I've",
+    "prob": 0.86
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " got",
+    "prob": 0.99
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " it.",
+    "prob": 0.97
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " I've",
+    "prob": 0.88
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " got",
+    "prob": 1.0
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " it.",
+    "prob": 0.98
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " I've",
+    "prob": 0.89
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " got",
+    "prob": 0.99
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " it.",
+    "prob": 0.98
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " I've",
+    "prob": 0.92
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " got",
+    "prob": 1.0
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " it.",
+    "prob": 0.98
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " I've",
+    "prob": 0.93
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " got",
+    "prob": 1.0
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " it.",
+    "prob": 0.98
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " I've",
+    "prob": 0.94
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " got",
+    "prob": 1.0
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " it.",
+    "prob": 0.98
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " I've",
+    "prob": 0.94
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " got",
+    "prob": 1.0
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " it.",
+    "prob": 0.98
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " I've",
+    "prob": 0.94
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " got",
+    "prob": 1.0
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " it.",
+    "prob": 0.98
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " I've",
+    "prob": 0.95
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " got",
+    "prob": 1.0
+   },
+   {
+    "start": 29.98,
+    "end": 29.98,
+    "word": " it.",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "start": 29.98,
+  "end": 37.54,
+  "text": "So, um, very, very nice record for me to break. Very nice record for me to break bro. You're 30.",
+  "words": [
+   {
+    "start": 29.98,
+    "end": 30.66,
+    "word": " So,",
+    "prob": 0.07
+   },
+   {
+    "start": 31.0,
+    "end": 31.32,
+    "word": " um,",
+    "prob": 0.46
+   },
+   {
+    "start": 32.18,
+    "end": 32.64,
+    "word": " very,",
+    "prob": 0.89
+   },
+   {
+    "start": 32.72,
+    "end": 32.92,
+    "word": " very",
+    "prob": 1.0
+   },
+   {
+    "start": 32.92,
+    "end": 33.14,
+    "word": " nice",
+    "prob": 0.95
+   },
+   {
+    "start": 33.14,
+    "end": 33.4,
+    "word": " record",
+    "prob": 0.99
+   },
+   {
+    "start": 33.4,
+    "end": 33.9,
+    "word": " for",
+    "prob": 0.98
+   },
+   {
+    "start": 33.9,
+    "end": 34.0,
+    "word": " me",
+    "prob": 1.0
+   },
+   {
+    "start": 34.0,
+    "end": 34.08,
+    "word": " to",
+    "prob": 1.0
+   },
+   {
+    "start": 34.08,
+    "end": 34.24,
+    "word": " break.",
+    "prob": 0.99
+   },
+   {
+    "start": 34.6,
+    "end": 34.78,
+    "word": " Very",
+    "prob": 0.99
+   },
+   {
+    "start": 34.78,
+    "end": 35.08,
+    "word": " nice",
+    "prob": 0.99
+   },
+   {
+    "start": 35.08,
+    "end": 35.28,
+    "word": " record",
+    "prob": 0.99
+   },
+   {
+    "start": 35.28,
+    "end": 35.56,
+    "word": " for",
+    "prob": 0.99
+   },
+   {
+    "start": 35.56,
+    "end": 35.64,
+    "word": " me",
+    "prob": 1.0
+   },
+   {
+    "start": 35.64,
+    "end": 35.72,
+    "word": " to",
+    "prob": 0.99
+   },
+   {
+    "start": 35.72,
+    "end": 35.84,
+    "word": " break",
+    "prob": 0.99
+   },
+   {
+    "start": 35.84,
+    "end": 36.06,
+    "word": " bro.",
+    "prob": 0.31
+   },
+   {
+    "start": 36.74,
+    "end": 37.18,
+    "word": " You're",
+    "prob": 0.72
+   },
+   {
+    "start": 37.18,
+    "end": 37.54,
+    "word": " 30.",
+    "prob": 0.88
+   }
+  ]
+ },
+ {
+  "start": 37.54,
+  "end": 37.68,
+  "text": "30.",
+  "words": [
+   {
+    "start": 37.54,
+    "end": 37.68,
+    "word": " 30.",
+    "prob": 0.13
+   }
+  ]
+ }
+]
