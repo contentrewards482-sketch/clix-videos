@@ -1,3 +1,96 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "out": "23-nut-record",
+      "title": "Lacy: \"I Was the First Person to Nut in 2027\" 😭",
+      "story": "First to nut in 2027?!",
+      "color": "#FF8A00",
+      "virality": 8.5,
+      "caption": "Lacy set the first record of 2027 and it's a \"ball drop\" 😭\nWhat's your goal for 2027?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #lacy #2027 #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-x-record", "start": 0.0, "end": 36.8}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.6, "lines": [["w", "\"I WAS THE FIRST PERSON\""], ["y", "\"TO NUT IN 2027\""]]},
+        {"from": 3.6, "to": 10.0, "lines": [["w", "\"SO LAST NIGHT\""], ["y", "\"I STARTED AT 11:57\""]]},
+        {"from": 10.0, "to": 17.0, "lines": [["w", "\"I HAD A CLOCK\""], ["y", "\"UP ON MY PHONE\""]]},
+        {"from": 17.0, "to": 25.8, "lines": [["w", "\"THE CLOCK STRUCK MIDNIGHT\""], ["y", "\"I NUTTED ALL OVER THE PLACE\""]]},
+        {"from": 25.8, "to": 31.2, "lines": [["w", "\"YEAR OF\""], ["y", "\"BREAKING RECORDS\""]]},
+        {"from": 31.2, "to": 33.3, "lines": [["w", "\"IT WAS THE\""], ["y", "\"BEST BALL DROP\""]]},
+        {"from": 33.3, "to": 36.8, "lines": [["w", "\"MY BALLS DROPPED\""], ["r", "\"NUT CAME OUT\""]]}
+      ]
+    },
+    {
+      "out": "24-ball-drop",
+      "title": "Lacy: \"It Was Literally a Ball Drop\" 😭",
+      "story": "Literally a ball drop?",
+      "color": "#E0218A",
+      "virality": 8.2,
+      "caption": "Lacy explains how he broke his first record of 2027 😭\nIs that a record?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #lacy #2027 #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-x-nut3", "start": 41.8, "end": 58.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 2.2, "lines": [["w", "\"WE STARTED IT OFF\""], ["y", "\"WITH A BANGER\""]]},
+        {"from": 2.2, "to": 5.0, "lines": [["w", "\"IT WAS THE BEST\""], ["y", "\"BALL DROP\""]]},
+        {"from": 5.0, "to": 7.6, "lines": [["w", "\"IT WAS LITERALLY\""], ["y", "\"A BALL DROP\""]]},
+        {"from": 7.6, "to": 10.5, "lines": [["w", "\"MY BALLS DROPPED\""], ["r", "\"NUT CAME OUT\""]]},
+        {"from": 10.5, "to": 16.2, "lines": [["w", "\"VERY NICE RECORD\""], ["y", "\"FOR ME TO BREAK, BRO\""]]}
+      ]
+    },
+    {
+      "out": "25-end-stream",
+      "title": "Lacy Ends Stream on Request — \"Yo Lacey, Can You End Stream?\" 😭",
+      "story": "Who's ending stream?",
+      "color": "#00A88A",
+      "virality": 8.5,
+      "caption": "Chat asked Lacey to end stream and he actually did it 😭\nWho's ready for tomorrow?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #lacy #fyp #viral #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-x-end", "start": 10.0, "end": 30.0}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 3.2, "lines": [["w", "\"YO, LACEY\""], ["y", "\"CAN YOU END STREAM?\""]]},
+        {"from": 3.2, "to": 5.6, "lines": [["w", "\"I GOTTA GO\""], ["y", "\"I'LL SEE Y'ALL TOMORROW\""]]},
+        {"from": 5.6, "to": 18.4, "lines": [["w", "\"WE MAKIN' LOVE\""], ["y", "\"BUT WE ALL LISTEN\""]]},
+        {"from": 18.4, "to": 20.0, "lines": [["w", "\"KIDDING!\""], ["r", "\"HA HA HA!\""]]}
+      ]
+    },
+    {
+      "out": "26-marlon-tomorrow",
+      "title": "Lacy Is Gaming With Marlon Tomorrow Night 😳",
+      "story": "Marlon and Lacy gaming?",
+      "color": "#7828C8",
+      "virality": 8.0,
+      "caption": "Lacy says him and Marlon are gaming tomorrow night 😳\nWhat game should they play?\nFan clips page. Credit: Clix",
+      "hashtags": "#clix #lacy #marlon #fyp #creatorsearchinsights",
+      "layout": "fill45",
+      "cx": 0.5,
+      "sfx": true,
+      "captions": false,
+      "segments": [
+        {"src": "clip-x-marlon", "start": 1.8, "end": 16.3}
+      ],
+      "beats": [
+        {"from": 0.0, "to": 2.6, "lines": [["w", "\"I DON'T KNOW\""], ["y", "\"WHAT GAMES WE'RE PLAYING\""]]},
+        {"from": 2.6, "to": 5.6, "lines": [["w", "\"A STORY MODE GAME\""], ["y", "\"WOULD BE FUN\""]]},
+        {"from": 5.6, "to": 11.8, "lines": [["w", "\"ME AND MARLON\""], ["y", "\"RAFT OR THE FOREST?\""]]},
+        {"from": 11.8, "to": 14.5, "lines": [["w", "\"ME AND MARLON\""], ["r", "\"GAMING TOMORROW NIGHT\""]]}
+      ]
+    }
+  ]
 }
